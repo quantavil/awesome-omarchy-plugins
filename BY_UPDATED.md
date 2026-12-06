@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" /></a>
-  <!-- TOTAL_PLUGINS_COUNT --><a href="#plugins-list"><img src="https://img.shields.io/badge/Plugins-2526-a78bfa.svg?style=flat-square" alt="Tracked Plugins" /></a><!-- /TOTAL_PLUGINS_COUNT -->
-  <!-- LAST_UPDATED --><a href="#plugins-list"><img src="https://img.shields.io/badge/Updated-2026--11--29-blueviolet.svg?style=flat-square" alt="Last Updated" /></a><!-- /LAST_UPDATED -->
+  <!-- TOTAL_PLUGINS_COUNT --><a href="#plugins-list"><img src="https://img.shields.io/badge/Plugins-2515-a78bfa.svg?style=flat-square" alt="Tracked Plugins" /></a><!-- /TOTAL_PLUGINS_COUNT -->
+  <!-- LAST_UPDATED --><a href="#plugins-list"><img src="https://img.shields.io/badge/Updated-2026--12--06-blueviolet.svg?style=flat-square" alt="Last Updated" /></a><!-- /LAST_UPDATED -->
 </p>
 
 <p align="center">
@@ -23,12 +23,12 @@
 ### Categories
 
 - [Widgets](#widgets) (173 top · 592 new)
-- [Productivity](#productivity) (145 top · 378 new)
-- [System](#system) (96 top · 286 new)
-- [Hardware](#hardware) (53 top · 164 new)
-- [Desktop](#desktop) (57 top · 144 new)
-- [Developer Tools](#developer-tools) (47 top · 141 new)
-- [Appearance](#appearance) (68 top · 114 new)
+- [Productivity](#productivity) (146 top · 372 new)
+- [System](#system) (97 top · 282 new)
+- [Hardware](#hardware) (53 top · 163 new)
+- [Desktop](#desktop) (57 top · 143 new)
+- [Developer Tools](#developer-tools) (47 top · 140 new)
+- [Appearance](#appearance) (69 top · 113 new)
 - [Other](#other) (10 top · 56 new)
 - [Kids](#kids) (2)
 
@@ -36,110 +36,126 @@
 
 ### Widgets
 
+- **[Quattrolitaire](https://github.com/28allday/Quattrolitaire)** : Klondike solitaire as a native Omarchy shell plugin — panel + bar widget, with a bundled art-deco car deck.
+  - ⭐ **32** · 🍴 2 · Last updated: `2026-12-06` · `omarchy plugin add 28allday/Quattrolitaire --enable`
+- **[omarchy-chromecast](https://github.com/HackXIt/omarchy-chromecast)** : Omarchy Quattro Chromecast bar plugin backed by Chromium Cast/CDP
+  - ⭐ **4** · 🍴 2 · Last updated: `2026-12-06` · `omarchy plugin add HackXIt/omarchy-chromecast --enable`
+- **[omarchy-switcharoo](https://github.com/gabrielvincent/omarchy-switcharoo)** : A native Omarchy window switcher with MRU ordering and Vim-style grid navigation
+  - ⭐ **3** · 🍴 1 · Last updated: `2026-12-06` · `omarchy plugin add gabrielvincent/omarchy-switcharoo --enable`
+- **[omarchy-calendar](https://github.com/tmn73/omarchy-calendar)** : A clock for your Omarchy bar that knows what is next. Google Calendar, or any source you like.
+  - ⭐ **55** · 🍴 38 · Last updated: `2026-12-05` · `omarchy plugin add tmn73/omarchy-calendar --enable`
+- **[Omaspaces](https://github.com/DanielLob-o/Omaspaces)** : A workspaces plugin showcasing what you have on each one.
+  - ⭐ **3** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add DanielLob-o/Omaspaces --enable`
+- **[ai-usagebar](https://github.com/akitaonrails/ai-usagebar)** : Rust-based waybar widget to monitor status of Claude, GPT, GLM, OpenRouter plans/credits - inspired by claudebar/codexbar
+  - ⭐ **828** · 🍴 207 · Last updated: `2026-12-04` · `omarchy plugin add akitaonrails/ai-usagebar --enable`
+- **[omarchy-flight-radar](https://github.com/yuters/omarchy-flight-radar)** : Live aircraft overhead on a micro-radar style scope, with an overhead badge and notifications. An Omarchy bar plugin. Works without an account.
+  - ⭐ **13** · 🍴 3 · Last updated: `2026-12-04` · `omarchy plugin add yuters/omarchy-flight-radar --enable`
+- **[omarchy-youtube-player](https://github.com/brm-src/omarchy-youtube-player)** : A focused YouTube player for the Omarchy bar with an anchored top-right popup, PiP, and audio-only playback
+  - ⭐ **4** · 🍴 3 · Last updated: `2026-12-04` · `omarchy plugin add brm-src/omarchy-youtube-player --enable`
+- **[omarchy-hardware-info-plugin](https://github.com/gladimdim/omarchy-hardware-info-plugin)** : Omarchy hardware info plugin
+  - ⭐ **4** · 🍴 2 · Last updated: `2026-12-04` · `omarchy plugin add gladimdim/omarchy-hardware-info-plugin --enable`
 - **[jellyfin-nowplaying](https://github.com/Kyrunner/jellyfin-nowplaying)** : Omarchy 4 bar widget: who is watching Jellyfin, and whether the server is transcoding for them. Read-only.
-  - ⭐ **4** · 🍴 0 · Last updated: `2026-11-29` · `omarchy plugin add Kyrunner/jellyfin-nowplaying --enable`
+  - ⭐ **4** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add Kyrunner/jellyfin-nowplaying --enable`
+- **[omarchy-x-panel](https://github.com/avillagran/omarchy-x-panel)** : Simple and easy to use X.com Panel
+  - ⭐ **3** · 🍴 2 · Last updated: `2026-12-04` · `omarchy plugin add avillagran/omarchy-x-panel --enable`
+- **[omaproton-vpn](https://github.com/grichard99/omaproton-vpn)** : OmaProton VPN: Proton VPN, built for Omarchy. No terminal, one click to connect, wears every theme.
+  - ⭐ **84** · 🍴 10 · Last updated: `2026-12-03` · `omarchy plugin add grichard99/omaproton-vpn --enable`
+- **[blow-off-some-steam](https://github.com/erikrjohansson/blow-off-some-steam)** : Omarchy plugin.
+  - ⭐ **19** · 🍴 2 · Last updated: `2026-12-03` · `omarchy plugin add erikrjohansson/blow-off-some-steam --enable`
+- **[agent-orchestr](https://github.com/meviusisback/agent-orchestr)** : Live monitor and workspace orchestrator for AI coding agents (Herdr, OMP, Hermes, Claude, Codex) in the Omarchy bar
+  - ⭐ **24** · 🍴 7 · Last updated: `2026-12-02` · `omarchy plugin add meviusisback/agent-orchestr --enable`
+- **[tickerbar](https://github.com/mryll/tickerbar)** : Market prices for Waybar and the Omarchy shell. Crypto, stocks, indices, forex, and BYMA. No API key. Rust, AUR.
+  - ⭐ **12** · 🍴 3 · Last updated: `2026-12-02` · `omarchy plugin add mryll/tickerbar --enable`
+- **[omarchy-privacy-devices](https://github.com/bolens/omarchy-privacy-devices)** : Configurable Omarchy Shell privacy indicators and controls for microphones, audio output, cameras, location, screen sharing, screenshots, and recording
+  - ⭐ **5** · 🍴 1 · Last updated: `2026-12-02` · `omarchy plugin add bolens/omarchy-privacy-devices --enable`
+- **[omarchy-ai-subs](https://github.com/meviusisback/omarchy-ai-subs)** : AI subscription usage/balance in the Omarchy bar — meter bars, credit balances, live reset countdowns (OpenCode Go, OpenRouter, Claude, Codex + more)
+  - ⭐ **4** · 🍴 0 · Last updated: `2026-12-02` · `omarchy plugin add meviusisback/omarchy-ai-subs --enable`
+- **[omarchy-tesla](https://github.com/jankeesvw/omarchy-tesla)** : Your Tesla in the Omarchy bar: where it is, how full it is, and how far that gets you. Without keeping the car awake.
+  - ⭐ **77** · 🍴 8 · Last updated: `2026-12-01` · `omarchy plugin add jankeesvw/omarchy-tesla --enable`
+- **[syncshell](https://github.com/omarchy-QOL/syncshell)** : See sync health, open folders, control the service, and manage Syncthing from the Omarchy bar.
+  - ⭐ **48** · 🍴 7 · Last updated: `2026-12-01` · `omarchy plugin add omarchy-QOL/syncshell --enable`
+- **[omarchy-mpris](https://github.com/crmne/omarchy-mpris)** : Media controls for the Omarchy bar with album art, now-playing metadata, and playback buttons
+  - ⭐ **25** · 🍴 8 · Last updated: `2026-12-01` · `omarchy plugin add crmne/omarchy-mpris --enable`
+- **[omarchy-bongocat](https://github.com/HANCORE-linux/omarchy-bongocat)** : Type with BongoCat
+  - ⭐ **15** · 🍴 2 · Last updated: `2026-12-01` · `omarchy plugin add HANCORE-linux/omarchy-bongocat --enable`
+- **[omarchy-active-window](https://github.com/crmne/omarchy-active-window)** : Omarchy Quattro active-window bar widget with real app icons and saturation controls
+  - ⭐ **12** · 🍴 4 · Last updated: `2026-12-01` · `omarchy plugin add crmne/omarchy-active-window --enable`
+- **[omarchy-agent-bar](https://github.com/othavi0/omarchy-agent-bar)** : AI quota in your Omarchy bar. Claude, Codex, Amp, Grok and Antigravity chips with usage windows and reset countdowns.
+  - ⭐ **11** · 🍴 3 · Last updated: `2026-12-01` · `omarchy plugin add othavi0/omarchy-agent-bar --enable`
+- **[omarchy-lyrics](https://github.com/crmne/omarchy-lyrics)** : Lyrics for whatever is playing on the Omarchy bar, highlighted in time with the song
+  - ⭐ **7** · 🍴 3 · Last updated: `2026-12-01` · `omarchy plugin add crmne/omarchy-lyrics --enable`
+- **[omarchy-ultimate-guitar](https://github.com/crmne/omarchy-ultimate-guitar)** : Shows the Ultimate Guitar tab for whatever is playing on the Omarchy bar, with auto-scroll, a version switcher, and text sizing
+  - ⭐ **5** · 🍴 0 · Last updated: `2026-12-01` · `omarchy plugin add crmne/omarchy-ultimate-guitar --enable`
+- **[omarchy-stripe-mrr](https://github.com/jankeesvw/omarchy-stripe-mrr)** : Omarchy plugin.
+  - ⭐ **3** · 🍴 0 · Last updated: `2026-12-01` · `omarchy plugin add jankeesvw/omarchy-stripe-mrr --enable`
+- **[miguel.cyberghost](https://github.com/27mfp/miguel.cyberghost)** : CyberGhost VPN bar widget and popup panel for Omarchy shell (Quickshell) — native WireGuard, country switching, server modes
+  - ⭐ **5** · 🍴 0 · Last updated: `2026-11-30` · `omarchy plugin add 27mfp/miguel.cyberghost --enable`
 - **[omakvn](https://github.com/yarikov/omakvn)** : Native Omarchy 4 bar plugin for kvn-tui
   - ⭐ **3** · 🍴 0 · Last updated: `2026-11-29` · `omarchy plugin add yarikov/omakvn --enable`
-- **[syncshell](https://github.com/omarchy-QOL/syncshell)** : See sync health, open folders, control the service, and manage Syncthing from the Omarchy bar.
-  - ⭐ **48** · 🍴 6 · Last updated: `2026-11-28` · `omarchy plugin add omarchy-QOL/syncshell --enable`
-- **[ai-usagebar](https://github.com/akitaonrails/ai-usagebar)** : Rust-based waybar widget to monitor status of Claude, GPT, GLM, OpenRouter plans/credits - inspired by claudebar/codexbar
-  - ⭐ **813** · 🍴 199 · Last updated: `2026-11-27` · `omarchy plugin add akitaonrails/ai-usagebar --enable`
-- **[omarchy-mpris](https://github.com/crmne/omarchy-mpris)** : Media controls for the Omarchy bar with album art, now-playing metadata, and playback buttons
-  - ⭐ **25** · 🍴 8 · Last updated: `2026-11-27` · `omarchy plugin add crmne/omarchy-mpris --enable`
-- **[omarchy-active-window](https://github.com/crmne/omarchy-active-window)** : Omarchy Quattro active-window bar widget with real app icons and saturation controls
-  - ⭐ **10** · 🍴 4 · Last updated: `2026-11-27` · `omarchy plugin add crmne/omarchy-active-window --enable`
-- **[omarchy-lyrics](https://github.com/crmne/omarchy-lyrics)** : Lyrics for whatever is playing on the Omarchy bar, highlighted in time with the song
-  - ⭐ **6** · 🍴 3 · Last updated: `2026-11-27` · `omarchy plugin add crmne/omarchy-lyrics --enable`
-- **[omarchy-ultimate-guitar](https://github.com/crmne/omarchy-ultimate-guitar)** : Shows the Ultimate Guitar tab for whatever is playing on the Omarchy bar, with auto-scroll, a version switcher, and text sizing
-  - ⭐ **5** · 🍴 0 · Last updated: `2026-11-27` · `omarchy plugin add crmne/omarchy-ultimate-guitar --enable`
-- **[Omaspaces](https://github.com/DanielLob-o/Omaspaces)** : A workspaces plugin showcasing what you have on each one.
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-11-27` · `omarchy plugin add DanielLob-o/Omaspaces --enable`
-- **[miguel.cyberghost](https://github.com/27mfp/miguel.cyberghost)** : CyberGhost VPN bar widget and popup panel for Omarchy shell (Quickshell) — native WireGuard, country switching, server modes
-  - ⭐ **5** · 🍴 0 · Last updated: `2026-11-26` · `omarchy plugin add 27mfp/miguel.cyberghost --enable`
-- **[omarchy-x-panel](https://github.com/avillagran/omarchy-x-panel)** : Simple and easy to use X.com Panel
-  - ⭐ **3** · 🍴 2 · Last updated: `2026-11-26` · `omarchy plugin add avillagran/omarchy-x-panel --enable`
+- **[omarchy-luna](https://github.com/salmun-nister/omarchy-luna)** : Lunar companion for the Omarchy bar: live moon phase pill with a stylized popup
+  - ⭐ **4** · 🍴 0 · Last updated: `2026-11-27` · `omarchy plugin add salmun-nister/omarchy-luna --enable`
 - **[omarchy-keyboard-layout](https://github.com/omarchy-QOL/omarchy-keyboard-layout)** : Pulsing keyboard layout indicator and native picker for Omarchy Quattro.
   - ⭐ **7** · 🍴 6 · Last updated: `2026-11-25` · `omarchy plugin add omarchy-QOL/omarchy-keyboard-layout --enable`
 - **[omarchy-modelusage](https://github.com/DigitalPals/omarchy-modelusage)** : Omarchy quota, activity, and estimated API-cost monitoring for Claude Code, OpenAI Codex, and Kimi Code.
   - ⭐ **6** · 🍴 4 · Last updated: `2026-11-25` · `omarchy plugin add DigitalPals/omarchy-modelusage --enable`
-- **[omarchy-privacy-devices](https://github.com/bolens/omarchy-privacy-devices)** : Configurable Omarchy Shell privacy indicators and controls for microphones, audio output, cameras, location, screen sharing, screenshots, and recording
-  - ⭐ **5** · 🍴 0 · Last updated: `2026-11-25` · `omarchy plugin add bolens/omarchy-privacy-devices --enable`
 - **[WorkspaceIcons](https://github.com/SaifOmar/WorkspaceIcons)** : Omarchy plugin.
   - ⭐ **4** · 🍴 3 · Last updated: `2026-11-23` · `omarchy plugin add SaifOmar/WorkspaceIcons --enable`
-- **[omarchy-calendar](https://github.com/tmn73/omarchy-calendar)** : A clock for your Omarchy bar that knows what is next. Google Calendar, or any source you like.
-  - ⭐ **53** · 🍴 37 · Last updated: `2026-11-22` · `omarchy plugin add tmn73/omarchy-calendar --enable`
 - **[omarchy-plugin-containers](https://github.com/Leyanora/omarchy-plugin-containers)** : Manage and group plugins to unclog your widget bar
   - ⭐ **4** · 🍴 1 · Last updated: `2026-11-22` · `omarchy plugin add Leyanora/omarchy-plugin-containers --enable`
-- **[agent-orchestr](https://github.com/meviusisback/agent-orchestr)** : Live monitor and workspace orchestrator for AI coding agents (Herdr, OMP, Hermes, Claude, Codex) in the Omarchy bar
-  - ⭐ **23** · 🍴 7 · Last updated: `2026-11-21` · `omarchy plugin add meviusisback/agent-orchestr --enable`
 - **[omarchy-gravity](https://github.com/mahziyarng98/omarchy-gravity)** : An orbital app launcher for the Omarchy shell: up to six apps on one turning ring, ranked by how often you actually launch them
   - ⭐ **6** · 🍴 1 · Last updated: `2026-11-21` · `omarchy plugin add mahziyarng98/omarchy-gravity --enable`
 - **[omargram](https://github.com/JoeJoeflyn/omargram)** : Native, lightweight Telegram status bar client for the Omarchy Quattro Desktop
   - ⭐ **3** · 🍴 3 · Last updated: `2026-11-21` · `omarchy plugin add JoeJoeflyn/omargram --enable`
-- **[omarchy-ai-subs](https://github.com/meviusisback/omarchy-ai-subs)** : AI subscription usage/balance in the Omarchy bar — meter bars, credit balances, live reset countdowns (OpenCode Go, OpenRouter, Claude, Codex + more)
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-11-19` · `omarchy plugin add meviusisback/omarchy-ai-subs --enable`
 - **[Omarchy-Spotify](https://github.com/stappmus/Omarchy-Spotify)** : Spotify in Quickshell—not Chromium. About 60 MB of RAM vs ~950 MB for the desktop client, with Omarchy themes, a built-in mini player, keyboard shortcuts, and Omasing lyrics.
-  - ⭐ **262** · 🍴 67 · Last updated: `2026-11-18` · `omarchy plugin add stappmus/Omarchy-Spotify --enable`
-- **[omarchy-agent-bar](https://github.com/othavi0/omarchy-agent-bar)** : AI quota in your Omarchy bar. Claude, Codex, Amp, Grok and Antigravity chips with usage windows and reset countdowns.
-  - ⭐ **10** · 🍴 2 · Last updated: `2026-11-18` · `omarchy plugin add othavi0/omarchy-agent-bar --enable`
+  - ⭐ **266** · 🍴 65 · Last updated: `2026-11-18` · `omarchy plugin add stappmus/Omarchy-Spotify --enable`
 - **[omash](https://github.com/ourongxing/omash)** : Clash TUI for Omarchy Quattro. Forked from clash-verge-rev, but TUI only.
-  - ⭐ **35** · 🍴 6 · Last updated: `2026-11-17` · `omarchy plugin add ourongxing/omash --enable`
+  - ⭐ **36** · 🍴 6 · Last updated: `2026-11-17` · `omarchy plugin add ourongxing/omash --enable`
 - **[oma-swiss](https://github.com/glasschan/oma-swiss)** : One bar icon, five Hyprland tools: Super⇄Alt swap, aspect ratio, looks, gaming, quick captures. Four UI languages.
   - ⭐ **5** · 🍴 0 · Last updated: `2026-11-17` · `omarchy plugin add glasschan/oma-swiss --enable`
-- **[omarchy-flight-radar](https://github.com/yuters/omarchy-flight-radar)** : Live aircraft overhead on a micro-radar style scope, with an overhead badge and notifications. An Omarchy bar plugin. Works without an account.
-  - ⭐ **13** · 🍴 3 · Last updated: `2026-11-16` · `omarchy plugin add yuters/omarchy-flight-radar --enable`
 - **[omarchy-clockwork](https://github.com/pjgeutjens/omarchy-clockwork)** : Stopwatch, countdown, alarm, intervals, and Pomodoro timer for the Omarchy bar
   - ⭐ **11** · 🍴 4 · Last updated: `2026-11-15` · `omarchy plugin add pjgeutjens/omarchy-clockwork --enable`
 - **[yet-another-active-window](https://github.com/ncc001/yet-another-active-window)** : A lightweight browser-tab-style multi-window widget for the Omarchy bar.
   - ⭐ **3** · 🍴 1 · Last updated: `2026-11-14` · `omarchy plugin add ncc001/yet-another-active-window --enable`
 - **[omarchy-radio-atlas](https://github.com/AksharP5/omarchy-radio-atlas)** : Explore live radio on a rotatable globe from the Omarchy bar.
-  - ⭐ **112** · 🍴 30 · Last updated: `2026-11-13` · `omarchy plugin add AksharP5/omarchy-radio-atlas --enable`
+  - ⭐ **114** · 🍴 32 · Last updated: `2026-11-13` · `omarchy plugin add AksharP5/omarchy-radio-atlas --enable`
 - **[omarchy-protoncalendar](https://github.com/itsmoorgrove/omarchy-protoncalendar)** : Proton Calendar in the Omarchy bar: month, week, and upcoming views, with a quick add that hands off to the web app.
   - ⭐ **8** · 🍴 4 · Last updated: `2026-11-13` · `omarchy plugin add itsmoorgrove/omarchy-protoncalendar --enable`
 - **[omarchy-linecast](https://github.com/ashuttl/omarchy-linecast)** : Omarchy bar-widget plugin for linecast — weather, sun, moon, and tide panels
   - ⭐ **7** · 🍴 3 · Last updated: `2026-11-13` · `omarchy plugin add ashuttl/omarchy-linecast --enable`
 - **[omarchy-whatsapp](https://github.com/srineshr1/omarchy-whatsapp)** : WhatsApp, docked in your bar: unread badge, clickable notifications, inline reply — no browser tab required.
-  - ⭐ **21** · 🍴 12 · Last updated: `2026-11-12` · `omarchy plugin add srineshr1/omarchy-whatsapp --enable`
+  - ⭐ **21** · 🍴 13 · Last updated: `2026-11-12` · `omarchy plugin add srineshr1/omarchy-whatsapp --enable`
 - **[omarchy-nearby](https://github.com/jfg96/omarchy-nearby)** : A native Omarchy/Quickshell widget for discovering nearby devices and sharing files over LocalSend.
   - ⭐ **20** · 🍴 4 · Last updated: `2026-11-12` · `omarchy plugin add jfg96/omarchy-nearby --enable`
 - **[omarchy-ghstats](https://github.com/srineshr1/omarchy-ghstats)** : GitHub contribution boxes and inbox notifications for the Omarchy bar
   - ⭐ **3** · 🍴 3 · Last updated: `2026-11-12` · `omarchy plugin add srineshr1/omarchy-ghstats --enable`
-- **[omaproton-vpn](https://github.com/grichard99/omaproton-vpn)** : OmaProton VPN: Proton VPN, built for Omarchy. No terminal, one click to connect, wears every theme.
-  - ⭐ **78** · 🍴 10 · Last updated: `2026-11-11` · `omarchy plugin add grichard99/omaproton-vpn --enable`
 - **[claudebar](https://github.com/mryll/claudebar)** : Claude Code usage limits for Waybar and the Omarchy shell. Session, weekly, per-model, and extra-usage costs. Bash, AUR.
   - ⭐ **63** · 🍴 8 · Last updated: `2026-11-11` · `omarchy plugin add mryll/claudebar --enable`
 - **[omarchy-workspace-name](https://github.com/jankeesvw/omarchy-workspace-name)** : Omarchy bar widget: name the current workspace, and see the name in the bar
-  - ⭐ **30** · 🍴 8 · Last updated: `2026-11-09` · `omarchy plugin add jankeesvw/omarchy-workspace-name --enable`
+  - ⭐ **31** · 🍴 8 · Last updated: `2026-11-09` · `omarchy plugin add jankeesvw/omarchy-workspace-name --enable`
 - **[omarchy-decent-workspaces](https://github.com/TheTrueFerret/omarchy-decent-workspaces)** : Omarchy Quattro bar widget: only the workspaces in use, on the monitor they belong to, with app icons beside the workspace number
-  - ⭐ **29** · 🍴 13 · Last updated: `2026-11-09` · `omarchy plugin add TheTrueFerret/omarchy-decent-workspaces --enable`
+  - ⭐ **30** · 🍴 14 · Last updated: `2026-11-09` · `omarchy plugin add TheTrueFerret/omarchy-decent-workspaces --enable`
 - **[omarchy-cliampui](https://github.com/thisisgm/omarchy-cliampui)** : cliamp in the Omarchy bar: now playing with album art, transport, in-panel Navidrome browsing, output routing, and whether the audio reaching the DAC is bit-perfect.
   - ⭐ **10** · 🍴 6 · Last updated: `2026-11-09` · `omarchy plugin add thisisgm/omarchy-cliampui --enable`
 - **[omarchy-discord](https://github.com/thisisgm/omarchy-discord)** : Discord in the Omarchy bar: attention badge, call state, volume, window focus, and memory footprint.
-  - ⭐ **7** · 🍴 5 · Last updated: `2026-11-09` · `omarchy plugin add thisisgm/omarchy-discord --enable`
-- **[omarchy-youtube-player](https://github.com/brm-src/omarchy-youtube-player)** : A focused YouTube player for the Omarchy bar with an anchored top-right popup, PiP, and audio-only playback
-  - ⭐ **4** · 🍴 3 · Last updated: `2026-11-09` · `omarchy plugin add brm-src/omarchy-youtube-player --enable`
+  - ⭐ **8** · 🍴 5 · Last updated: `2026-11-09` · `omarchy plugin add thisisgm/omarchy-discord --enable`
 - **[omarchy-dropdown-terminal](https://github.com/tuthan/omarchy-dropdown-terminal)** : Omarchy dropdown style terminal
   - ⭐ **11** · 🍴 2 · Last updated: `2026-11-08` · `omarchy plugin add tuthan/omarchy-dropdown-terminal --enable`
 - **[omarchy-protonvpn](https://github.com/tharinfernando/omarchy-protonvpn)** : Omarchy Menu Bar Plugin for ProtonVpn
   - ⭐ **5** · 🍴 1 · Last updated: `2026-11-06` · `omarchy plugin add tharinfernando/omarchy-protonvpn --enable`
 - **[omarchy-mihoro](https://github.com/huacnlee/omarchy-mihoro)** : Omarchy plugin to display Mihoro status.
-  - ⭐ **124** · 🍴 5 · Last updated: `2026-11-04` · `omarchy plugin add huacnlee/omarchy-mihoro --enable`
+  - ⭐ **127** · 🍴 5 · Last updated: `2026-11-04` · `omarchy plugin add huacnlee/omarchy-mihoro --enable`
 - **[omarchy-longbridge](https://github.com/longbridge/omarchy-longbridge)** : Longbridge plugin for Omarchy
   - ⭐ **5** · 🍴 0 · Last updated: `2026-11-04` · `omarchy plugin add longbridge/omarchy-longbridge --enable`
 - **[headway](https://github.com/ssandys/headway)** : An Omarchy Quickshell bar widget for showing next-train countdowns for saved NYC subway stations, with MTA service alerts for the routes you ride. Pure QML/JS — no interpreter, no API key.
   - ⭐ **3** · 🍴 1 · Last updated: `2026-11-01` · `omarchy plugin add ssandys/headway --enable`
 - **[omarchy-goatcounter-plugin](https://github.com/sspaeti/omarchy-goatcounter-plugin)** : Beautiful Website statistic for Goatcounter for Omarchy
   - ⭐ **3** · 🍴 0 · Last updated: `2026-11-01` · `omarchy plugin add sspaeti/omarchy-goatcounter-plugin --enable`
-- **[omarchy-switcharoo](https://github.com/gabrielvincent/omarchy-switcharoo)** : A native Omarchy window switcher with MRU ordering and Vim-style grid navigation
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-10-31` · `omarchy plugin add gabrielvincent/omarchy-switcharoo --enable`
 - **[so.den](https://github.com/SaifOmar/so.den)** : Windows-style overflow flyout for Omarchy — tuck away tray apps & bar plugins behind one chevron
-  - ⭐ **5** · 🍴 2 · Last updated: `2026-10-27` · `omarchy plugin add SaifOmar/so.den --enable`
+  - ⭐ **6** · 🍴 4 · Last updated: `2026-10-27` · `omarchy plugin add SaifOmar/so.den --enable`
 - **[micromachee](https://github.com/Pixygon/micromachee)** : A tiny 8-bit fantasy console that lives in your bar. 128x128, 8 colours, one Lua file per game.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-10-26` · `omarchy plugin add Pixygon/micromachee --enable`
 - **[meteobar](https://github.com/mryll/meteobar)** : Weather forecasts from Open-Meteo for Waybar and the Omarchy shell. No API key. Rust, AUR.
-  - ⭐ **14** · 🍴 5 · Last updated: `2026-10-22` · `omarchy plugin add mryll/meteobar --enable`
-- **[tickerbar](https://github.com/mryll/tickerbar)** : Market prices for Waybar and the Omarchy shell. Crypto, stocks, indices, forex, and BYMA. No API key. Rust, AUR.
-  - ⭐ **11** · 🍴 2 · Last updated: `2026-10-22` · `omarchy plugin add mryll/tickerbar --enable`
+  - ⭐ **14** · 🍴 6 · Last updated: `2026-10-22` · `omarchy plugin add mryll/meteobar --enable`
 - **[omarchy-ai-usage-bar](https://github.com/gladimdim/omarchy-ai-usage-bar)** : AI Usage Bar — an old-school ASCII progress bar widget for the Omarchy dock that tracks usage, quotas and rate limits for Claude Code, Grok, Codex, Antigravity and other AI providers
   - ⭐ **7** · 🍴 3 · Last updated: `2026-10-22` · `omarchy plugin add gladimdim/omarchy-ai-usage-bar --enable`
 - **[omarchy-catholic-reference](https://github.com/whelanh/omarchy-catholic-reference)** : An Omarchy Quattro bar widget: Douay-Rheims Bible and Catechism search, prayers, daily Mass readings, and the Liturgy of the Hours
@@ -149,43 +165,33 @@
 - **[codexbar](https://github.com/mryll/codexbar)** : OpenAI Codex CLI usage limits for Waybar and the Omarchy shell. Session, weekly, code review, and credits. Bash, AUR.
   - ⭐ **19** · 🍴 4 · Last updated: `2026-10-15` · `omarchy plugin add mryll/codexbar --enable`
 - **[lantern](https://github.com/OldJobobo/lantern)** : Early-1980s CRT interactive fiction panel for Omarchy Quattro
-  - ⭐ **4** · 🍴 0 · Last updated: `2026-10-14` · `omarchy plugin add OldJobobo/lantern --enable`
+  - ⭐ **6** · 🍴 0 · Last updated: `2026-10-14` · `omarchy plugin add OldJobobo/lantern --enable`
 - **[jalali-calendar](https://github.com/mahziyarng98/jalali-calendar)** : Jalali (Solar Hijri) date in the Omarchy bar, with a Finglish month calendar and Iranian holidays
   - ⭐ **3** · 🍴 0 · Last updated: `2026-10-13` · `omarchy plugin add mahziyarng98/jalali-calendar --enable`
 - **[omarchy-markets](https://github.com/tcballard/omarchy-markets)** : Omarchy Markets builds on the ticker-first pattern established by omarchy-stocks, then adds omakase profiles, native management, offline resilience and a stricter long-running service contract.
   - ⭐ **15** · 🍴 2 · Last updated: `2026-10-12` · `omarchy plugin add tcballard/omarchy-markets --enable`
-- **[omarchy-chromecast](https://github.com/HackXIt/omarchy-chromecast)** : Omarchy Quattro Chromecast bar plugin backed by Chromium Cast/CDP
-  - ⭐ **4** · 🍴 2 · Last updated: `2026-10-11` · `omarchy plugin add HackXIt/omarchy-chromecast --enable`
 - **[big-cheese](https://github.com/OldJobobo/big-cheese)** : Shake your cursor to reveal one crisp, enlarged pointer in Omarchy.
   - ⭐ **4** · 🍴 0 · Last updated: `2026-10-10` · `omarchy plugin add OldJobobo/big-cheese --enable`
-- **[omarchy-tesla](https://github.com/jankeesvw/omarchy-tesla)** : Your Tesla in the Omarchy bar: where it is, how full it is, and how far that gets you. Without keeping the car awake.
-  - ⭐ **75** · 🍴 8 · Last updated: `2026-10-09` · `omarchy plugin add jankeesvw/omarchy-tesla --enable`
 - **[omarchy-unifi-protect](https://github.com/jankeesvw/omarchy-unifi-protect)** : Omarchy bar widget: watch your UniFi Protect cameras from the bar
   - ⭐ **20** · 🍴 6 · Last updated: `2026-10-09` · `omarchy plugin add jankeesvw/omarchy-unifi-protect --enable`
 - **[omasweeper](https://github.com/jankeesvw/omasweeper)** : Minesweeper as an Omarchy shell plugin, drawn like a TUI
   - ⭐ **15** · 🍴 2 · Last updated: `2026-10-09` · `omarchy plugin add jankeesvw/omasweeper --enable`
-- **[omarchy-stripe-mrr](https://github.com/jankeesvw/omarchy-stripe-mrr)** : Omarchy plugin.
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-10-09` · `omarchy plugin add jankeesvw/omarchy-stripe-mrr --enable`
 - **[omarchy-codexbar](https://github.com/felixzsh/omarchy-codexbar)** : take advantage of all 67+ ai providers that codexbar already implement but in omarchy!
-  - ⭐ **5** · 🍴 2 · Last updated: `2026-10-08` · `omarchy plugin add felixzsh/omarchy-codexbar --enable`
+  - ⭐ **5** · 🍴 3 · Last updated: `2026-10-08` · `omarchy plugin add felixzsh/omarchy-codexbar --enable`
 - **[auto-workspace](https://github.com/yesheytenzin/auto-workspace)** : Auto-launch apps on workspaces at boot for Omarchy — assign YouTube to WS1, Code to WS2, etc. Multiple apps per workspace, silent launch.
-  - ⭐ **5** · 🍴 1 · Last updated: `2026-10-08` · `omarchy plugin add yesheytenzin/auto-workspace --enable`
-- **[blow-off-some-steam](https://github.com/erikrjohansson/blow-off-some-steam)** : Omarchy plugin.
-  - ⭐ **20** · 🍴 2 · Last updated: `2026-10-07` · `omarchy plugin add erikrjohansson/blow-off-some-steam --enable`
+  - ⭐ **4** · 🍴 1 · Last updated: `2026-10-08` · `omarchy plugin add yesheytenzin/auto-workspace --enable`
 - **[Omarchy-drawer](https://github.com/alyayman921/UNMAINTAINED-Omarchy-drawer)** : Omarchy plugin.
   - ⭐ **10** · 🍴 3 · Last updated: `2026-10-06` · `omarchy plugin add alyayman921/UNMAINTAINED-Omarchy-drawer --enable`
 - **[omarchy-apple-music](https://github.com/melonamin/omarchy-apple-music)** : A theme-aware Apple Music dropdown for Omarchy with compact queue controls, a live PipeWire spectrum, and a mini-player.
   - ⭐ **3** · 🍴 3 · Last updated: `2026-10-05` · `omarchy plugin add melonamin/omarchy-apple-music --enable`
 - **[omarchy-onscreen-keyboard](https://github.com/abdxdev/omarchy-onscreen-keyboard)** : A clickable QWERTY keyboard panel for the Omarchy Quattro bar. :p1:s1
-  - ⭐ **6** · 🍴 5 · Last updated: `2026-10-04` · `omarchy plugin add abdxdev/omarchy-onscreen-keyboard --enable`
+  - ⭐ **7** · 🍴 5 · Last updated: `2026-10-04` · `omarchy plugin add abdxdev/omarchy-onscreen-keyboard --enable`
 - **[omarchy-protonpass](https://github.com/josh2c/omarchy-protonpass)** : Proton Pass login search and safe clipboard copy for the Omarchy bar, via Proton's official pass-cli.
   - ⭐ **14** · 🍴 4 · Last updated: `2026-10-02` · `omarchy plugin add josh2c/omarchy-protonpass --enable`
-- **[omarchy-hardware-info-plugin](https://github.com/gladimdim/omarchy-hardware-info-plugin)** : Omarchy hardware info plugin
-  - ⭐ **4** · 🍴 2 · Last updated: `2026-09-30` · `omarchy plugin add gladimdim/omarchy-hardware-info-plugin --enable`
 - **[omarchy-projector-cast](https://github.com/JeffCortez23/omarchy-projector-cast)** : 📽️ 1-click Miracast screen mirroring & projector tuning widget for Omarchy Linux with HiDPI presets
   - ⭐ **4** · 🍴 1 · Last updated: `2026-09-30` · `omarchy plugin add JeffCortez23/omarchy-projector-cast --enable`
 - **[omarchy-taskbar](https://github.com/joeyvigil/omarchy-taskbar)** : Pinned app launcher for the Omarchy bar: click to launch or focus, with running-state indicators. Pin and unpin from the bar itself.
-  - ⭐ **6** · 🍴 6 · Last updated: `2026-09-29` · `omarchy plugin add joeyvigil/omarchy-taskbar --enable`
+  - ⭐ **6** · 🍴 5 · Last updated: `2026-09-29` · `omarchy plugin add joeyvigil/omarchy-taskbar --enable`
 - **[omarchy-ask-deepseek](https://github.com/henksys/omarchy-ask-deepseek)** : Chat with DeepSeek from your Omarchy desktop with or without history context
   - ⭐ **4** · 🍴 0 · Last updated: `2026-09-29` · `omarchy plugin add henksys/omarchy-ask-deepseek --enable`
 - **[omarchy-podcasts](https://github.com/Bottelet/omarchy-podcasts)** : A podcast client for the Omarchy bar: episode inbox with quick triage, queue playback via mpv with voice boost and per-show speed, chapters, and OPML import/export.
@@ -193,7 +199,7 @@
 - **[intemporel](https://github.com/pomartel/intemporel)** : Intemporel — An Omarchy 4 QuickShell Calendar Plugin
   - ⭐ **3** · 🍴 1 · Last updated: `2026-09-28` · `omarchy plugin add pomartel/intemporel --enable`
 - **[omarchy-tray](https://github.com/TyRichards/omarchy-tray)** : A better Omarchy system tray: drag any bar widget into its slide-out drawer
-  - ⭐ **59** · 🍴 20 · Last updated: `2026-09-25` · `omarchy plugin add TyRichards/omarchy-tray --enable`
+  - ⭐ **59** · 🍴 21 · Last updated: `2026-09-25` · `omarchy plugin add TyRichards/omarchy-tray --enable`
 - **[omaprayers](https://github.com/salemsayed/omaprayers)** : Prayer times for the Omarchy bar: a to-scale day strip or a ruled timetable, Arabic and English, offline cache and notifications.
   - ⭐ **8** · 🍴 4 · Last updated: `2026-09-22` · `omarchy plugin add salemsayed/omaprayers --enable`
 - **[celestune-bar](https://github.com/FlipZ3ro/celestune-bar)** : Unified Omarchy bar widget with weather, calendar, and MPRIS media controls
@@ -203,23 +209,21 @@
 - **[vision-hub](https://github.com/tobiasz-p/vision-hub)** : Live view of RTSP IP cameras for Omarchy / Quickshell — bar health widget, multi-camera grid, and cinema focus view.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-09-20` · `omarchy plugin add tobiasz-p/vision-hub --enable`
 - **[omarchy-vpn](https://github.com/jkoestinger/omarchy-vpn)** : VPN status and switching in the Omarchy bar, across whichever VPN tools are installed.
-  - ⭐ **40** · 🍴 18 · Last updated: `2026-09-19` · `omarchy plugin add jkoestinger/omarchy-vpn --enable`
+  - ⭐ **40** · 🍴 19 · Last updated: `2026-09-19` · `omarchy plugin add jkoestinger/omarchy-vpn --enable`
 - **[omarchy-netbird](https://github.com/vstoms/omarchy-netbird)** : NetBird status and peer controls for the Omarchy bar
   - ⭐ **9** · 🍴 3 · Last updated: `2026-09-18` · `omarchy plugin add vstoms/omarchy-netbird --enable`
 - **[omarqui](https://github.com/MarcusPelo/omarqui)** : An Omarchy bar widget for Qui, the self-hosted qBittorrent management dashboard. See aggregate torrent speed and status at a glance, and manage torrents across all your qBittorrent instances without leaving the desktop.
   - ⭐ **3** · 🍴 1 · Last updated: `2026-09-17` · `omarchy plugin add MarcusPelo/omarqui --enable`
 - **[omaherdr](https://github.com/njpatel/omaherdr)** : herdr in the Omarchy bar
-  - ⭐ **9** · 🍴 1 · Last updated: `2026-09-16` · `omarchy plugin add njpatel/omaherdr --enable`
+  - ⭐ **9** · 🍴 2 · Last updated: `2026-09-16` · `omarchy plugin add njpatel/omaherdr --enable`
 - **[omarchy-weather-radar](https://github.com/eduardodallecort/omarchy-weather-radar)** : Live weather radar in the Omarchy bar, with a two-hour loop and optional storm alerts. No account, no API key.
-  - ⭐ **12** · 🍴 8 · Last updated: `2026-09-15` · `omarchy plugin add eduardodallecort/omarchy-weather-radar --enable`
+  - ⭐ **12** · 🍴 9 · Last updated: `2026-09-15` · `omarchy plugin add eduardodallecort/omarchy-weather-radar --enable`
 - **[omarchy-agent-usage](https://github.com/robzolkos/omarchy-agent-usage)** : Weekly Claude and Codex usage, reset countdowns, and prorated pace for the Omarchy bar
   - ⭐ **7** · 🍴 3 · Last updated: `2026-09-15` · `omarchy plugin add robzolkos/omarchy-agent-usage --enable`
 - **[omajam](https://github.com/matjam/omajam)** : rmpc style music player for mpd
   - ⭐ **6** · 🍴 1 · Last updated: `2026-09-15` · `omarchy plugin add matjam/omajam --enable`
 - **[omarchy-markets](https://github.com/CostaFot/omarchy-markets)** : Stocks, crypto and currencies in the Omarchy bar — a port of the Markets extension for Command Palette
   - ⭐ **6** · 🍴 0 · Last updated: `2026-09-15` · `omarchy plugin add CostaFot/omarchy-markets --enable`
-- **[omarchy-bongocat](https://github.com/HANCORE-linux/omarchy-bongocat)** : Type with BongoCat
-  - ⭐ **15** · 🍴 2 · Last updated: `2026-09-14` · `omarchy plugin add HANCORE-linux/omarchy-bongocat --enable`
 - **[weather](https://github.com/guiestrela/weather)** : Omarchy plugin.
   - ⭐ **7** · 🍴 5 · Last updated: `2026-09-14` · `omarchy plugin add guiestrela/weather --enable`
 - **[omarchy-routstr](https://github.com/babdbtc/omarchy-routstr)** : Omarchy plugin for buying Routstr AI inference privately. Pay per request with Lightning or Cashu. No account, no KYC.
@@ -241,7 +245,7 @@
 - **[live-f1](https://github.com/marconn01/live-f1)** : Omarchy plugin.
   - ⭐ **4** · 🍴 1 · Last updated: `2026-09-07` · `omarchy plugin add marconn01/live-f1 --enable`
 - **[omarchy-jellyfin-music-plugin](https://github.com/andreas-bylund/omarchy-jellyfin-music-plugin)** : Play music from your Jellyfin server straight from the Omarchy bar. Now playing, transport, search and browsing, streamed through mpv so MPRIS and the media keys just work.
-  - ⭐ **15** · 🍴 6 · Last updated: `2026-09-05` · `omarchy plugin add andreas-bylund/omarchy-jellyfin-music-plugin --enable`
+  - ⭐ **15** · 🍴 7 · Last updated: `2026-09-05` · `omarchy plugin add andreas-bylund/omarchy-jellyfin-music-plugin --enable`
 - **[omarchy-world-clock](https://github.com/olivoil/omarchy-world-clock)** : Omarchy plugin.
   - ⭐ **11** · 🍴 2 · Last updated: `2026-09-05` · `omarchy plugin add olivoil/omarchy-world-clock --enable`
 - **[prettyzap](https://github.com/prettyletto/prettyzap)** : Omarchy plugin.
@@ -273,9 +277,9 @@
 - **[omarchy-workspaces-jap](https://github.com/TyRichards/omarchy-workspaces-jap)** : Japanese numeral workspace indicators for the Omarchy Quattro bar
   - ⭐ **8** · 🍴 1 · Last updated: `2026-08-31` · `omarchy plugin add TyRichards/omarchy-workspaces-jap --enable`
 - **[omarchy-norvpn-plugin](https://github.com/guiestrela/omarchy-norvpn-plugin)** : Omarchy plugin.
-  - ⭐ **7** · 🍴 1 · Last updated: `2026-08-31` · `omarchy plugin add guiestrela/omarchy-norvpn-plugin --enable`
+  - ⭐ **8** · 🍴 1 · Last updated: `2026-08-31` · `omarchy plugin add guiestrela/omarchy-norvpn-plugin --enable`
 - **[omarchy-spectrum](https://github.com/pennyfx/omarchy-spectrum)** : Cava audio spectrum widget for the Omarchy Quattro bar
-  - ⭐ **4** · 🍴 1 · Last updated: `2026-08-31` · `omarchy plugin add pennyfx/omarchy-spectrum --enable`
+  - ⭐ **4** · 🍴 0 · Last updated: `2026-08-31` · `omarchy plugin add pennyfx/omarchy-spectrum --enable`
 - **[omarchy-input-sources](https://github.com/ronaldlangeveld/omarchy-input-sources)** : macOS-style input source switcher for the Omarchy bar, backed by fcitx5
   - ⭐ **4** · 🍴 0 · Last updated: `2026-08-31` · `omarchy plugin add ronaldlangeveld/omarchy-input-sources --enable`
 - **[Omarchy-Proton-Mail](https://github.com/686f6c61/Omarchy-Proton-Mail)** : Omarchy shell plugin: Proton Mail unread count in the bar, recent-messages dropdown and desktop notifications. No extension, no Bridge. Works with free Proton accounts and Domains.
@@ -297,7 +301,7 @@
 - **[omarchy-rocketlauncher](https://github.com/kenhara/omarchy-rocketlauncher)** : Launch Desk — Falcon & Starship launch desk for Omarchy (unofficial). Flip-digit stats, countdown, mission detail, Watch.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add kenhara/omarchy-rocketlauncher --enable`
 - **[omarchy-hermes-harness](https://github.com/archer-clawbot/omarchy-hermes-harness)** : Omarchy plugin.
-  - ⭐ **26** · 🍴 6 · Last updated: `2026-08-27` · `omarchy plugin add archer-clawbot/omarchy-hermes-harness --enable`
+  - ⭐ **27** · 🍴 6 · Last updated: `2026-08-27` · `omarchy plugin add archer-clawbot/omarchy-hermes-harness --enable`
 - **[omarchy-network-shares](https://github.com/isaact135/omarchy-network-shares)** : Omarchy shell plugin: mount, browse, and manage SMB/CIFS network shares from the bar
   - ⭐ **4** · 🍴 1 · Last updated: `2026-08-26` · `omarchy plugin add isaact135/omarchy-network-shares --enable`
 - **[omarchy-crypto-pulse](https://github.com/guettoblasterr/omarchy-crypto-pulse)** : A compact crypto, DeFi, network, and Treasury market pulse for Omarchy Quattro.
@@ -309,15 +313,13 @@
 - **[omarchy-f1-schedule](https://github.com/AnthonyPoschen/omarchy-f1-schedule)** : Omarchy shell plugin: F1 weekend schedule and session start alerts
   - ⭐ **3** · 🍴 0 · Last updated: `2026-08-25` · `omarchy plugin add AnthonyPoschen/omarchy-f1-schedule --enable`
 - **[omarchy-scripture-scroller](https://github.com/theNetworkChuck/omarchy-scripture-scroller)** : An offline Omarchy bar ticker with 100 encouraging Berean Standard Bible passages
-  - ⭐ **11** · 🍴 3 · Last updated: `2026-08-24` · `omarchy plugin add theNetworkChuck/omarchy-scripture-scroller --enable`
+  - ⭐ **12** · 🍴 3 · Last updated: `2026-08-24` · `omarchy plugin add theNetworkChuck/omarchy-scripture-scroller --enable`
 - **[omarchy-localsend](https://github.com/cryptobredda/omarchy-localsend)** : Native LocalSend integration for Omarchy Shell
-  - ⭐ **8** · 🍴 8 · Last updated: `2026-08-24` · `omarchy plugin add cryptobredda/omarchy-localsend --enable`
+  - ⭐ **8** · 🍴 9 · Last updated: `2026-08-24` · `omarchy plugin add cryptobredda/omarchy-localsend --enable`
 - **[omarchy-workspace-apps](https://github.com/elixirblend/omarchy-workspace-apps)** : Compact Omarchy workspace widget showing active application icons
   - ⭐ **5** · 🍴 0 · Last updated: `2026-08-24` · `omarchy plugin add elixirblend/omarchy-workspace-apps --enable`
 - **[feishin-omarchy-plugin](https://github.com/nag3sy/feishin-omarchy-plugin)** : Omarchy bar-widget: now-playing, transport controls, volume, and library search for Feishin
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-08-23` · `omarchy plugin add nag3sy/feishin-omarchy-plugin --enable`
-- **[omarchy-downloads](https://github.com/roymelgarv/omarchy-downloads)** : Omarchy bar widget: recent downloads with live tracking, search, and quick actions
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add roymelgarv/omarchy-downloads --enable`
+  - ⭐ **3** · 🍴 2 · Last updated: `2026-08-23` · `omarchy plugin add nag3sy/feishin-omarchy-plugin --enable`
 - **[omarchy-apple-tv-remote](https://github.com/teevans/omarchy-apple-tv-remote)** : Keyboard-first Apple TV remote for the Omarchy Quattro bar
   - ⭐ **5** · 🍴 2 · Last updated: `2026-08-22` · `omarchy plugin add teevans/omarchy-apple-tv-remote --enable`
 - **[omaquake](https://github.com/rsoutar/omaquake)** : Seismic monitor plugin for Omarchy
@@ -341,7 +343,7 @@
 - **[omastream](https://github.com/yaredow/omastream)** : Lightweight YouTube discovery, embedded player, audio streamer, and queue-based download manager natively integrated into Omarchy Quickshell.
   - ⭐ **3** · 🍴 1 · Last updated: `2026-08-21` · `omarchy plugin add yaredow/omastream --enable`
 - **[sony-headphones-linux](https://github.com/VyomJain6904/sony-headphones-linux)** : Native Linux service, CLI, and optional Omarchy widget for Sony Sound Connect headphones
-  - ⭐ **14** · 🍴 4 · Last updated: `2026-08-20` · `omarchy plugin add VyomJain6904/sony-headphones-linux --enable`
+  - ⭐ **18** · 🍴 4 · Last updated: `2026-08-20` · `omarchy plugin add VyomJain6904/sony-headphones-linux --enable`
 - **[omarchy-cava-widget](https://github.com/twodogsdave/omarchy-cava-widget)** : Omarchy plugin.
   - ⭐ **4** · 🍴 1 · Last updated: `2026-08-20` · `omarchy plugin add twodogsdave/omarchy-cava-widget --enable`
 - **[omarchy-yt-downloader](https://github.com/dlpwaters/omarchy-yt-downloader)** : Omarchy bar plugin for compatible video, MP3 audio, and language-selectable transcript downloads
@@ -353,11 +355,9 @@
 - **[omarchy-now-playing](https://github.com/bjarneo/omarchy-now-playing)** : Omarchy plugin.
   - ⭐ **8** · 🍴 0 · Last updated: `2026-08-18` · `omarchy plugin add bjarneo/omarchy-now-playing --enable`
 - **[omarchy-stocks](https://github.com/5d0tal1gat0r/omarchy-stocks)** : Stock ticker tape with charts and currency switch for the Omarchy Quattro bar (Yahoo Finance, no API key)
-  - ⭐ **5** · 🍴 4 · Last updated: `2026-08-18` · `omarchy plugin add 5d0tal1gat0r/omarchy-stocks --enable`
+  - ⭐ **6** · 🍴 6 · Last updated: `2026-08-18` · `omarchy plugin add 5d0tal1gat0r/omarchy-stocks --enable`
 - **[omatulli](https://github.com/MarcusPelo/omatulli)** : An Omarchy bar widget for Tautulli, the Plex Media Server monitoring tool. See what's currently playing across your Plex server — movies, TV episodes and music — as stacked cards with posters, stream details, progress and ETA.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-08-18` · `omarchy plugin add MarcusPelo/omatulli --enable`
-- **[Quattrolitaire](https://github.com/28allday/Quattrolitaire)** : Klondike solitaire as a native Omarchy shell plugin — panel + bar widget, with a bundled art-deco car deck.
-  - ⭐ **32** · 🍴 2 · Last updated: `2026-08-17` · `omarchy plugin add 28allday/Quattrolitaire --enable`
 - **[patro](https://github.com/yogeshojha/patro)** : Nepali Calendar Widget for Omarchy
   - ⭐ **11** · 🍴 0 · Last updated: `2026-08-17` · `omarchy plugin add yogeshojha/patro --enable`
 - **[cam-stream](https://github.com/tomdavenport/cam-stream)** : Stream or record Omarchy Quattro with a movable, low-latency camera window—no OBS scene required.
@@ -371,7 +371,7 @@
 - **[omarchy-warp](https://github.com/tobi/omarchy-warp)** : Cloudflare WARP bar widget for Omarchy
   - ⭐ **7** · 🍴 1 · Last updated: `2026-08-15` · `omarchy plugin add tobi/omarchy-warp --enable`
 - **[omarchy-bible-verse-plugin](https://github.com/SteveHNH/omarchy-bible-verse-plugin)** : Omarchy (Quattro shell) bar-widget plugin showing a daily Bible verse from bible-api.com
-  - ⭐ **5** · 🍴 2 · Last updated: `2026-08-15` · `omarchy plugin add SteveHNH/omarchy-bible-verse-plugin --enable`
+  - ⭐ **5** · 🍴 3 · Last updated: `2026-08-15` · `omarchy plugin add SteveHNH/omarchy-bible-verse-plugin --enable`
 - **[ambience](https://github.com/jvlianodorneles/ambience)** : Offline ambient soundscapes, procedural noise generator, and focus sound studio for Omarchy.
   - ⭐ **3** · 🍴 2 · Last updated: `2026-08-15` · `omarchy plugin add jvlianodorneles/ambience --enable`
 - **[omarchy-mozilla-vpn-plugin](https://github.com/davydotcom/omarchy-mozilla-vpn-plugin)** : Omarchy Quattro bar widget for Mozilla VPN toggle and city selection
@@ -386,28 +386,94 @@
 <details>
 <summary><b>🐣 New & Emerging Widgets (592 plugins · 0–2 ⭐)</b></summary>
 
+- **[Quattro-GP-Omarchy](https://github.com/28allday/Quattro-GP-Omarchy)** : Omarchy plugin.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add 28allday/Quattro-GP-Omarchy --enable`
+- **[omarchy-system-tidy](https://github.com/Loafer19/omarchy-system-tidy)** : Omarchy bar widget: audit & clean packages, agent CLIs, caches, startup items, and Web App/TUI launchers
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add Loafer19/omarchy-system-tidy --enable`
+- **[Quattroids](https://github.com/28allday/Quattroids)** : A vector arcade shooter for the Omarchy shell: rocks that split, a saucer that aims, and a high score table, drawn in your live theme colours.
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add 28allday/Quattroids --enable`
+- **[omatender](https://github.com/salemsayed/omatender)** : Tuck Omarchy bar widgets away behind one mark; they slide out when their status changes.
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add salemsayed/omatender --enable`
+- **[omarchy-relaunch](https://github.com/farmall856/omarchy-relaunch)** : Restore your app-to-workspace layout after a reboot. Omarchy bar widget, no daemon.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add farmall856/omarchy-relaunch --enable`
+- **[Quattro-Command](https://github.com/28allday/Quattro-Command)** : Missile defence as a native Omarchy shell plugin — glowing vectors on a curved phosphor screen, in your live desktop theme.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add 28allday/Quattro-Command --enable`
+- **[omartfy](https://github.com/DailenG/omartfy)** : Keyboard-first multi-server ntfy notifications for the Omarchy bar
+  - ⭐ **2** · 🍴 3 · Last updated: `2026-12-05` · `omarchy plugin add DailenG/omartfy --enable`
+- **[omarchy-futbar-plugin](https://github.com/AlwaysRead/omarchy-futbar-plugin)** : Live match center and football tracker for Omarchy with tactical lineups, real-time scores, league tables, and live event alerts
+  - ⭐ **2** · 🍴 1 · Last updated: `2026-12-05` · `omarchy plugin add AlwaysRead/omarchy-futbar-plugin --enable`
+- **[ProtonPassPlugin](https://github.com/cempack/ProtonPassPlugin)** : Omarchy bar widget for searching and copying Proton Pass logins
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add cempack/ProtonPassPlugin --enable`
+- **[omarchy-momentumctl](https://github.com/timmo001/omarchy-momentumctl)** : Omarchy controls for Sennheiser momentum headphones using momentumctl
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-12-05` · `omarchy plugin add timmo001/omarchy-momentumctl --enable`
+- **[oma-chess](https://github.com/DesaiVishal-16/oma-chess)** : Chess.com & Lichess.org Stats Plugin for Omarchy
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add DesaiVishal-16/oma-chess --enable`
+- **[omarchy-seerr-requests](https://github.com/Kyrunner/omarchy-seerr-requests)** : Seerr approval queue in the Omarchy bar: notifies on new requests, approves or declines in place.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add Kyrunner/omarchy-seerr-requests --enable`
+- **[OnTheMinute](https://github.com/DanielLob-o/OnTheMinute)** : An EMOM training plugin for Omarchy Quickshell
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add DanielLob-o/OnTheMinute --enable`
+- **[update-widget](https://github.com/GennaroRiccio/update-widget)** : An Omarchy bar-widget that reviews pending updates before you run them.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add GennaroRiccio/update-widget --enable`
+- **[omarchy-system-bridge](https://github.com/timmo001/omarchy-system-bridge)** : Generated Omarchy plugin for System Bridge
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add timmo001/omarchy-system-bridge --enable`
+- **[omarchy-airq](https://github.com/sgruendel/omarchy-airq)** : Omarchy Quickshell plugin for local air-Q air quality monitors
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add sgruendel/omarchy-airq --enable`
+- **[Feader-RSS](https://github.com/KitsuneForgering/Feader-RSS)** : A Omarchy plugin to read RSS offline
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add KitsuneForgering/Feader-RSS --enable`
+- **[weathering-omarchy-plugin](https://github.com/howdyitskyle/weathering-omarchy-plugin)** : Weathering: a weather widget for the Omarchy bar — current conditions, metrics, hourly and 7-day forecast, air quality, and sun times in one panel.
+  - ⭐ **2** · 🍴 2 · Last updated: `2026-12-04` · `omarchy plugin add howdyitskyle/weathering-omarchy-plugin --enable`
 - **[omarchy-navidrome-remote](https://github.com/Kyrunner/omarchy-navidrome-remote)** : What is playing on Navidrome from any device, in the Omarchy bar — live progress, favourites, and transport controls for clients that allow them.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-11-29` · `omarchy plugin add Kyrunner/omarchy-navidrome-remote --enable`
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add Kyrunner/omarchy-navidrome-remote --enable`
+- **[omarchy-wordsmith](https://github.com/artemisa81/omarchy-wordsmith)** : Rewrite selected text from the Omarchy bar — five modes, four subscription backends (ChatGPT, Claude, OpenCode Go, Ollama Cloud), quoted-thread protection, and placeholder highlighting.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add artemisa81/omarchy-wordsmith --enable`
+- **[atrium](https://github.com/bitshiftxr/atrium)** : Control your Home Assistant devices from Omarchy.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add bitshiftxr/atrium --enable`
+- **[omarchy-calendar-agenda](https://github.com/brm-src/omarchy-calendar-agenda)** : A minimal Omarchy desktop agenda for one or more private HTTPS iCalendar feeds, with day filtering, monthly view, and event links.
+  - ⭐ **1** · 🍴 3 · Last updated: `2026-12-04` · `omarchy plugin add brm-src/omarchy-calendar-agenda --enable`
+- **[omarchy-air-raid-alert-ukraine-plugin](https://github.com/gladimdim/omarchy-air-raid-alert-ukraine-plugin)** : Omarchy air raid alert plugin for Ukraine
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add gladimdim/omarchy-air-raid-alert-ukraine-plugin --enable`
+- **[omarchy-kodi-remote](https://github.com/Kyrunner/omarchy-kodi-remote)** : What is playing on Kodi in the Omarchy bar — live progress, transport and 30s seek, with volume forwarded to your receiver over HDMI-CEC.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add Kyrunner/omarchy-kodi-remote --enable`
+- **[omarchy-ivpn-plugin](https://github.com/artemisa81/omarchy-ivpn-plugin)** : IVPN bar widget for Omarchy — connect, disconnect, pick a server, and toggle the firewall from the top bar.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add artemisa81/omarchy-ivpn-plugin --enable`
+- **[omascout](https://github.com/vulturetone/omascout)** : Shows blood glucose from Nightscout in the Omarchy top bar. Reads thresholds from nightscout. Customisable colours
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add vulturetone/omascout --enable`
+- **[omarchy-creators](https://github.com/renews/omarchy-creators)** : Omarchy shell plugin: chime, desktop notification and picture-in-picture for new YouTube uploads and Twitch channels going live, for the channels you pick.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add renews/omarchy-creators --enable`
+- **[quattrograph](https://github.com/rickbacci/quattrograph)** : Omarchy hypotrochoid drawing toy: Wander, save looks, theme ink.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add rickbacci/quattrograph --enable`
+- **[omarchy-workspace-names](https://github.com/idandeshe/omarchy-workspace-names)** : Name and colour your Hyprland workspaces, and see the current one in the Omarchy bar
+  - ⭐ **2** · 🍴 1 · Last updated: `2026-12-03` · `omarchy plugin add idandeshe/omarchy-workspace-names --enable`
+- **[anisync](https://github.com/Akshad135/anisync)** : Omarchy plugin.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-03` · `omarchy plugin add Akshad135/anisync --enable`
+- **[omarchy-simple-notifications](https://github.com/gigor/omarchy-simple-notifications)** : A simple notification-history widget for the Omarchy bar
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-03` · `omarchy plugin add gigor/omarchy-simple-notifications --enable`
+- **[wordle](https://github.com/Akshad135/wordle)** : Omarchy plugin.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-03` · `omarchy plugin add Akshad135/wordle --enable`
+- **[omarchy-overhead](https://github.com/mohuddle/omarchy-overhead)** : Nearby ADS-B aircraft for Omarchy: TUI and bar plugin with 1/5/10 mile alerts.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-03` · `omarchy plugin add mohuddle/omarchy-overhead --enable`
+- **[omarchy-media-search](https://github.com/mechurisr/omarchy-media-search)** : Omarchy media widget that also searches YouTube and streams the pick through mpv
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-12-02` · `omarchy plugin add mechurisr/omarchy-media-search --enable`
+- **[omarchy-subwave](https://github.com/getsubwave/omarchy-subwave)** : Tune into your own station or discover other public SUB/WAVE stations.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-02` · `omarchy plugin add getsubwave/omarchy-subwave --enable`
+- **[omarchy-mlb-booth-entry](https://github.com/jeremylongshore/omarchy-mlb-booth-entry)** : MLB Booth follows one club from first-pitch countdown through the final out in your Omarchy bar: score, inning, count, outs, bases, last play, line score, schedule, and division race. It uses the keyless MLB Stats API; optional BYOK recaps are off by default and post nothing.
+  - ⭐ **1** · 🍴 2 · Last updated: `2026-12-01` · `omarchy plugin add jeremylongshore/omarchy-mlb-booth-entry --enable`
 - **[omaloop](https://github.com/joshuaswarren/omaloop)** : A drop-down groovebox for Omarchy. 16-step drum machine + 3-osc synth that sounds like your theme.
-  - ⭐ **1** · 🍴 2 · Last updated: `2026-11-29` · `omarchy plugin add joshuaswarren/omaloop --enable`
+  - ⭐ **1** · 🍴 2 · Last updated: `2026-12-01` · `omarchy plugin add joshuaswarren/omaloop --enable`
+- **[omarchy-pomodoro](https://github.com/nejcm/omarchy-pomodoro)** : Pomodoro countdown in the Omarchy bar, with a session log
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-01` · `omarchy plugin add nejcm/omarchy-pomodoro --enable`
 - **[garden](https://github.com/bjcatar/garden)** : Omarchy bar widget: a private year of coding on this machine. Not GitHub.com.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-29` · `omarchy plugin add bjcatar/garden --enable`
-- **[omarchy-momentumctl](https://github.com/timmo001/omarchy-momentumctl)** : Omarchy controls for Sennheiser momentum headphones using momentumctl
-  - ⭐ **1** · 🍴 1 · Last updated: `2026-11-28` · `omarchy plugin add timmo001/omarchy-momentumctl --enable`
 - **[omarCS](https://github.com/Kieren-Foenander/omarCS)** : Omarchy plugin.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-28` · `omarchy plugin add Kieren-Foenander/omarCS --enable`
-- **[omarchy-futbar-plugin](https://github.com/AlwaysRead/omarchy-futbar-plugin)** : Live match center and football tracker for Omarchy with tactical lineups, real-time scores, league tables, and live event alerts
-  - ⭐ **2** · 🍴 1 · Last updated: `2026-11-27` · `omarchy plugin add AlwaysRead/omarchy-futbar-plugin --enable`
 - **[omarchy-expressvpn](https://github.com/pjgeutjens/omarchy-expressvpn)** : ExpressVPN bar widget for Omarchy Quattro
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-27` · `omarchy plugin add pjgeutjens/omarchy-expressvpn --enable`
-- **[omarchy-luna](https://github.com/salmun-nister/omarchy-luna)** : Lunar companion for the Omarchy bar: live moon phase pill with a stylized popup
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-27` · `omarchy plugin add salmun-nister/omarchy-luna --enable`
 - **[omarchy-prayer-times](https://github.com/idr4n/omarchy-prayer-times)** : Configurable prayer times, countdowns, and daily schedule for the Omarchy bar.
   - ⭐ **0** · 🍴 2 · Last updated: `2026-11-26` · `omarchy plugin add idr4n/omarchy-prayer-times --enable`
 - **[sportray](https://github.com/joega/sportray)** : A native Omarchy Quattro bar-widget for checking a selected day's games without opening a separate application. Click the compact bar widget to open a favorites-first, keyboard-friendly scores panel with a sport chooser, date carousel, grouped score slate, and one settings hub.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-25` · `omarchy plugin add joega/sportray --enable`
-- **[atrium](https://github.com/bitshiftxr/atrium)** : Control your Home Assistant devices from Omarchy.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-11-24` · `omarchy plugin add bitshiftxr/atrium --enable`
+- **[clawbar](https://github.com/yasuhito/clawbar)** : A read-only OpenClaw Fleet status view for the Omarchy bar.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-25` · `omarchy plugin add yasuhito/clawbar --enable`
 - **[sl-departures-widget](https://github.com/henrrrik/sl-departures-widget)** : SL Departures Widget for Omarchy
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-24` · `omarchy plugin add henrrrik/sl-departures-widget --enable`
 - **[omarchy-patro-clock](https://github.com/samirpokharel/omarchy-patro-clock)** : Omarchy's clock with a Bikram Sambat calendar beside the Gregorian one — swipe sideways to cross between them
@@ -424,6 +490,8 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add joshuaswarren/omarchy-somafm --enable`
 - **[omarchy-flight-plugin](https://github.com/kairos-tech-oh/omarchy-flight-plugin)** : Plugin to show flight data in a bar plugin
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add kairos-tech-oh/omarchy-flight-plugin --enable`
+- **[omarchy-this-day-in-history](https://github.com/kairos-tech-oh/omarchy-this-day-in-history)** : Omarchy plugin.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add kairos-tech-oh/omarchy-this-day-in-history --enable`
 - **[omarchy-globe-guesser](https://github.com/kairos-tech-oh/omarchy-globe-guesser)** : Guess where the photo was taken on the globe
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add kairos-tech-oh/omarchy-globe-guesser --enable`
 - **[omarchy-nightsky-plugin](https://github.com/kairos-tech-oh/omarchy-nightsky-plugin)** : Plugin to show the constellations in the users approximate area. Displays sunset and sunrise info and other basic celestial info.
@@ -431,21 +499,17 @@
 - **[oma-sleeper](https://github.com/nugget210/oma-sleeper)** : Theme-aware Sleeper fantasy football matchup widget for Omarchy
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add nugget210/oma-sleeper --enable`
 - **[omarchy-netbird](https://github.com/mikebenner/omarchy-netbird)** : Omarchy bar widget for NetBird — status, toggle, peers; modeled on the first-party omarchy.tailscale panel
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-22` · `omarchy plugin add mikebenner/omarchy-netbird --enable`
+  - ⭐ **1** · 🍴 2 · Last updated: `2026-11-22` · `omarchy plugin add mikebenner/omarchy-netbird --enable`
 - **[sovchat-omarchy-plugin](https://github.com/Sovcat0608/sovchat-omarchy-plugin)** : Voice rooms, text chat, and screen/application sharing for Omarchy, with a native bar widget and dedicated client.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-22` · `omarchy plugin add Sovcat0608/sovchat-omarchy-plugin --enable`
 - **[omarchy-cliamp-control](https://github.com/omarchy-QOL/omarchy-cliamp-control)** : Omarchy Quattro control and geometry plugin for the CLIamp quake window.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-21` · `omarchy plugin add omarchy-QOL/omarchy-cliamp-control --enable`
-- **[omarchy-system-bridge](https://github.com/timmo001/omarchy-system-bridge)** : Generated Omarchy plugin for System Bridge
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-21` · `omarchy plugin add timmo001/omarchy-system-bridge --enable`
 - **[omarchy-workspaces-preview](https://github.com/eddygarcas/omarchy-workspaces-preview)** : Omarchy shell plugin: workspace switcher with a window preview/selector for busy workspaces
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-21` · `omarchy plugin add eddygarcas/omarchy-workspaces-preview --enable`
 - **[omarchy-spacex-tv](https://github.com/sighmon/omarchy-spacex-tv)** : An Omarchy plugin for watching SpaceX broadcasts from X.
   - ⭐ **2** · 🍴 1 · Last updated: `2026-11-20` · `omarchy plugin add sighmon/omarchy-spacex-tv --enable`
-- **[omarchy-air-raid-alert-ukraine-plugin](https://github.com/gladimdim/omarchy-air-raid-alert-ukraine-plugin)** : Omarchy air raid alert plugin for Ukraine
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-19` · `omarchy plugin add gladimdim/omarchy-air-raid-alert-ukraine-plugin --enable`
 - **[omarchy-garmin-insights](https://github.com/paulpitchford/omarchy-garmin-insights)** : Garmin Connect activity insights for the Omarchy bar.
-  - ⭐ **2** · 🍴 1 · Last updated: `2026-11-18` · `omarchy plugin add paulpitchford/omarchy-garmin-insights --enable`
+  - ⭐ **2** · 🍴 2 · Last updated: `2026-11-18` · `omarchy plugin add paulpitchford/omarchy-garmin-insights --enable`
 - **[omarchy-coffee-tracker](https://github.com/PhilippBellia/omarchy-coffee-tracker)** : Caffeine tracker for the Omarchy bar: derives every cup from how it is actually brewed, with half-life decay, energy drinks, and a seven-day view. English and German.
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-18` · `omarchy plugin add PhilippBellia/omarchy-coffee-tracker --enable`
 - **[hue-room-remote](https://github.com/lunardi0x01/hue-room-remote)** : Control Philips Hue lights by room from the Omarchy bar: toggle, adjust brightness, apply scenes.
@@ -456,8 +520,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-17` · `omarchy plugin add UnitVectorY-Labs/omarchy-plugin-llama-swap --enable`
 - **[omarchy-agent-deck](https://github.com/giannileggio/omarchy-agent-deck)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-17` · `omarchy plugin add giannileggio/omarchy-agent-deck --enable`
-- **[ProtonPassPlugin](https://github.com/cempack/ProtonPassPlugin)** : Omarchy bar widget for searching and copying Proton Pass logins
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-11-16` · `omarchy plugin add cempack/ProtonPassPlugin --enable`
 - **[SongRec](https://github.com/cempack/SongRec)** : Identify the song playing on your computer or around you from the Omarchy bar.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-16` · `omarchy plugin add cempack/SongRec --enable`
 - **[omarchy-daily-deen](https://github.com/kusumaindraputra/omarchy-daily-deen)** : A rotating Qur'an ayah and hadith for the Omarchy bar — 98 languages, a hadith grading filter, and it works offline
@@ -468,29 +530,21 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-16` · `omarchy plugin add jeremylongshore/omarchy-capture-conveyor-entry --enable`
 - **[omarchy-remote-cliamp](https://github.com/orsa86/omarchy-remote-cliamp)** : Control cliamp players on remote servers over SSH-forwarded sockets — or the local cliamp with zero config. Omarchy bar plugin.
   - ⭐ **2** · 🍴 1 · Last updated: `2026-11-15` · `omarchy plugin add orsa86/omarchy-remote-cliamp --enable`
-- **[omarchy-mlb-booth-entry](https://github.com/jeremylongshore/omarchy-mlb-booth-entry)** : MLB Booth follows one club from first-pitch countdown through the final out in your Omarchy bar: score, inning, count, outs, bases, last play, line score, schedule, and division race. It uses the keyless MLB Stats API; optional BYOK recaps are off by default and post nothing.
-  - ⭐ **1** · 🍴 2 · Last updated: `2026-11-15` · `omarchy plugin add jeremylongshore/omarchy-mlb-booth-entry --enable`
 - **[omarchy-listening-post-entry](https://github.com/jeremylongshore/omarchy-listening-post-entry)** : Listening Post turns 29 curated AI-vendor feeds into a four-lane radar for model releases, price changes, status incidents, and engineering posts. It clusters same-week launches and can rank providers you use. Fixed HTTPS feeds poll every 15 minutes; no account, token, telemetry, or custom sources.
   - ⭐ **0** · 🍴 1 · Last updated: `2026-11-15` · `omarchy plugin add jeremylongshore/omarchy-listening-post-entry --enable`
 - **[omarchy-yamaha-avr](https://github.com/bjarkimg/omarchy-yamaha-avr)** : Yamaha network AVR remote for the Omarchy Quattro bar (YNCA / RX-V677 and similar 2010–2014 receivers)
   - ⭐ **0** · 🍴 1 · Last updated: `2026-11-15` · `omarchy plugin add bjarkimg/omarchy-yamaha-avr --enable`
-- **[omarchy-relaunch](https://github.com/farmall856/omarchy-relaunch)** : Restore your app-to-workspace layout after a reboot. Omarchy bar widget, no daemon.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-15` · `omarchy plugin add farmall856/omarchy-relaunch --enable`
 - **[omarchy-pit-wall-entry](https://github.com/jeremylongshore/omarchy-pit-wall-entry)** : Pit Wall turns your Omarchy bar into a Formula 1 race-weekend command post: countdowns before sessions, then leader, gaps, flags, safety-car state, live order, local-time schedule, and championship standings. It reads keyless public APIs and polls rapidly only while a session is running.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-15` · `omarchy plugin add jeremylongshore/omarchy-pit-wall-entry --enable`
 - **[omarchy-doom-plugin](https://github.com/bogard1/omarchy-doom-plugin)** : Play Doom from the Omarchy bar — pick a WAD, launch it floating (not fullscreen), pause and hide it with a click.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-15` · `omarchy plugin add bogard1/omarchy-doom-plugin --enable`
 - **[omarchy-workspace-storyboard-entry](https://github.com/jeremylongshore/omarchy-workspace-storyboard-entry)** : Workspace Storyboard turns live Hyprland workspaces into a local re-entry map: see window counts and active titles, jump with mouse or keyboard, and review the newest eight context changes. It keeps a private 40-event history and makes no network requests.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-15` · `omarchy plugin add jeremylongshore/omarchy-workspace-storyboard-entry --enable`
-- **[omarchy-creators](https://github.com/renews/omarchy-creators)** : Omarchy shell plugin: chime, desktop notification and picture-in-picture for new YouTube uploads and Twitch channels going live, for the channels you pick.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-15` · `omarchy plugin add renews/omarchy-creators --enable`
 - **[omarchy-surfshark-vpn](https://github.com/Djkawada/omarchy-surfshark-vpn)** : Omarchy plugin.
   - ⭐ **2** · 🍴 1 · Last updated: `2026-11-14` · `omarchy plugin add Djkawada/omarchy-surfshark-vpn --enable`
 - **[perfo](https://github.com/VitorHolandaI/perfo)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-14` · `omarchy plugin add VitorHolandaI/perfo --enable`
-- **[oma-chess](https://github.com/DesaiVishal-16/oma-chess)** : Chess.com & Lichess.org Stats Plugin for Omarchy
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-13` · `omarchy plugin add DesaiVishal-16/oma-chess --enable`
-- **[omarchy-workspaces-icons](https://github.com/deda/omarchy-workspaces-icons)** : Omarchy plugin.
+- **[omarchy-workspaces-icons](https://github.com/deda/omarchy-workspaces-icons)** : Omarchy quickshell bar plugin to show workspaces with running apps icons
   - ⭐ **2** · 🍴 3 · Last updated: `2026-11-12` · `omarchy plugin add deda/omarchy-workspaces-icons --enable`
 - **[omarchy-plugin-shelfish](https://github.com/PatrickFanella/omarchy-plugin-shelfish)** : Collapsible Omarchy bar widget groups, localized in ten languages
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-12` · `omarchy plugin add PatrickFanella/omarchy-plugin-shelfish --enable`
@@ -500,8 +554,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-11` · `omarchy plugin add e2jk/omarchy-aviation-metar-plugin --enable`
 - **[omarchy-orderup](https://github.com/buceylabs/omarchy-orderup)** : An Omarchy plugin for Order Up: a daily history game.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-10` · `omarchy plugin add buceylabs/omarchy-orderup --enable`
-- **[omarchy-calendar-agenda](https://github.com/brm-src/omarchy-calendar-agenda)** : A minimal Omarchy desktop agenda for one or more private HTTPS iCalendar feeds, with day filtering, monthly view, and event links.
-  - ⭐ **1** · 🍴 3 · Last updated: `2026-11-09` · `omarchy plugin add brm-src/omarchy-calendar-agenda --enable`
 - **[omarchy-workspace-icons](https://github.com/lucasjr76/omarchy-workspace-icons)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-09` · `omarchy plugin add lucasjr76/omarchy-workspace-icons --enable`
 - **[omarchy-lunar-calendar](https://github.com/tuthan/omarchy-lunar-calendar)** : Omarchy Lunar callendar plugin
@@ -510,16 +562,12 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-08` · `omarchy plugin add renerocksai/neomarchy --enable`
 - **[spotmarchy](https://github.com/mich-nduka/spotmarchy)** : Spotify in the Omarchy bar: now playing, transport, and a panel on a backdrop made from the album cover.
   - ⭐ **2** · 🍴 1 · Last updated: `2026-11-07` · `omarchy plugin add mich-nduka/spotmarchy --enable`
-- **[clawbar](https://github.com/yasuhito/clawbar)** : A read-only OpenClaw Fleet status view for the Omarchy bar.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-07` · `omarchy plugin add yasuhito/clawbar --enable`
 - **[hidden-ombar](https://github.com/skuthus/hidden-ombar)** : Hidden Om-Bar — collapse Omarchy bar widgets behind a chevron
   - ⭐ **2** · 🍴 0 · Last updated: `2026-11-06` · `omarchy plugin add skuthus/hidden-ombar --enable`
 - **[omarchy-github-inbox](https://github.com/viniciusfnery/omarchy-github-inbox)** : Omarchy plugin.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-11-06` · `omarchy plugin add viniciusfnery/omarchy-github-inbox --enable`
 - **[omarchy-theme-modes](https://github.com/esemczak/omarchy-theme-modes)** : Omarchy plugin.
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-06` · `omarchy plugin add esemczak/omarchy-theme-modes --enable`
-- **[omarchy-media-search](https://github.com/mechurisr/omarchy-media-search)** : Omarchy media widget that also searches YouTube and streams the pick through mpv
-  - ⭐ **1** · 🍴 1 · Last updated: `2026-11-06` · `omarchy plugin add mechurisr/omarchy-media-search --enable`
 - **[omarchy-plugin-omacoin](https://github.com/crueber/omarchy-plugin-omacoin)** : OmaCoin — CoinGecko crypto tracker bar widget for the Omarchy shell
   - ⭐ **0** · 🍴 1 · Last updated: `2026-11-06` · `omarchy plugin add crueber/omarchy-plugin-omacoin --enable`
 - **[workspace-lens](https://github.com/JacobsenNando/workspace-lens)** : Omarchy plugin.
@@ -528,8 +576,6 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-05` · `omarchy plugin add LimbDarkening/omarchy-softether --enable`
 - **[omarchy-swell](https://github.com/Snackwrap/omarchy-swell)** : What the sea is doing, from your nearest NOAA wave buoy: swell separated from wind sea by energy, a seven-day forecast coloured by period, and the buoys around you.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-05` · `omarchy plugin add Snackwrap/omarchy-swell --enable`
-- **[omarchy-this-day-in-history](https://github.com/kairos-tech-oh/omarchy-this-day-in-history)** : Omarchy plugin.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-04` · `omarchy plugin add kairos-tech-oh/omarchy-this-day-in-history --enable`
 - **[omaview](https://github.com/Manas-Kenge/omaview)** : A combined calendar, media, timezone, and system overview plugin for the Omarchy Quickshell bar
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-03` · `omarchy plugin add Manas-Kenge/omaview --enable`
 - **[omarchy-snake-plugin](https://github.com/jhgundersen/omarchy-snake-plugin)** : Snake game you can play from the Omarchy top bar
@@ -548,22 +594,14 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-29` · `omarchy plugin add yordanbuilds/snooze --enable`
 - **[omarchy-nfl](https://github.com/Mario-Mohar/omarchy-nfl)** : NFL bar widget for the Omarchy shell — schedule, live score, results and standings for any of the 32 teams
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-28` · `omarchy plugin add Mario-Mohar/omarchy-nfl --enable`
-- **[omarchy-overhead](https://github.com/mohuddle/omarchy-overhead)** : Nearby ADS-B aircraft for Omarchy: TUI and bar plugin with 1/5/10 mile alerts.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-10-28` · `omarchy plugin add mohuddle/omarchy-overhead --enable`
-- **[anisync](https://github.com/Akshad135/anisync)** : Omarchy plugin.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-10-27` · `omarchy plugin add Akshad135/anisync --enable`
 - **[dizziee.power-profiles](https://github.com/JJDizz1L/dizziee.power-profiles)** : Intended for use on Omarchy 4 (QUATTRO) with QuickShell Bar.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-27` · `omarchy plugin add JJDizz1L/dizziee.power-profiles --enable`
-- **[omarchy-system-tidy](https://github.com/Loafer19/omarchy-system-tidy)** : Omarchy bar widget: audit & clean packages, agent CLIs, caches, startup items, and Web App/TUI launchers
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-10-26` · `omarchy plugin add Loafer19/omarchy-system-tidy --enable`
 - **[omarchy-waveform](https://github.com/JMThomas00/omarchy-waveform)** : SteelSeries Sonar-inspired per-app audio mixer for Omarchy — channels, per-app routing, 12-band EQ, ChannelMix
   - ⭐ **2** · 🍴 0 · Last updated: `2026-10-26` · `omarchy plugin add JMThomas00/omarchy-waveform --enable`
 - **[hvac](https://github.com/aallamaa/hvac)** : Mitsubishi HVAC control plugin for Omarchy Linux
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-26` · `omarchy plugin add aallamaa/hvac --enable`
 - **[omarchy-twingate](https://github.com/vpontual/omarchy-twingate)** : Twingate Zero Trust client status, connect/disconnect, and resource browsing in the Omarchy bar.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-26` · `omarchy plugin add vpontual/omarchy-twingate --enable`
-- **[omartfy](https://github.com/DailenG/omartfy)** : Keyboard-first multi-server ntfy notifications for the Omarchy bar
-  - ⭐ **2** · 🍴 3 · Last updated: `2026-10-25` · `omarchy plugin add DailenG/omartfy --enable`
 - **[omarchy-plex](https://github.com/dot3x3q/omarchy-plex)** : A Plex media player for Omarchy — library browsing, theater playback, multi-monitor PiP, native libmpv engine
   - ⭐ **2** · 🍴 0 · Last updated: `2026-10-24` · `omarchy plugin add dot3x3q/omarchy-plex --enable`
 - **[omarchy-news-rss](https://github.com/kkoontz/omarchy-news-rss)** : Dedicated Omarchy bar panel for official Omarchy / Omacom news.
@@ -594,10 +632,6 @@
   - ⭐ **0** · 🍴 1 · Last updated: `2026-10-17` · `omarchy plugin add ninepointlabs/omarchy-ring-cameras --enable`
 - **[Omarchy-Quran](https://github.com/ronald2wing/Omarchy-Quran)** : Omarchy plugin.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-10-16` · `omarchy plugin add ronald2wing/Omarchy-Quran --enable`
-- **[omarchy-wordsmith](https://github.com/artemisa81/omarchy-wordsmith)** : Rewrite selected text from the Omarchy bar — five modes, four subscription backends (ChatGPT, Claude, OpenCode Go, Ollama Cloud), quoted-thread protection, and placeholder highlighting.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-10-15` · `omarchy plugin add artemisa81/omarchy-wordsmith --enable`
-- **[weathering-omarchy-plugin](https://github.com/howdyitskyle/weathering-omarchy-plugin)** : Weathering: a weather widget for the Omarchy bar — current conditions, metrics, hourly and 7-day forecast, air quality, and sun times in one panel.
-  - ⭐ **2** · 🍴 2 · Last updated: `2026-10-14` · `omarchy plugin add howdyitskyle/weathering-omarchy-plugin --enable`
 - **[omarchy-openclash](https://github.com/cbayschm74/omarchy-openclash)** : Omarchy bar widget for controlling Mihomo and OpenClash proxy groups
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-14` · `omarchy plugin add cbayschm74/omarchy-openclash --enable`
 - **[omarchy-umbrella](https://github.com/SjoenH/omarchy-umbrella)** : Omarchy weather widget with smart umbrella alerts - shows ☂️ when rain expected soon, ☔ for later
@@ -626,14 +660,12 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-09` · `omarchy plugin add Somnius/Omarchy-Wallpaper-Rotate --enable`
 - **[omarchy-ukraine-air-alert](https://github.com/dfrost90/omarchy-ukraine-air-alert)** : Omarchy bar widget for air raid alerts in Ukraine. Unofficial, passive, no API key. Not a life-safety system.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-09` · `omarchy plugin add dfrost90/omarchy-ukraine-air-alert --enable`
-- **[quattrograph](https://github.com/rickbacci/quattrograph)** : Omarchy hypotrochoid drawing toy: Wander, save looks, theme ink.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-10-09` · `omarchy plugin add rickbacci/quattrograph --enable`
 - **[omarchy-syncthing](https://github.com/Pillumz/omarchy-syncthing)** : Syncthing bar widget for the Omarchy 4.0 shell
   - ⭐ **2** · 🍴 0 · Last updated: `2026-10-08` · `omarchy plugin add Pillumz/omarchy-syncthing --enable`
 - **[omarchy-stock-ticker](https://github.com/dchristensen8/omarchy-stock-ticker)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-08` · `omarchy plugin add dchristensen8/omarchy-stock-ticker --enable`
 - **[omarchy-fire-tv-stick-remote](https://github.com/ypMrg/omarchy-fire-tv-stick-remote)** : Fire TV stick remote for the Omarchy Quattro bar
-  - ⭐ **2** · 🍴 2 · Last updated: `2026-10-07` · `omarchy plugin add ypMrg/omarchy-fire-tv-stick-remote --enable`
+  - ⭐ **2** · 🍴 3 · Last updated: `2026-10-07` · `omarchy plugin add ypMrg/omarchy-fire-tv-stick-remote --enable`
 - **[omarchy-homeassistant](https://github.com/idarius/omarchy-homeassistant)** : Slide-in Home Assistant dashboard for the Omarchy bar. Click to show, click away to hide.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-07` · `omarchy plugin add idarius/omarchy-homeassistant --enable`
 - **[omarchy-kefir](https://github.com/melonamin/omarchy-kefir)** : Control KEF wireless speakers from the Omarchy bar — volume, source, power, and now-playing with album art
@@ -642,8 +674,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-05` · `omarchy plugin add mohuddle/omarchy-liturgy-of-the-hours --enable`
 - **[omarchy-bible-search](https://github.com/dl-alexandre/omarchy-bible-search)** : Offline Bible search widget for Omarchy
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-05` · `omarchy plugin add dl-alexandre/omarchy-bible-search --enable`
-- **[Feader-RSS](https://github.com/KitsuneForgering/Feader-RSS)** : A Omarchy plugin to read RSS offline
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-10-04` · `omarchy plugin add KitsuneForgering/Feader-RSS --enable`
 - **[omarchy-environment-canada-radar-weather](https://github.com/orospakr/omarchy-environment-canada-radar-weather)** : Omarchy shell widget: Environment Canada radar loop with lightning, current conditions, hourly and 7-day forecasts, multi-location tabs
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-04` · `omarchy plugin add orospakr/omarchy-environment-canada-radar-weather --enable`
 - **[qs-dusk](https://github.com/mrpbennett/qs-dusk)** : Auto theme switcher for Omarchy
@@ -655,7 +685,7 @@
 - **[daily-islamic-reminder](https://github.com/korex-f/daily-islamic-reminder)** : Omarchy plugin.
   - ⭐ **1** · 🍴 1 · Last updated: `2026-10-01` · `omarchy plugin add korex-f/daily-islamic-reminder --enable`
 - **[top-bar-dock](https://github.com/hogar1977/top-bar-dock)** : Pinned launcher dock + running-window taskbar for the Omarchy bar (Quickshell): launch, minimize/restore, drag-reorder, context menu, live previews. OmaHarbor fork, MIT.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-09-29` · `omarchy plugin add hogar1977/top-bar-dock --enable`
+  - ⭐ **2** · 🍴 1 · Last updated: `2026-09-29` · `omarchy plugin add hogar1977/top-bar-dock --enable`
 - **[omarchy-newgrounds-radio](https://github.com/brenc/omarchy-newgrounds-radio)** : Newgrounds Radio in the Omarchy bar — realtime now-playing, album art, live stats, play history
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-29` · `omarchy plugin add brenc/omarchy-newgrounds-radio --enable`
 - **[demarchy](https://github.com/karamble/demarchy)** : Decred staking, node, Lightning and Bison Relay status in the Omarchy bar, read from dcrpulse over MCP
@@ -668,8 +698,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-28` · `omarchy plugin add 17xHW/omarchy-wti-oil-price --enable`
 - **[omarchy-yr-plugin](https://github.com/Knutsi/omarchy-yr-plugin)** : yr.no (MET Norway) weather widget for the Omarchy bar
   - ⭐ **2** · 🍴 2 · Last updated: `2026-09-27` · `omarchy plugin add Knutsi/omarchy-yr-plugin --enable`
-- **[omarchy-airq](https://github.com/sgruendel/omarchy-airq)** : Omarchy Quickshell plugin for local air-Q air quality monitors
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-09-27` · `omarchy plugin add sgruendel/omarchy-airq --enable`
 - **[omarchy-tetrycy](https://github.com/mobilekjk-coder/omarchy-tetrycy)** : Omarchy overlay for Tetrycy: YouTube, Forte, Betclic, and X
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-27` · `omarchy plugin add mobilekjk-coder/omarchy-tetrycy --enable`
 - **[quickdex](https://github.com/RolfKoenders/quickdex)** : Search any Pokémon for stats, types, and weaknesses, right from the Omarchy bar.
@@ -688,8 +716,6 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-24` · `omarchy plugin add PongAlmighty/beat-time-revival --enable`
 - **[omarchy-garmin](https://github.com/n1byn1kt/omarchy-garmin)** : Your Garmin day in the bar: a configurable metric chip (Body Battery, steps, sleep, or readiness) and a panel of customizable cards — day curve, sleep, steps, readiness, HRV, and more.
   - ⭐ **0** · 🍴 1 · Last updated: `2026-09-24` · `omarchy plugin add n1byn1kt/omarchy-garmin --enable`
-- **[omarchy-seerr-requests](https://github.com/Kyrunner/omarchy-seerr-requests)** : Seerr approval queue in the Omarchy bar: notifies on new requests, approves or declines in place.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-09-24` · `omarchy plugin add Kyrunner/omarchy-seerr-requests --enable`
 - **[omarchy-courier](https://github.com/Thelost77/omarchy-courier)** : News from the Omagods — a quiet Omarchy News inbox and reader.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-24` · `omarchy plugin add Thelost77/omarchy-courier --enable`
 - **[poolsuitefm](https://github.com/hiasinho/poolsuitefm)** : Browser-free Poolsuite radio for the Omarchy bar
@@ -786,8 +812,6 @@
   - ⭐ **2** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add nickpestov/omarchy-am --enable`
 - **[omarchy-comfyui-status-plugin](https://github.com/sshbrian/omarchy-comfyui-status-plugin)** : Omarchy bar widget for ComfyUI generation status
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add sshbrian/omarchy-comfyui-status-plugin --enable`
-- **[omatender](https://github.com/salemsayed/omatender)** : Tuck Omarchy bar widgets away behind one mark; they slide out when their status changes.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add salemsayed/omatender --enable`
 - **[omarchy-world-radio](https://github.com/Macs9319/omarchy-world-radio)** : Omarchy shell plugin: browse & play live internet radio by country, mood, and decade — inspired by radiooooo.com
   - ⭐ **0** · 🍴 2 · Last updated: `2026-09-09` · `omarchy plugin add Macs9319/omarchy-world-radio --enable`
 - **[omarchy-plugin-fmi-weather](https://github.com/rejhaa/omarchy-plugin-fmi-weather)** : Omarchy weather plugin with current conditions from FMI HARMONIE, MET Norway fallback, and radar-corrected nowcast
@@ -972,8 +996,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-02` · `omarchy plugin add Raulonastool/omawild --enable`
 - **[lifetime](https://github.com/murtazatunio/lifetime)** : An Omarchy-first quickshell bar widget to visualize time at different scales.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-09-01` · `omarchy plugin add murtazatunio/lifetime --enable`
-- **[omarchy-bluetooth](https://github.com/AROICE-HQ/omarchy-bluetooth)** : Better Bluetooth for Omarchy: pin devices for background auto-reconnect, including after sleep/resume
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-09-01` · `omarchy plugin add AROICE-HQ/omarchy-bluetooth --enable`
 - **[omarchy-bom-weather](https://github.com/zuccs/omarchy-bom-weather)** : Australian Bureau of Meteorology weather in the Omarchy bar — observations, 7-day forecast, hourly rain, BOM warnings. No API key.
   - ⭐ **0** · 🍴 2 · Last updated: `2026-09-01` · `omarchy plugin add zuccs/omarchy-bom-weather --enable`
 - **[omarchy-bitcoin-bar](https://github.com/nmorton13/omarchy-bitcoin-bar)** : A native Omarchy bar widget for live Bitcoin prices, blocks, fees, mempool activity, and difficulty.
@@ -992,10 +1014,10 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-01` · `omarchy plugin add ys770/omarchy-hebrew-date-clock --enable`
 - **[omabuds](https://github.com/Hopelezz/omabuds)** : Galaxy Buds noise control, battery, and ear-detection auto-pause in the Omarchy bar.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-01` · `omarchy plugin add Hopelezz/omabuds --enable`
+- **[omarchy-bluetooth](https://github.com/AROICE-HQ/omarchy-bluetooth)** : Better Bluetooth for Omarchy: pin devices for background auto-reconnect, including after sleep/resume
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-09-01` · `omarchy plugin add AROICE-HQ/omarchy-bluetooth --enable`
 - **[omarchy-hidden-bar](https://github.com/hugogeay/omarchy-hidden-bar)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-01` · `omarchy plugin add hugogeay/omarchy-hidden-bar --enable`
-- **[omarchy-workspace-names](https://github.com/idandeshe/omarchy-workspace-names)** : Name and colour your Hyprland workspaces, and see the current one in the Omarchy bar
-  - ⭐ **2** · 🍴 1 · Last updated: `2026-08-31` · `omarchy plugin add idandeshe/omarchy-workspace-names --enable`
 - **[omarchy-f1](https://github.com/spaceXrace/omarchy-f1)** : A focused Omarchy Quickshell widget for the upcoming Formula 1 race weekend
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-31` · `omarchy plugin add spaceXrace/omarchy-f1 --enable`
 - **[omarchy-pacman-workspaces](https://github.com/EdgeIQ-Labs/omarchy-pacman-workspaces)** : Pac-man workspace widget for Omarchy bar — pac-man eats the focused workspace, ghosts haunt occupied ones
@@ -1122,8 +1144,6 @@
   - ⭐ **2** · 🍴 1 · Last updated: `2026-08-27` · `omarchy plugin add dupontbertrand/omastatus --enable`
 - **[omarchy-dropdeck](https://github.com/Bert0424/omarchy-dropdeck)** : 16-pad soundboard for Omarchy live streams — pads mix into your voice as a virtual mic for Restream or OBS
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-27` · `omarchy plugin add Bert0424/omarchy-dropdeck --enable`
-- **[omarchy-flat-tray](https://github.com/WhiteWebDev/omarchy-flat-tray)** : Omarchy system tray with every icon shown directly in the bar, with no collapsible drawer. Companion to omarchy-better-notifications.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-08-27` · `omarchy plugin add WhiteWebDev/omarchy-flat-tray --enable`
 - **[Swing-Music](https://github.com/JakeWayneMurray/Swing-Music)** : Omarchy plugin.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-27` · `omarchy plugin add JakeWayneMurray/Swing-Music --enable`
 - **[omarchy-moon-arc](https://github.com/rookepoole/omarchy-moon-arc)** : A local lunar phase and illumination widget for the Omarchy Quattro bar.
@@ -1136,6 +1156,8 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-27` · `omarchy plugin add ZenDeveloper7/OmaBond --enable`
 - **[omarchy-anki-status-plugin](https://github.com/aronnaxlin/omarchy-anki-status-plugin)** : Omarchy plugin.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-27` · `omarchy plugin add aronnaxlin/omarchy-anki-status-plugin --enable`
+- **[omarchy-flat-tray](https://github.com/WhiteWebDev/omarchy-flat-tray)** : Omarchy system tray with every icon shown directly in the bar, with no collapsible drawer. Companion to omarchy-better-notifications.
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-08-27` · `omarchy plugin add WhiteWebDev/omarchy-flat-tray --enable`
 - **[omarchy-pill-workspaces](https://github.com/Charlieras262/omarchy-pill-workspaces)** : Omarchy bar-widget plugin: pill-shaped active workspace indicator
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-27` · `omarchy plugin add Charlieras262/omarchy-pill-workspaces --enable`
 - **[omarchy-protonvpn](https://github.com/jampick/omarchy-protonvpn)** : Native Proton VPN bar widget for Omarchy. Tells you whether the tunnel is actually carrying your traffic and DNS, not just whether it exists.
@@ -1166,6 +1188,8 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-26` · `omarchy plugin add xxxbrian/omarchy-singbox --enable`
 - **[omarchy-xkcd](https://github.com/cossssmin/omarchy-xkcd)** : Browse and search every xkcd comic from the Omarchy bar
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-26` · `omarchy plugin add cossssmin/omarchy-xkcd --enable`
+- **[omapanel](https://github.com/atagulalan/omapanel)** : A configurable application taskbar for the Omarchy Shell.
+  - ⭐ **2** · 🍴 2 · Last updated: `2026-08-25` · `omarchy plugin add atagulalan/omapanel --enable`
 - **[omarchy-crypto-watch](https://github.com/victorrangel10/omarchy-crypto-watch)** : Omarchy bar widget: crypto prices with 1h/24h/7d change and in-panel coin management
   - ⭐ **2** · 🍴 2 · Last updated: `2026-08-25` · `omarchy plugin add victorrangel10/omarchy-crypto-watch --enable`
 - **[omarchy-satellite-radar](https://github.com/SeanGSR/omarchy-satellite-radar)** : Live satellite tracking and ground-track map for the Omarchy bar
@@ -1174,8 +1198,6 @@
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-25` · `omarchy plugin add matteodevenuto/omarchy-f1-sessions --enable`
 - **[omarchy-audio-visualizer](https://github.com/koyPhish/omarchy-audio-visualizer)** : Drop-in replacement for Omarchy's audio widget with a live cava spectrum in the bar
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-25` · `omarchy plugin add koyPhish/omarchy-audio-visualizer --enable`
-- **[omapanel](https://github.com/atagulalan/omapanel)** : A configurable application taskbar for the Omarchy Shell.
-  - ⭐ **1** · 🍴 2 · Last updated: `2026-08-25` · `omarchy plugin add atagulalan/omapanel --enable`
 - **[omarchy-pulse](https://github.com/fatwang2/omarchy-pulse)** : Glanceable market data in the Omarchy bar — a port of Pulse for macOS
   - ⭐ **1** · 🍴 1 · Last updated: `2026-08-25` · `omarchy plugin add fatwang2/omarchy-pulse --enable`
 - **[japanquake](https://github.com/weedwhitesandwine/japanquake)** : A monitor for earthquakes in Japan with optional pre-quake alerts
@@ -1224,8 +1246,6 @@
   - ⭐ **2** · 🍴 1 · Last updated: `2026-08-24` · `omarchy plugin add brianblakely/omanews --enable`
 - **[whatsmarchy](https://github.com/boyoyooo/whatsmarchy)** : WhatsApp notifications in the Omarchy bar, powered by wacli
   - ⭐ **1** · 🍴 1 · Last updated: `2026-08-24` · `omarchy plugin add boyoyooo/whatsmarchy --enable`
-- **[omarchy-pomodoro](https://github.com/nejcm/omarchy-pomodoro)** : Pomodoro countdown in the Omarchy bar, with a session log
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-08-24` · `omarchy plugin add nejcm/omarchy-pomodoro --enable`
 - **[OpenAthan](https://github.com/cryptobredda/OpenAthan)** : Omarchy plugin.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-24` · `omarchy plugin add cryptobredda/OpenAthan --enable`
 - **[omarchy-clash-verge](https://github.com/jackzasian/omarchy-clash-verge)** : Clash Verge proxy status, node switching, latency testing and traffic in the Omarchy bar
@@ -1260,6 +1280,8 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-24` · `omarchy plugin add Bottelet/omarchy-invaders --enable`
 - **[omarchy-bar-studio](https://github.com/andreconde21/omarchy-bar-studio)** : Visual editor for the Omarchy bar — move widgets between sections, reorder, collapse into the tray, and save layout profiles
   - ⭐ **2** · 🍴 1 · Last updated: `2026-08-23` · `omarchy plugin add andreconde21/omarchy-bar-studio --enable`
+- **[omarchy-downloads](https://github.com/roymelgarv/omarchy-downloads)** : Omarchy bar widget: recent downloads with live tracking, search, and quick actions
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add roymelgarv/omarchy-downloads --enable`
 - **[simple-openvpn](https://github.com/diogogc/simple-openvpn)** : Simple OpenVPN bar widget for Omarchy
   - ⭐ **1** · 🍴 1 · Last updated: `2026-08-23` · `omarchy plugin add diogogc/simple-openvpn --enable`
 - **[screenshot-tooling-omarchy](https://github.com/varo6/screenshot-tooling-omarchy)** : Omarchy plugin.
@@ -1270,8 +1292,6 @@
   - ⭐ **1** · 🍴 1 · Last updated: `2026-08-23` · `omarchy plugin add msegoviadev/omarchy-walkingpad --enable`
 - **[omarchy-tiling-trainer](https://github.com/sponno/omarchy-tiling-trainer)** : Learn Omarchy/Hyprland window management by playing — a terminal game that watches the real WM and ticks off missions as you do them
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add sponno/omarchy-tiling-trainer --enable`
-- **[Quattroids](https://github.com/28allday/Quattroids)** : A vector arcade shooter for the Omarchy shell: rocks that split, a saucer that aims, and a high score table, drawn in your live theme colours.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add 28allday/Quattroids --enable`
 - **[omarchy-athan](https://github.com/abdalrohman/omarchy-athan)** : Islamic prayer times, live countdown, monthly timetable & customizable Athan widget for Omarchy Desktop
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add abdalrohman/omarchy-athan --enable`
 - **[omarchy-steam-recent](https://github.com/Unr3leas3d/omarchy-steam-recent)** : Recently played Steam games, one click from the Omarchy bar
@@ -1318,8 +1338,6 @@
   - ⭐ **0** · 🍴 1 · Last updated: `2026-08-22` · `omarchy plugin add gbyx3/omarchy-frigate --enable`
 - **[omawhy](https://github.com/brm-src/omawhy)** : Inspect Hyprland windows and save reversible rules for Omarchy
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-22` · `omarchy plugin add brm-src/omawhy --enable`
-- **[update-widget](https://github.com/GennaroRiccio/update-widget)** : An Omarchy bar-widget that reviews pending updates before you run them.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-22` · `omarchy plugin add GennaroRiccio/update-widget --enable`
 - **[Omasis](https://github.com/Macs9319/Omasis)** : Browse, search, and one-click install community Omarchy plugins from omarchyplugins.com
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-22` · `omarchy plugin add Macs9319/Omasis --enable`
 - **[omarchy-slop-games](https://github.com/victorlcampos/omarchy-slop-games)** : The slop-games catalog on your Omarchy bar: ten browser games, one HTML file each, each opening in its own window.
@@ -1358,8 +1376,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add davidojedalopez/omarchy-fear-greed --enable`
 - **[omarchy-open-apps](https://github.com/Bwest8/omarchy-open-apps)** : Omarchy bar widget: icons for open applications
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add Bwest8/omarchy-open-apps --enable`
-- **[wordle](https://github.com/Akshad135/wordle)** : Omarchy plugin.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add Akshad135/wordle --enable`
 - **[omarchy-workspace-window-icons](https://github.com/gavinanelson/omarchy-workspace-window-icons)** : Compact workspace window icons for Hyprland scrolling layouts, including off-screen columns.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add gavinanelson/omarchy-workspace-window-icons --enable`
 - **[omarchy-stardate](https://github.com/ElChacoVeloz/omarchy-stardate)** : Stardate bar widget for Omarchy Shell
@@ -1384,8 +1400,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add rsd/omaquake --enable`
 - **[omarchy-plugin-nepse](https://github.com/sumdahl/omarchy-plugin-nepse)** : Nepal Stock Exchange index, sub-indices and scrip browser for the Omarchy bar
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add sumdahl/omarchy-plugin-nepse --enable`
-- **[Quattro-GP-Omarchy](https://github.com/28allday/Quattro-GP-Omarchy)** : Omarchy plugin.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add 28allday/Quattro-GP-Omarchy --enable`
 - **[omasonos](https://github.com/ctl0v0/omasonos)** : Local-first Sonos controls for the Omarchy bar
   - ⭐ **1** · 🍴 5 · Last updated: `2026-08-20` · `omarchy plugin add ctl0v0/omasonos --enable`
 - **[omarchy-digital-ocean](https://github.com/craigderington/omarchy-digital-ocean)** : Digital Ocean quickshell plugin for Omarchy Quattro
@@ -1406,8 +1420,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add mimiqdev/omarchy-vibe-usage --enable`
 - **[omarchy-kernel-spirit](https://github.com/BVisagie/omarchy-kernel-spirit)** : A grouchy kernel-hacker penguin that lives in the Omarchy bar and comments, in character, on what the machine is doing.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add BVisagie/omarchy-kernel-spirit --enable`
-- **[Quattro-Command](https://github.com/28allday/Quattro-Command)** : Missile defence as a native Omarchy shell plugin — glowing vectors on a curved phosphor screen, in your live desktop theme.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add 28allday/Quattro-Command --enable`
 - **[omarchy-clown-widget](https://github.com/Matredit/omarchy-clown-widget)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add Matredit/omarchy-clown-widget --enable`
 - **[omarchy-lock-wifi-ap](https://github.com/GeertJohan/omarchy-lock-wifi-ap)** : Omarchy bar plugin: lock Wi-Fi to the current access point. This stops periodic background-scan stalls that break game streaming and remote desktop sessions
@@ -1450,8 +1462,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-18` · `omarchy plugin add EchoGrav/mailnotifier --enable`
 - **[omarchy-buddy](https://github.com/Guts444/omarchy-buddy)** : A tiny companion creature that lives in the Omarchy bar and reacts to system stats (cpu, mem, vram, load)
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-18` · `omarchy plugin add Guts444/omarchy-buddy --enable`
-- **[omarchy-simple-notifications](https://github.com/gigor/omarchy-simple-notifications)** : A simple notification-history widget for the Omarchy bar
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-18` · `omarchy plugin add gigor/omarchy-simple-notifications --enable`
 - **[omarchy-network-checker](https://github.com/dr-moreira/omarchy-network-checker)** : Omarchy bar widget for home-lab ping and port status
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-18` · `omarchy plugin add dr-moreira/omarchy-network-checker --enable`
 - **[omarchy-scores](https://github.com/meirdick/omarchy-scores)** : Live sports scores in the Omarchy bar: follow teams across the US majors, college and world soccer, with a keyboard-driven scoreboard, standings and optional alerts.
@@ -1508,8 +1518,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-17` · `omarchy plugin add douglas/omarchy-kefctl --enable`
 - **[omarchy-app-scale](https://github.com/ricardojrgpimentel/omarchy-app-scale)** : Per-application UI scaling widget for Omarchy Shell
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-17` · `omarchy plugin add ricardojrgpimentel/omarchy-app-scale --enable`
-- **[omarchy-subwave](https://github.com/getsubwave/omarchy-subwave)** : Tune into your own station or discover other public SUB/WAVE stations.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-17` · `omarchy plugin add getsubwave/omarchy-subwave --enable`
 - **[omarchy-dashboard](https://github.com/cucu0628/omarchy-dashboard)** : Omarchy plugin.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-16` · `omarchy plugin add cucu0628/omarchy-dashboard --enable`
 - **[simple-workspaces](https://github.com/maxart/simple-workspaces)** : A simple workspace visualizer for Omarchy
@@ -1544,8 +1552,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-15` · `omarchy plugin add Adityavijayvargiya01/coverglow --enable`
 - **[omarchy-seoul-weather](https://github.com/krongggggg/omarchy-seoul-weather)** : Seoul Weather
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-15` · `omarchy plugin add krongggggg/omarchy-seoul-weather --enable`
-- **[omarchy-ivpn-plugin](https://github.com/artemisa81/omarchy-ivpn-plugin)** : IVPN bar widget for Omarchy — connect, disconnect, pick a server, and toggle the firewall from the top bar.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-15` · `omarchy plugin add artemisa81/omarchy-ivpn-plugin --enable`
 - **[omarchy-weather-extended](https://github.com/CarlOscarHMJ/omarchy-weather-extended)** : Extended Omarchy weather widget: hour-by-hour forecast, gust wind, precip, and MET Norway/yr.no for Nordic locations
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-15` · `omarchy plugin add CarlOscarHMJ/omarchy-weather-extended --enable`
 - **[omarchy-solar-times](https://github.com/vitally/omarchy-solar-times)** : Omarchy plugin.
@@ -1554,14 +1560,8 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-15` · `omarchy plugin add murdialthaf/omarchy-named-workspaces --enable`
 - **[omarchy-agent-usage-zai-synthetic](https://github.com/alvarosaavedra/omarchy-agent-usage-zai-synthetic)** : Z.ai and Synthetic usage collectors for Omarchy's built-in Agents panel
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-15` · `omarchy plugin add alvarosaavedra/omarchy-agent-usage-zai-synthetic --enable`
-- **[omascout](https://github.com/vulturetone/omascout)** : Shows blood glucose from Nightscout in the Omarchy top bar. Reads thresholds from nightscout. Customisable colours
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-15` · `omarchy plugin add vulturetone/omascout --enable`
 - **[stochi](https://github.com/stappmus/stochi)** : A simple, quick overview of your favorite stocks.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-15` · `omarchy plugin add stappmus/stochi --enable`
-- **[OnTheMinute](https://github.com/DanielLob-o/OnTheMinute)** : An EMOM training plugin for Omarchy Quickshell
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-15` · `omarchy plugin add DanielLob-o/OnTheMinute --enable`
-- **[omarchy-kodi-remote](https://github.com/Kyrunner/omarchy-kodi-remote)** : What is playing on Kodi in the Omarchy bar — live progress, transport and 30s seek, with volume forwarded to your receiver over HDMI-CEC.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-14` · `omarchy plugin add Kyrunner/omarchy-kodi-remote --enable`
 - **[git-pulse](https://github.com/markbus-ai/git-pulse)** : Git Pulse — branch and dirty counts of the focused terminal's git repo for the Omarchy bar
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-12` · `omarchy plugin add markbus-ai/git-pulse --enable`
 - **[omastonk](https://github.com/brianblakely/omastonk)** : Market quote and chart widget for the Omarchy bar
@@ -1576,17 +1576,33 @@
 ### Productivity
 
 - **[omamail](https://github.com/huacnlee/omamail)** : Omarchy mail plugin with Gmail, HEY and IMAP supports.
-  - ⭐ **357** · 🍴 145 · Last updated: `2026-11-29` · `omarchy plugin add huacnlee/omamail --enable`
-- **[omarchy-dictionary](https://github.com/tristonarmstrong/omarchy-dictionary)** : Look up English word definitions from the Free Wiktionary API directly in the Omarchy bar.
-  - ⭐ **16** · 🍴 4 · Last updated: `2026-11-28` · `omarchy plugin add tristonarmstrong/omarchy-dictionary --enable`
-- **[omarchy-note-note](https://github.com/andreivinca/note-note)** : Notes for the Omarchy shell: Markdown notebooks, Microsoft Sticky Notes and OneNote in one overlay
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-11-28` · `omarchy plugin add andreivinca/note-note --enable`
+  - ⭐ **380** · 🍴 152 · Last updated: `2026-12-06` · `omarchy plugin add huacnlee/omamail --enable`
+- **[quattro-4x4](https://github.com/28allday/quattro-4x4)** : 4x AI image upscaler for the Omarchy shell — Real-ESRGAN via ncnn/Vulkan, so it works the same on AMD, Intel Arc and NVIDIA. Runs entirely on your own GPU.
+  - ⭐ **5** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add 28allday/quattro-4x4 --enable`
+- **[qs-bitwarden-cli](https://github.com/Elevate08/qs-bitwarden-cli)** : Bitwarden on quickshell with keyboard navigation and a goal to capture every feature from the browser extension
+  - ⭐ **39** · 🍴 21 · Last updated: `2026-12-05` · `omarchy plugin add Elevate08/qs-bitwarden-cli --enable`
 - **[Omarchy-Whatsapp](https://github.com/MoizIbnYousaf/Omarchy-Whatsapp)** : WhatsApp in Quickshell. A fast, local-first Omarchy client with rich media, keyboard workflows, and background wacli sync.
-  - ⭐ **34** · 🍴 18 · Last updated: `2026-11-27` · `omarchy plugin add MoizIbnYousaf/Omarchy-Whatsapp --enable`
+  - ⭐ **36** · 🍴 19 · Last updated: `2026-12-05` · `omarchy plugin add MoizIbnYousaf/Omarchy-Whatsapp --enable`
+- **[nives-omarchy](https://github.com/hoornet/nives-omarchy)** : Talk to your Home Assistant house in plain language, from your Omarchy desktop. A chat overlay (and push-to-talk) for any Assist conversation agent.
+  - ⭐ **4** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add hoornet/nives-omarchy --enable`
+- **[omarchy-tuxedo](https://github.com/niziul/omarchy-tuxedo)** : todo.txt due-task indicator for the Omarchy bar with notifications and daily digest
+  - ⭐ **3** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add niziul/omarchy-tuxedo --enable`
+- **[LetsFG](https://github.com/LetsFG/LetsFG)** : Agent-native flight & hotel search and booking — MCP server, CLI, and Python/JS SDKs. Hundreds of airlines plus the major booking sites, with per-flight reliability history. Free-cancellation hotel rates: hold the room with a small upfront charge, then pay the balance later by link, up to the hotel's own deadline.
+  - ⭐ **2.3k** · 🍴 160 · Last updated: `2026-12-04` · `omarchy plugin add LetsFG/LetsFG --enable`
+- **[omashift](https://github.com/omashift/omashift)** : A rally game that drills your Omarchy keybindings. It reads the keymap you actually have.
+  - ⭐ **16** · 🍴 0 · Last updated: `2026-12-03` · `omarchy plugin add omashift/omashift --enable`
+- **[workspace-restorer](https://github.com/Davedes83/workspace-restorer)** : Omarchy/Quickshell Hyprland bar plugin that snapshots your window layout and restores it on demand - each app back to its exact workspace, position, and floating/fullscreen state.
+  - ⭐ **5** · 🍴 6 · Last updated: `2026-12-03` · `omarchy plugin add Davedes83/workspace-restorer --enable`
+- **[omarchy-find](https://github.com/jesseburlamaque/omarchy-find)** : A fast, elegant, keyboard-driven universal file search and quick launcher for the Omarchy shell on Linux.
+  - ⭐ **42** · 🍴 14 · Last updated: `2026-12-01` · `omarchy plugin add jesseburlamaque/omarchy-find --enable`
 - **[hypr-type-flow-C](https://github.com/Liran-shternberg/hypr-type-flow-C)** : A minimal C daemon that remembers each window's keyboard layout and restores it atomically on focus change. Made for Hyprland, tailor-made for Omarchy
-  - ⭐ **17** · 🍴 1 · Last updated: `2026-11-27` · `omarchy plugin add Liran-shternberg/hypr-type-flow-C --enable`
+  - ⭐ **17** · 🍴 1 · Last updated: `2026-12-01` · `omarchy plugin add Liran-shternberg/hypr-type-flow-C --enable`
+- **[omarchy-note-note](https://github.com/andreivinca/note-note)** : Notes for the Omarchy shell: Markdown notebooks, Microsoft Sticky Notes and OneNote in one overlay
+  - ⭐ **3** · 🍴 0 · Last updated: `2026-11-29` · `omarchy plugin add andreivinca/note-note --enable`
+- **[omarchy-dictionary](https://github.com/tristonarmstrong/omarchy-dictionary)** : Look up English word definitions from the Free Wiktionary API directly in the Omarchy bar.
+  - ⭐ **16** · 🍴 5 · Last updated: `2026-11-28` · `omarchy plugin add tristonarmstrong/omarchy-dictionary --enable`
 - **[hass](https://github.com/konradk/hass)** : Home Assistant Quickshell plugin for Omarchy 4
-  - ⭐ **45** · 🍴 20 · Last updated: `2026-11-23` · `omarchy plugin add konradk/hass --enable`
+  - ⭐ **45** · 🍴 21 · Last updated: `2026-11-23` · `omarchy plugin add konradk/hass --enable`
 - **[omawarden](https://github.com/salemsayed/omawarden)** : Bitwarden in the Omarchy bar: instant search, safe timed copies, lock and sync.
   - ⭐ **8** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add salemsayed/omawarden --enable`
 - **[omarchy-hey-plugin](https://github.com/basecamp/omarchy-hey-plugin)** : Omarchy plugin.
@@ -1595,8 +1611,6 @@
   - ⭐ **4** · 🍴 2 · Last updated: `2026-11-23` · `omarchy plugin add basecamp/omarchy-basecamp-plugin --enable`
 - **[omarchy-google-calendar-clock-refresh](https://github.com/guiestrela/omarchy-google-calendar-clock-refresh)** : Omarchy plugin.
   - ⭐ **12** · 🍴 4 · Last updated: `2026-11-22` · `omarchy plugin add guiestrela/omarchy-google-calendar-clock-refresh --enable`
-- **[qs-bitwarden-cli](https://github.com/Elevate08/qs-bitwarden-cli)** : Bitwarden on quickshell with keyboard navigation and a goal to capture every feature from the browser extension
-  - ⭐ **39** · 🍴 19 · Last updated: `2026-11-20` · `omarchy plugin add Elevate08/qs-bitwarden-cli --enable`
 - **[chroncal-bar](https://github.com/DouglasdeMoura/chroncal-bar)** : Omarchy Quattro bar widget for the next Chroncal event
   - ⭐ **3** · 🍴 1 · Last updated: `2026-11-20` · `omarchy plugin add DouglasdeMoura/chroncal-bar --enable`
 - **[omarchy-google-tasks](https://github.com/CJKaufman/omarchy-google-tasks)** : Easy way to see, create & complete Google Tasks with a bar widget
@@ -1607,12 +1621,8 @@
   - ⭐ **12** · 🍴 6 · Last updated: `2026-11-17` · `omarchy plugin add Pnkm0nK/Omodoro --enable`
 - **[omarchy-popup-translator](https://github.com/legibet/omarchy-popup-translator)** : Translate highlighted text in a compact Omarchy popup
   - ⭐ **5** · 🍴 0 · Last updated: `2026-11-17` · `omarchy plugin add legibet/omarchy-popup-translator --enable`
-- **[nives-omarchy](https://github.com/hoornet/nives-omarchy)** : Talk to your Home Assistant house in plain language, from your Omarchy desktop. A chat overlay (and push-to-talk) for any Assist conversation agent.
-  - ⭐ **4** · 🍴 0 · Last updated: `2026-11-17` · `omarchy plugin add hoornet/nives-omarchy --enable`
 - **[omarchy-menu-prefixes](https://github.com/BryonLewis/omarchy-menu-prefixes)** : Omarchy menu plugin with configurable search prefixes (file:, web, calc, currency, and custom commands)
   - ⭐ **5** · 🍴 1 · Last updated: `2026-11-16` · `omarchy plugin add BryonLewis/omarchy-menu-prefixes --enable`
-- **[LetsFG](https://github.com/LetsFG/LetsFG)** : Agent-native flight & hotel search and booking — MCP server, CLI, and Python/JS SDKs. Hundreds of airlines plus the major booking sites, with per-flight reliability history. Free-cancellation hotel rates: hold the room with a small upfront charge, then pay the balance later by link, up to the hotel's own deadline.
-  - ⭐ **2.3k** · 🍴 157 · Last updated: `2026-11-15` · `omarchy plugin add LetsFG/LetsFG --enable`
 - **[windscribe-omarchy](https://github.com/yegors/windscribe-omarchy)** : Experimental Omarchy Windscribe plugin
   - ⭐ **6** · 🍴 2 · Last updated: `2026-11-14` · `omarchy plugin add yegors/windscribe-omarchy --enable`
 - **[omarchy-typing-test](https://github.com/leomoon-studios/omarchy-typing-test)** : A bilingual adaptive typing test for Omarchy with local coaching and progress charts.
@@ -1622,7 +1632,7 @@
 - **[omarchy-browser-picker](https://github.com/K53N0/omarchy-browser-picker)** : Choose the browser and profile for every link, with per-site rules that learn. An Omarchy Quattro plugin.
   - ⭐ **9** · 🍴 3 · Last updated: `2026-11-09` · `omarchy plugin add K53N0/omarchy-browser-picker --enable`
 - **[omarchy-persian-calendar](https://github.com/leomoon-studios/omarchy-persian-calendar)** : Persian Jalali calendar widget for the Omarchy 4 shell
-  - ⭐ **20** · 🍴 0 · Last updated: `2026-11-06` · `omarchy plugin add leomoon-studios/omarchy-persian-calendar --enable`
+  - ⭐ **21** · 🍴 0 · Last updated: `2026-11-06` · `omarchy plugin add leomoon-studios/omarchy-persian-calendar --enable`
 - **[omarchy-emojis-nerd](https://github.com/farangkao/omarchy-emojis-nerd)** : Emoji and Nerd Font glyph picker for Omarchy — drop-in replacement for the built-in emoji picker
   - ⭐ **5** · 🍴 1 · Last updated: `2026-11-06` · `omarchy plugin add farangkao/omarchy-emojis-nerd --enable`
 - **[bw-vault](https://github.com/alkevintan/bw-vault)** : Bitwarden vault overlay for Omarchy, powered by the bw CLI
@@ -1640,7 +1650,7 @@
 - **[voxtype-meeting-transcriber](https://github.com/boomdev/voxtype-meeting-transcriber)** : Omarchy plugin.
   - ⭐ **4** · 🍴 1 · Last updated: `2026-10-26` · `omarchy plugin add boomdev/voxtype-meeting-transcriber --enable`
 - **[omarchy-ssh-manager](https://github.com/shilai-li/omarchy-ssh-manager)** : The hosts in your ~/.ssh/config, in the Omarchy bar — with the answers to "why isn't it connecting" next to each one
-  - ⭐ **4** · 🍴 1 · Last updated: `2026-10-25` · `omarchy plugin add shilai-li/omarchy-ssh-manager --enable`
+  - ⭐ **5** · 🍴 1 · Last updated: `2026-10-25` · `omarchy plugin add shilai-li/omarchy-ssh-manager --enable`
 - **[lookelsewhere](https://github.com/silouanwright/lookelsewhere)** : 👀 Reduce eye strain without breaking your flow. Built natively for Omarchy.
   - ⭐ **5** · 🍴 0 · Last updated: `2026-10-23` · `omarchy plugin add silouanwright/lookelsewhere --enable`
 - **[limitless-omarchy](https://github.com/Univeracity/limitless-omarchy)** : Local-first verified reuse for Omarchy customizations and general AI-agent work.
@@ -1654,21 +1664,21 @@
 - **[omarchy-google-calendar-clock](https://github.com/iamparmjeet/omarchy-google-calendar-clock)** : Omarchy plugin.
   - ⭐ **6** · 🍴 2 · Last updated: `2026-10-15` · `omarchy plugin add iamparmjeet/omarchy-google-calendar-clock --enable`
 - **[omarchy-meetings](https://github.com/jankeesvw/omarchy-meetings)** : Omarchy plugin.
-  - ⭐ **15** · 🍴 5 · Last updated: `2026-10-13` · `omarchy plugin add jankeesvw/omarchy-meetings --enable`
+  - ⭐ **14** · 🍴 5 · Last updated: `2026-10-13` · `omarchy plugin add jankeesvw/omarchy-meetings --enable`
 - **[omarchy-gmail-inbox](https://github.com/jankeesvw/omarchy-gmail-inbox)** : Omarchy bar widget for your Gmail inbox: unread count in the bar, subject/sender/preview in the panel
-  - ⭐ **12** · 🍴 3 · Last updated: `2026-10-13` · `omarchy plugin add jankeesvw/omarchy-gmail-inbox --enable`
+  - ⭐ **13** · 🍴 3 · Last updated: `2026-10-13` · `omarchy plugin add jankeesvw/omarchy-gmail-inbox --enable`
 - **[omarchy-nag](https://github.com/jankeesvw/omarchy-nag)** : Omarchy plugin.
   - ⭐ **11** · 🍴 1 · Last updated: `2026-10-13` · `omarchy plugin add jankeesvw/omarchy-nag --enable`
 - **[omakeez](https://github.com/cyprusad/omakeez)** : Visual overlay to help you see your keybindings based on what you've pressed already
   - ⭐ **7** · 🍴 3 · Last updated: `2026-10-13` · `omarchy plugin add cyprusad/omakeez --enable`
 - **[omatype](https://github.com/OldJobobo/omatype)** : Offline, keyboard-first typing practice for the Omarchy Quattro shell.
-  - ⭐ **18** · 🍴 2 · Last updated: `2026-10-12` · `omarchy plugin add OldJobobo/omatype --enable`
+  - ⭐ **19** · 🍴 2 · Last updated: `2026-10-12` · `omarchy plugin add OldJobobo/omatype --enable`
 - **[omarchy-focusd](https://github.com/BibekBhusal0/omarchy-focusd)** : A pomodoro timer for the Omarchy bar with awesome features like streak, daily goal,sessions, stats and history.
   - ⭐ **7** · 🍴 3 · Last updated: `2026-10-11` · `omarchy plugin add BibekBhusal0/omarchy-focusd --enable`
 - **[omarchy-text-transform](https://github.com/jankeesvw/omarchy-text-transform)** : Rewrite, translate or fix text with the coding agent Omarchy already runs.
   - ⭐ **12** · 🍴 5 · Last updated: `2026-10-09` · `omarchy plugin add jankeesvw/omarchy-text-transform --enable`
 - **[omarchy-todo](https://github.com/sheikhlimon/omarchy-todo)** : Omarchy plugin.
-  - ⭐ **4** · 🍴 2 · Last updated: `2026-10-09` · `omarchy plugin add sheikhlimon/omarchy-todo --enable`
+  - ⭐ **5** · 🍴 2 · Last updated: `2026-10-09` · `omarchy plugin add sheikhlimon/omarchy-todo --enable`
 - **[omapass](https://github.com/cschaba/omapass)** : OmaPass — Password App for Omarchy, based on the "pass" CLI Tool
   - ⭐ **3** · 🍴 1 · Last updated: `2026-10-09` · `omarchy plugin add cschaba/omapass --enable`
 - **[omarchy-caldav-calendar](https://github.com/SirWizardLizard/omarchy-caldav-calendar)** : CalDAV calendar in the Omarchy clock popup
@@ -1679,10 +1689,6 @@
   - ⭐ **5** · 🍴 1 · Last updated: `2026-10-05` · `omarchy plugin add melonamin/omarchy-seven --enable`
 - **[quickshell-screentime-plugin](https://github.com/ax1g/quickshell-screentime-plugin)** : Know where your time goes — live per-app screen time in your Omarchy bar with a donut breakdown, 13-week trend, yearly retro, and usage insights
   - ⭐ **45** · 🍴 18 · Last updated: `2026-10-04` · `omarchy plugin add ax1g/quickshell-screentime-plugin --enable`
-- **[workspace-restorer](https://github.com/Davedes83/workspace-restorer)** : Omarchy/Quickshell Hyprland bar plugin that snapshots your window layout and restores it on demand - each app back to its exact workspace, position, and floating/fullscreen state.
-  - ⭐ **4** · 🍴 6 · Last updated: `2026-10-03` · `omarchy plugin add Davedes83/workspace-restorer --enable`
-- **[quattro-4x4](https://github.com/28allday/quattro-4x4)** : 4x AI image upscaler for the Omarchy shell — Real-ESRGAN via ncnn/Vulkan, so it works the same on AMD, Intel Arc and NVIDIA. Runs entirely on your own GPU.
-  - ⭐ **5** · 🍴 0 · Last updated: `2026-10-01` · `omarchy plugin add 28allday/quattro-4x4 --enable`
 - **[omarchy-obsidian-search](https://github.com/BibekBhusal0/omarchy-obsidian-search)** : Search and open Obsidian notes from the Omarchy shell with fuzzy ranking, plus bases and canvas support and creating a new note when nothing matches.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-10-01` · `omarchy plugin add BibekBhusal0/omarchy-obsidian-search --enable`
 - **[next-event](https://github.com/tobiasz-p/next-event)** : Next event in the bar — Google Calendar feed, click to join Google Meet for Omarchy
@@ -1698,7 +1704,7 @@
 - **[omarchy-espanso](https://github.com/taisau/omarchy-espanso)** : Espanso text expander bar widget and controls for Omarchy Linux
   - ⭐ **5** · 🍴 3 · Last updated: `2026-09-25` · `omarchy plugin add taisau/omarchy-espanso --enable`
 - **[omarchy-voxtype-enhance](https://github.com/iamcheyan/omarchy-voxtype-enhance)** : An Omarchy Voxtype enhancement plugin with automatic offline model downloads, multilingual voice-input settings, and terminal-aware universal paste.
-  - ⭐ **31** · 🍴 4 · Last updated: `2026-09-24` · `omarchy plugin add iamcheyan/omarchy-voxtype-enhance --enable`
+  - ⭐ **32** · 🍴 4 · Last updated: `2026-09-24` · `omarchy plugin add iamcheyan/omarchy-voxtype-enhance --enable`
 - **[omarchy-clarity](https://github.com/TyRichards/omarchy-clarity)** : Password-guarded distraction blocking and daily focus scheduling for Omarchy
   - ⭐ **19** · 🍴 0 · Last updated: `2026-09-23` · `omarchy plugin add TyRichards/omarchy-clarity --enable`
 - **[hyprcorrect](https://github.com/jondkinney/hyprcorrect)** : Hyprland-first keyboard-driven spelling/typo corrector
@@ -1716,11 +1722,9 @@
 - **[omarchy-keyguide](https://github.com/mrai125kr/omarchy-keyguide)** : Input-transparent shortcut HUD with safe shortcut editing for Omarchy
   - ⭐ **4** · 🍴 0 · Last updated: `2026-09-19` · `omarchy plugin add mrai125kr/omarchy-keyguide --enable`
 - **[omarchy-clipboard](https://github.com/huyhuyvu01/omarchy-clipboard)** : Quickshell omarchy clipboard plugin
-  - ⭐ **5** · 🍴 1 · Last updated: `2026-09-18` · `omarchy plugin add huyhuyvu01/omarchy-clipboard --enable`
+  - ⭐ **5** · 🍴 2 · Last updated: `2026-09-18` · `omarchy plugin add huyhuyvu01/omarchy-clipboard --enable`
 - **[omarchy-todo-list](https://github.com/MayberryDT/omarchy-todo-list)** : A simple persistent to-do list in the Omarchy bar.
   - ⭐ **4** · 🍴 1 · Last updated: `2026-09-18` · `omarchy plugin add MayberryDT/omarchy-todo-list --enable`
-- **[omarchy-find](https://github.com/jesseburlamaque/omarchy-find)** : A fast, elegant, keyboard-driven universal file search and quick launcher for the Omarchy shell on Linux.
-  - ⭐ **40** · 🍴 14 · Last updated: `2026-09-14` · `omarchy plugin add jesseburlamaque/omarchy-find --enable`
 - **[omarchy-loopbox](https://github.com/ajanraj/omarchy-loopbox)** : Fast keyboard-first GIF picker and GIF search for Omarchy. Search reaction GIFs, trending GIFs, favourites, and copy GIFs or links directly to your Wayland clipboard.
   - ⭐ **3** · 🍴 1 · Last updated: `2026-09-14` · `omarchy plugin add ajanraj/omarchy-loopbox --enable`
 - **[omarchy-quick-capture](https://github.com/Matt-aaz/omarchy-quick-capture)** : A system-wide Markdown capture panel for Omarchy.
@@ -1740,7 +1744,7 @@
 - **[omarchy-ledge](https://github.com/andreas-bylund/omarchy-ledge)** : A file drop zone that hangs off the Omarchy bar — drop files on it from anywhere, then drag them back out into any window later.
   - ⭐ **12** · 🍴 0 · Last updated: `2026-09-08` · `omarchy plugin add andreas-bylund/omarchy-ledge --enable`
 - **[omarchy-blueferry](https://github.com/erikwb/omarchy-blueferry)** : Omarchy plugin for BlueFerry
-  - ⭐ **11** · 🍴 2 · Last updated: `2026-09-08` · `omarchy plugin add erikwb/omarchy-blueferry --enable`
+  - ⭐ **11** · 🍴 3 · Last updated: `2026-09-08` · `omarchy plugin add erikwb/omarchy-blueferry --enable`
 - **[omashot](https://github.com/brianblakely/omashot)** : Screenshot and screen recording overlay for Omarchy
   - ⭐ **9** · 🍴 3 · Last updated: `2026-09-08` · `omarchy plugin add brianblakely/omashot --enable`
 - **[omarchy-calendar](https://github.com/joryeugene/omarchy-calendar)** : Flight Deck Calendar brings Google Calendar and Outlook into one keyboard-first Omarchy panel with read-only defaults and optional editing.
@@ -1748,11 +1752,11 @@
 - **[quick-emoji](https://github.com/joshferrara/quick-emoji)** : System-wide Slack-style emoji completion for Omarchy Quattro
   - ⭐ **3** · 🍴 1 · Last updated: `2026-09-08` · `omarchy plugin add joshferrara/quick-emoji --enable`
 - **[omalauncher](https://github.com/mirashif/omalauncher)** : A keyboard-first command palette for Omarchy
-  - ⭐ **13** · 🍴 1 · Last updated: `2026-09-07` · `omarchy plugin add mirashif/omalauncher --enable`
+  - ⭐ **14** · 🍴 1 · Last updated: `2026-09-07` · `omarchy plugin add mirashif/omalauncher --enable`
 - **[omarchy-gods-eye-view](https://github.com/larrywcox/omarchy-gods-eye-view)** : Unofficial community Omarchy launcher for Bilawal Sidhu's God's Eye View
-  - ⭐ **14** · 🍴 2 · Last updated: `2026-09-06` · `omarchy plugin add larrywcox/omarchy-gods-eye-view --enable`
+  - ⭐ **15** · 🍴 2 · Last updated: `2026-09-06` · `omarchy plugin add larrywcox/omarchy-gods-eye-view --enable`
 - **[omavoice](https://github.com/baranskyi/omavoice)** : omavoice: agentic voice assistant for Omarchy
-  - ⭐ **9** · 🍴 4 · Last updated: `2026-09-06` · `omarchy plugin add baranskyi/omavoice --enable`
+  - ⭐ **10** · 🍴 4 · Last updated: `2026-09-06` · `omarchy plugin add baranskyi/omavoice --enable`
 - **[oma2fa](https://github.com/jondkinney/oma2fa)** : Privacy-first Omarchy picker for short-lived verification codes
   - ⭐ **3** · 🍴 0 · Last updated: `2026-09-06` · `omarchy plugin add jondkinney/oma2fa --enable`
 - **[omakoe](https://github.com/ok/omakoe)** : An 8-bit on-screen display for voxtype dictation on Omarchy 4: a live waveform while you speak, and a scanning bar while it transcribes.
@@ -1769,8 +1773,6 @@
   - ⭐ **6** · 🍴 2 · Last updated: `2026-09-03` · `omarchy plugin add m1kode/obsidian-tasks --enable`
 - **[omarchy-birdseye](https://github.com/harel/omarchy-birdseye)** : Gnome Shell style birds eye view of all open apps
   - ⭐ **4** · 🍴 0 · Last updated: `2026-09-03` · `omarchy plugin add harel/omarchy-birdseye --enable`
-- **[omashift](https://github.com/omashift/omashift)** : A rally game that drills your Omarchy keybindings. It reads the keymap you actually have.
-  - ⭐ **16** · 🍴 0 · Last updated: `2026-09-02` · `omarchy plugin add omashift/omashift --enable`
 - **[omarvis](https://github.com/eliasstravik/omarvis)** : Jarvis for Omarchy. Control your computer with your voice at your desk or from your phone.
   - ⭐ **12** · 🍴 1 · Last updated: `2026-09-02` · `omarchy plugin add eliasstravik/omarvis --enable`
 - **[omarchy-board](https://github.com/timothygwright/omarchy-board)** : Learn the shortcuts for the app you're using, one useful key at a time.
@@ -1789,8 +1791,6 @@
   - ⭐ **3** · 🍴 2 · Last updated: `2026-08-30` · `omarchy plugin add dzhibas/omarchy.dzhibas.menu --enable`
 - **[omarchy-obsidian-panel](https://github.com/rafaelmehdiyev/omarchy-obsidian-panel)** : An Omarchy bar plugin that lets you switch between Obsidian vaults and search notes directly from the menu bar.
   - ⭐ **3** · 🍴 1 · Last updated: `2026-08-30` · `omarchy plugin add rafaelmehdiyev/omarchy-obsidian-panel --enable`
-- **[omarchy-tuxedo](https://github.com/niziul/omarchy-tuxedo)** : todo.txt due-task indicator for the Omarchy bar with notifications and daily digest
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-08-30` · `omarchy plugin add niziul/omarchy-tuxedo --enable`
 - **[omarchy-omaflow](https://github.com/jlugner/omarchy-omaflow)** : Agent-authored desktop automations for Omarchy — described in English, compiled once into inspectable rules, executed deterministically forever.
   - ⭐ **4** · 🍴 1 · Last updated: `2026-08-29` · `omarchy plugin add jlugner/omarchy-omaflow --enable`
 - **[OmaDash](https://github.com/djmenig/OmaDash)** : A malleable HUD/dashboard plugin for Omarchy.
@@ -1800,7 +1800,7 @@
 - **[omarchy-totp](https://github.com/sasiruLK/omarchy-totp)** : TOTP authenticator for omarchy-shell. Two-factor codes in the bar, secrets in your keyring, enrolment by scanning the QR straight off the screen. Fully offline.
   - ⭐ **8** · 🍴 3 · Last updated: `2026-08-28` · `omarchy plugin add sasiruLK/omarchy-totp --enable`
 - **[omarchy-pomodoro](https://github.com/techywilbur/omarchy-pomodoro)** : Pomodoro focus timer for the Omarchy bar: countdown in the bar, popup controls, full-screen break screen (Esc hides it), DND while you focus, chimes and daily stats.
-  - ⭐ **5** · 🍴 10 · Last updated: `2026-08-28` · `omarchy plugin add techywilbur/omarchy-pomodoro --enable`
+  - ⭐ **6** · 🍴 11 · Last updated: `2026-08-28` · `omarchy plugin add techywilbur/omarchy-pomodoro --enable`
 - **[omarchy-search](https://github.com/sahzudin/omarchy-search)** : Omarchy plugin.
   - ⭐ **4** · 🍴 2 · Last updated: `2026-08-28` · `omarchy plugin add sahzudin/omarchy-search --enable`
 - **[omarchy-keybinds](https://github.com/harbefas/omarchy-keybinds)** : Searchable keybinding reference for Hyprland and the terminal tools you use
@@ -1811,6 +1811,8 @@
   - ⭐ **4** · 🍴 2 · Last updated: `2026-08-26` · `omarchy plugin add jheuing/omarchy-tyme --enable`
 - **[Omarchy-HabitGrid](https://github.com/Blizl/Omarchy-HabitGrid)** : A contribution graph for your life — GitHub-style habit tracking on the Omarchy bar, backed by a markdown file in your Obsidian vault or any backend you write
   - ⭐ **4** · 🍴 0 · Last updated: `2026-08-26` · `omarchy plugin add Blizl/Omarchy-HabitGrid --enable`
+- **[omarchy-quick-notes](https://github.com/TibeDev/omarchy-quick-notes)** : Simple note taking plugin for Omarchy
+  - ⭐ **3** · 🍴 2 · Last updated: `2026-08-26` · `omarchy plugin add TibeDev/omarchy-quick-notes --enable`
 - **[omarchy-obsidian](https://github.com/joisephdev/omarchy-obsidian)** : Search, open, and capture Obsidian notes from the Omarchy bar.
   - ⭐ **7** · 🍴 1 · Last updated: `2026-08-25` · `omarchy plugin add joisephdev/omarchy-obsidian --enable`
 - **[omarchy-pomodoro](https://github.com/rodrigojacarei/omarchy-pomodoro)** : 🍅 Beautiful, fully integrated Pomodoro focus timer plugin for Omarchy Linux
@@ -1840,15 +1842,15 @@
 - **[chordarchy](https://github.com/ctl0v0/chordarchy)** : Map Omarchy shortcuts and commands to chords played on a physical MIDI keyboard.
   - ⭐ **8** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add ctl0v0/chordarchy --enable`
 - **[omarchy-notes](https://github.com/Robindfuller/omarchy-notes)** : Notes for the Omarchy shell bar: an autosaving notepad card with a clipboard clip shelf. Pinnable, IPC-drivable.
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-08-20` · `omarchy plugin add Robindfuller/omarchy-notes --enable`
+  - ⭐ **3** · 🍴 2 · Last updated: `2026-08-20` · `omarchy plugin add Robindfuller/omarchy-notes --enable`
 - **[OmarchySearch](https://github.com/anelcelik/OmarchySearch)** : Alfred/Raycast-style launcher for Omarchy: fuzzy app/file search, calculator, system info
   - ⭐ **3** · 🍴 1 · Last updated: `2026-08-20` · `omarchy plugin add anelcelik/OmarchySearch --enable`
 - **[Omasticky](https://github.com/huligabuliga/Omasticky)** : Microsoft-style markdown sticky notes pinned to the Omarchy desktop
-  - ⭐ **6** · 🍴 1 · Last updated: `2026-08-19` · `omarchy plugin add huligabuliga/Omasticky --enable`
+  - ⭐ **6** · 🍴 2 · Last updated: `2026-08-19` · `omarchy plugin add huligabuliga/Omasticky --enable`
 - **[omarchy-clipboard-plugin](https://github.com/sspaeti/omarchy-clipboard-plugin)** : Improved Omarchy Clipboard manager, tailored to my needs
   - ⭐ **5** · 🍴 0 · Last updated: `2026-08-19` · `omarchy plugin add sspaeti/omarchy-clipboard-plugin --enable`
 - **[1passchy](https://github.com/rafaelsantana6/1passchy)** : 1Passchy — read-only 1Password access from the Omarchy bar: live 2FA codes, fuzzy vault search, and clipboard copies that never let a secret enter the shell process.
-  - ⭐ **4** · 🍴 1 · Last updated: `2026-08-19` · `omarchy plugin add rafaelsantana6/1passchy --enable`
+  - ⭐ **4** · 🍴 2 · Last updated: `2026-08-19` · `omarchy plugin add rafaelsantana6/1passchy --enable`
 - **[omarchy-daybook](https://github.com/fernandomenolli/omarchy-daybook)** : Where your day actually went, by subject rather than by application, written from the window titles you were already looking at.
   - ⭐ **4** · 🍴 1 · Last updated: `2026-08-18` · `omarchy plugin add fernandomenolli/omarchy-daybook --enable`
 - **[omarchy-rclone](https://github.com/davidszp/omarchy-rclone)** : Omarchy plugin.
@@ -1867,28 +1869,52 @@
   - ⭐ **8** · 🍴 3 · Last updated: `2026-08-11` · `omarchy plugin add brianblakely/omadoro --enable`
 
 <details>
-<summary><b>🐣 New & Emerging Productivity (378 plugins · 0–2 ⭐)</b></summary>
+<summary><b>🐣 New & Emerging Productivity (372 plugins · 0–2 ⭐)</b></summary>
 
+- **[everything-coder](https://github.com/28allday/everything-coder)** : Batch media transcoder plugin for the Omarchy shell. Video, image sequences and audio in; video, stills or audio out.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add 28allday/everything-coder --enable`
+- **[omarchy-todoist-today](https://github.com/Erscheinung/omarchy-todoist-today)** : A theme-native Todoist day calendar for the Omarchy Quattro bar
+  - ⭐ **0** · 🍴 1 · Last updated: `2026-12-06` · `omarchy plugin add Erscheinung/omarchy-todoist-today --enable`
+- **[omarchy-hey-cal](https://github.com/28allday/omarchy-hey-cal)** : Your HEY Imbox and your next few calendar events, in one panel on your Omarchy desktop.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add 28allday/omarchy-hey-cal --enable`
+- **[omapass](https://github.com/This-Is-NPC/omapass)** : Omarchy plugin.
+  - ⭐ **0** · 🍴 1 · Last updated: `2026-12-05` · `omarchy plugin add This-Is-NPC/omapass --enable`
+- **[omarchy-mokuzen](https://github.com/dedeanth/omarchy-mokuzen)** : A fullscreen alert before every meeting, for Omarchy's Quickshell desktop
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add dedeanth/omarchy-mokuzen --enable`
+- **[omarchy-you-got-mail](https://github.com/BVisagie/omarchy-you-got-mail)** : Omarchy bar widget: unread mail only. Click a message to open it.
+  - ⭐ **1** · 🍴 3 · Last updated: `2026-12-04` · `omarchy plugin add BVisagie/omarchy-you-got-mail --enable`
+- **[omarchy-imdbsearch](https://github.com/andersdosen/omarchy-imdbsearch)** : Omarchy plugin to search IMDb and get a ready-made folder name for your media library.
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add andersdosen/omarchy-imdbsearch --enable`
+- **[OmaGrid](https://github.com/GrzeskoByte/OmaGrid)** : Omarchy plugin.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-03` · `omarchy plugin add GrzeskoByte/OmaGrid --enable`
+- **[omarchy-google-calendar-clock](https://github.com/NachoRodriguezM/omarchy-google-calendar-clock)** : Google Calendar integrated calendar and clock plugin for Omarchy
+  - ⭐ **2** · 🍴 3 · Last updated: `2026-12-02` · `omarchy plugin add NachoRodriguezM/omarchy-google-calendar-clock --enable`
+- **[omarchy-fzf](https://github.com/sgruendel/omarchy-fzf)** : Fuzzy-find files in your XDG user directories and open them - Omarchy shell plugin
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-02` · `omarchy plugin add sgruendel/omarchy-fzf --enable`
+- **[quick-note](https://github.com/Pilpup/quick-note)** : A quick sticky note plugin built in c++ for quickshell
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-02` · `omarchy plugin add Pilpup/quick-note --enable`
+- **[Scene-Switcher](https://github.com/gmaxxxie/Scene-Switcher)** : Omarchy plugin.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-02` · `omarchy plugin add gmaxxxie/Scene-Switcher --enable`
+- **[omarchy-eye-break](https://github.com/shilai-li/omarchy-eye-break)** : A native 20-20-20 eye-break reminder for Omarchy. No Electron, no accounts, no network — one glyph, one panel, one break screen
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-01` · `omarchy plugin add shilai-li/omarchy-eye-break --enable`
+- **[omarchy-choosium](https://github.com/filipechagas/omarchy-choosium)** : Omarchy browser router
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-01` · `omarchy plugin add filipechagas/omarchy-choosium --enable`
+- **[omarchy-text-polish](https://github.com/vandaimer/omarchy-text-polish)** : Correct and refine clipboard text with Omarchy's default coding agent
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-01` · `omarchy plugin add vandaimer/omarchy-text-polish --enable`
+- **[omarchy-clipboard-plus](https://github.com/idr4n/omarchy-clipboard-plus)** : Enhanced clipboard history overlay for Omarchy Quattro
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-11-30` · `omarchy plugin add idr4n/omarchy-clipboard-plus --enable`
+- **[omarchy-agents](https://github.com/duketopceo/omarchy-agents)** : Claude Code, Codex, and Fireworks usage, limits, and pace in a native Omarchy bar panel.
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-30` · `omarchy plugin add duketopceo/omarchy-agents --enable`
 - **[OmaYap](https://github.com/Ray-4Ws/OmaYap)** : OmaYap — OS-wide selected-text speech for Omarchy, powered locally by Piper.
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-28` · `omarchy plugin add Ray-4Ws/OmaYap --enable`
-- **[omarchy-clipboard-plus](https://github.com/idr4n/omarchy-clipboard-plus)** : Enhanced clipboard history overlay for Omarchy Quattro
-  - ⭐ **1** · 🍴 1 · Last updated: `2026-11-27` · `omarchy plugin add idr4n/omarchy-clipboard-plus --enable`
 - **[omarchy-hardstop](https://github.com/joshuaswarren/omarchy-hardstop)** : Quitting-time boundary for the Omarchy bar: countdown, wind-down ritual, day recap. Spec phase.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add joshuaswarren/omarchy-hardstop --enable`
-- **[omapass](https://github.com/This-Is-NPC/omapass)** : Omarchy plugin.
-  - ⭐ **0** · 🍴 1 · Last updated: `2026-11-23` · `omarchy plugin add This-Is-NPC/omapass --enable`
 - **[omarchy-hyper](https://github.com/digitalbase/omarchy-hyper)** : Native Omarchy Hyper key panel for Caps Lock app shortcuts
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-22` · `omarchy plugin add digitalbase/omarchy-hyper --enable`
 - **[omalisten](https://github.com/Hank-dev/omalisten)** : OmaListen: a lecture- and audiobook-first audio player for Omarchy
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-22` · `omarchy plugin add Hank-dev/omalisten --enable`
-- **[omarchy-you-got-mail](https://github.com/BVisagie/omarchy-you-got-mail)** : Omarchy bar widget: unread mail only. Click a message to open it.
-  - ⭐ **1** · 🍴 3 · Last updated: `2026-11-21` · `omarchy plugin add BVisagie/omarchy-you-got-mail --enable`
 - **[omarchy-kirinuki](https://github.com/ByteMirror/omarchy-kirinuki)** : Shottr-style capture preview for Omarchy: annotate, copy, save, OCR, or pin the shot to your screen
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-19` · `omarchy plugin add ByteMirror/omarchy-kirinuki --enable`
-- **[omarchy-choosium](https://github.com/filipechagas/omarchy-choosium)** : Omarchy browser router
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-19` · `omarchy plugin add filipechagas/omarchy-choosium --enable`
-- **[omarchy-agents](https://github.com/duketopceo/omarchy-agents)** : Claude Code, Codex, and Fireworks usage, limits, and pace in a native Omarchy bar panel.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-18` · `omarchy plugin add duketopceo/omarchy-agents --enable`
 - **[omoide](https://github.com/leweyse/omoide)** : Omarchy plugin.
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-16` · `omarchy plugin add leweyse/omoide --enable`
 - **[omarchy-loose-ends-entry](https://github.com/jeremylongshore/omarchy-loose-ends-entry)** : Loose Ends scans Git repositories under your home folder every five minutes and turns uncommitted edits, unpushed commits, old stashes, detached heads, and interrupted operations into an oldest-first Omarchy queue. Read-only, bounded, local, and network-free.
@@ -1933,8 +1959,6 @@
   - ⭐ **2** · 🍴 0 · Last updated: `2026-11-06` · `omarchy plugin add leomoon-studios/omarchy-screencast-keys --enable`
 - **[omarchy-unicode-picker](https://github.com/EFrMG/omarchy-unicode-picker)** : Quickshell plugin to search, copy, and type any Unicode character.
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-06` · `omarchy plugin add EFrMG/omarchy-unicode-picker --enable`
-- **[omarchy-google-calendar-clock](https://github.com/NachoRodriguezM/omarchy-google-calendar-clock)** : Google Calendar integrated calendar and clock plugin for Omarchy
-  - ⭐ **2** · 🍴 3 · Last updated: `2026-11-05` · `omarchy plugin add NachoRodriguezM/omarchy-google-calendar-clock --enable`
 - **[omarchy-folder](https://github.com/gigor/omarchy-folder)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-05` · `omarchy plugin add gigor/omarchy-folder --enable`
 - **[omarchy-raindrop-bookmarks](https://github.com/treramey/omarchy-raindrop-bookmarks)** : Fuzzy-search Raindrop.io bookmarks from an Omarchy Quattro overlay
@@ -1953,12 +1977,8 @@
   - ⭐ **0** · 🍴 2 · Last updated: `2026-10-28` · `omarchy plugin add viganogabriele/fast-note-todo --enable`
 - **[omarchy-mail-inbox](https://github.com/Mario-Mohar/omarchy-mail-inbox)** : Omarchy bar widget: unread mail across all your mailboxes behind one icon. Plain IMAP, read a message in full and reply without leaving the bar.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-28` · `omarchy plugin add Mario-Mohar/omarchy-mail-inbox --enable`
-- **[omarchy-mokuzen](https://github.com/dedeanth/omarchy-mokuzen)** : A fullscreen alert before every meeting, for Omarchy's Quickshell desktop
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-10-27` · `omarchy plugin add dedeanth/omarchy-mokuzen --enable`
 - **[omarchy-open-with](https://github.com/jlescanog/omarchy-open-with)** : Pick which browser and profile opens a link, or copy it — a minimal native menu for Omarchy
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-27` · `omarchy plugin add jlescanog/omarchy-open-with --enable`
-- **[omarchy-eye-break](https://github.com/shilai-li/omarchy-eye-break)** : A native 20-20-20 eye-break reminder for Omarchy. No Electron, no accounts, no network — one glyph, one panel, one break screen
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-10-26` · `omarchy plugin add shilai-li/omarchy-eye-break --enable`
 - **[omaga-sync](https://github.com/bismawy/omaga-sync)** : MEGA two-way sync widget & monitor for Omarchy (Wayland / Hyprland / Quickshell), powered by MEGAcmd
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-26` · `omarchy plugin add bismawy/omaga-sync --enable`
 - **[omarchy-sensei](https://github.com/YehudaGurovich/omarchy-sensei)** : Interactive, do-it-yourself tutorials for Omarchy — learn by doing, with your real keybindings
@@ -1969,8 +1989,6 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-24` · `omarchy plugin add MaxMad75/omarchy-keycap --enable`
 - **[omarchy-btc-watcher](https://github.com/MaxMad75/omarchy-btc-watcher)** : Bitcoin in the Omarchy bar with what the tickers leave out: fees priced in your own currency, mempool backlog in blocks, difficulty and halving — plus a notification when the price moves past your threshold.
   - ⭐ **0** · 🍴 1 · Last updated: `2026-10-24` · `omarchy plugin add MaxMad75/omarchy-btc-watcher --enable`
-- **[quick-note](https://github.com/Pilpup/quick-note)** : Omarchy plugin.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-10-23` · `omarchy plugin add Pilpup/quick-note --enable`
 - **[omarchy-slack](https://github.com/janrenz/omarchy-slack)** : Slack channels, DMs and threads for the Omarchy shell: a bar icon and a window of its own.
   - ⭐ **1** · 🍴 1 · Last updated: `2026-10-22` · `omarchy plugin add janrenz/omarchy-slack --enable`
 - **[omarchy-teams](https://github.com/janrenz/omarchy-teams)** : Microsoft Teams chats and channels for the Omarchy shell: a bar icon and a window of its own.
@@ -2013,14 +2031,10 @@
   - ⭐ **1** · 🍴 1 · Last updated: `2026-10-05` · `omarchy plugin add alexinslc/omarchy-calendar-agenda --enable`
 - **[omarchy-myjournal](https://github.com/mohuddle/omarchy-myjournal)** : Omarchy Quattro plugin bar journal: dated notes, search, autosave, optional age encryption
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-05` · `omarchy plugin add mohuddle/omarchy-myjournal --enable`
-- **[omaclaude-swap](https://github.com/Hylkw213/omaclaude-swap)** : Omarchy plugin.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-10-05` · `omarchy plugin add Hylkw213/omaclaude-swap --enable`
 - **[file-shelf](https://github.com/KigoJomo/file-shelf)** : An Omarchy screen-edge shelf for browsing files directly in Nautilus
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-02` · `omarchy plugin add KigoJomo/file-shelf --enable`
 - **[omarchy-gorelo](https://github.com/vichong/omarchy-gorelo)** : Gorelo RMM ticket queue and quick-ticket overlay for the Omarchy bar
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-02` · `omarchy plugin add vichong/omarchy-gorelo --enable`
-- **[Scene-Switcher](https://github.com/gmaxxxie/Scene-Switcher)** : Omarchy plugin.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-10-01` · `omarchy plugin add gmaxxxie/Scene-Switcher --enable`
 - **[omarchy-tfnsw-departures](https://github.com/vichong/omarchy-tfnsw-departures)** : Next train, metro, bus, ferry or light rail from Transport NSW in the Omarchy bar, so you know when to leave
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-01` · `omarchy plugin add vichong/omarchy-tfnsw-departures --enable`
 - **[jot](https://github.com/JoeJoeflyn/jot)** : Omarchy plugin.
@@ -2037,8 +2051,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-29` · `omarchy plugin add Bottelet/omarchy-focus-modes --enable`
 - **[memory-lane](https://github.com/ssojoodi/memory-lane)** : A private, local-first Omarchy plugin for revisiting photographs and preserving memories.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-28` · `omarchy plugin add ssojoodi/memory-lane --enable`
-- **[omarchy-fzf](https://github.com/sgruendel/omarchy-fzf)** : Fuzzy-find files in your XDG user directories and open them - Omarchy shell plugin
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-09-27` · `omarchy plugin add sgruendel/omarchy-fzf --enable`
 - **[omarchy-translation](https://github.com/ryuhzk/omarchy-translation)** : Translate text and localization files from the Omarchy bar.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-27` · `omarchy plugin add ryuhzk/omarchy-translation --enable`
 - **[omarchy-nextcloud](https://github.com/aerorohit/omarchy-nextcloud)** : nextcloud plugin for omarchy
@@ -2087,12 +2099,8 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add fabean/omarchy-hey-agenda --enable`
 - **[omarchy-plugin-folders](https://github.com/dlpwaters/omarchy-plugin-folders)** : Fold a crowded Omarchy bar into colorful, reversible plugin launcher folders—native windows, settings, and one-click actions intact.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add dlpwaters/omarchy-plugin-folders --enable`
-- **[oma-calvomi](https://github.com/Kiryuuki/oma-calvomi)** : Calendar & Agenda for Omarchy with month grid, ISO weeks, Yuvomi synchronization, quick event & birthday creation, recurrence, and meeting alerts.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add Kiryuuki/oma-calvomi --enable`
 - **[omajop](https://github.com/renerocksai/omajop)** : A Joplin notes browser for the Omarchy shell bar
   - ⭐ **2** · 🍴 2 · Last updated: `2026-09-08` · `omarchy plugin add renerocksai/omajop --enable`
-- **[omarchy-imdbsearch](https://github.com/andersdosen/omarchy-imdbsearch)** : Omarchy plugin to search IMDb and get a ready-made folder name for your media library.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-09-08` · `omarchy plugin add andersdosen/omarchy-imdbsearch --enable`
 - **[news-reader](https://github.com/ranjithrajv/news-reader)** : Fullscreen overlay RSS news reader plugin for Omarchy/Quickshell — bring your own feeds, OPML import/export, 100%-tested parser
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-08` · `omarchy plugin add ranjithrajv/news-reader --enable`
 - **[ghpo.quicknote](https://github.com/ghpo/ghpo.quicknote)** : Quick note plugin for Omarchy: bar button + dialog that saves timestamped notes to ~/Documents/QuickNotes/
@@ -2125,10 +2133,10 @@
   - ⭐ **2** · 🍴 2 · Last updated: `2026-09-05` · `omarchy plugin add Kyotroo/omarchy-workspace-profiles --enable`
 - **[omarchy-menu-plus](https://github.com/CarlOscarHMJ/omarchy-menu-plus)** : Omarchy's built-in menu plus live file search (.query) and a calculator (=expr)
   - ⭐ **2** · 🍴 0 · Last updated: `2026-09-05` · `omarchy plugin add CarlOscarHMJ/omarchy-menu-plus --enable`
+- **[omarchy-intake](https://github.com/studioxvii/omarchy-intake)** : Intake: a native Omarchy inbox for videos, podcasts, newsletters, and custom content feeds.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-09-05` · `omarchy plugin add studioxvii/omarchy-intake --enable`
 - **[Omarchy-Omagent](https://github.com/ellion369/Omarchy-Omagent)** : A command pill that runs your Omarchy default coding agent under the overlay
   - ⭐ **1** · 🍴 1 · Last updated: `2026-09-05` · `omarchy plugin add ellion369/Omarchy-Omagent --enable`
-- **[omarchy-intake](https://github.com/studioxvii/omarchy-intake)** : Intake: a native Omarchy inbox for videos, podcasts, newsletters, and custom content feeds.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-09-05` · `omarchy plugin add studioxvii/omarchy-intake --enable`
 - **[nowah-travel](https://github.com/maslinedwin/nowah-travel)** : Omarchy plugin.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-05` · `omarchy plugin add maslinedwin/nowah-travel --enable`
 - **[tomatask](https://github.com/sudhakarkarunaiprakasam/tomatask)** : A Personal Pomodoro Manager for Desktop
@@ -2151,12 +2159,8 @@
   - ⭐ **0** · 🍴 1 · Last updated: `2026-09-04` · `omarchy plugin add idr4n/omarchy-bookmarks --enable`
 - **[stateset-omarchy-plugin](https://github.com/stateset/stateset-omarchy-plugin)** : Native StateSet iCommerce operations plugin for Omarchy
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-04` · `omarchy plugin add stateset/stateset-omarchy-plugin --enable`
-- **[oma-taskvomi](https://github.com/Kiryuuki/oma-taskvomi)** : Tasks & Life Hub for Omarchy with interactive todos, notes, shopping checklists, and contacts powered by Yuvomi.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-09-04` · `omarchy plugin add Kiryuuki/oma-taskvomi --enable`
 - **[omarchy-app-homes](https://github.com/Adolanium/omarchy-app-homes)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-04` · `omarchy plugin add Adolanium/omarchy-app-homes --enable`
-- **[omarchy-cfp](https://github.com/AndrijaSkontra/omarchy-cfp)** : CFP (Curtain For Productivity) — Omarchy plugin that locks websites to the hours and days you choose
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-09-04` · `omarchy plugin add AndrijaSkontra/omarchy-cfp --enable`
 - **[omarchy-almanac](https://github.com/harbefas/omarchy-almanac)** : Calendar, agenda and event manager for Omarchy, backed by khal
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-04` · `omarchy plugin add harbefas/omarchy-almanac --enable`
 - **[omarchy-menu-calc](https://github.com/ricardosuman/omarchy-menu-calc)** : Do quick sums straight from the Omarchy menu, the way Spotlight does on macOS. Also gives the search box a real cursor.
@@ -2235,8 +2239,6 @@
   - ⭐ **0** · 🍴 1 · Last updated: `2026-08-31` · `omarchy plugin add christopherhaynes33/omacanvas --enable`
 - **[omarchy-screen-time](https://github.com/vitally/omarchy-screen-time)** : Omarchy bar widget: focused-window screen time for today, week, and month.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-31` · `omarchy plugin add vitally/omarchy-screen-time --enable`
-- **[oma-kasm](https://github.com/Kiryuuki/oma-kasm)** : Kasm Workspaces Launcher & Session Manager for Omarchy Desktop
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-31` · `omarchy plugin add Kiryuuki/oma-kasm --enable`
 - **[omarchy-any-workspace](https://github.com/pmpinto/omarchy-any-workspace)** : Omarchy overlay to switch to, or move a window to, any workspace number.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-31` · `omarchy plugin add pmpinto/omarchy-any-workspace --enable`
 - **[omarchy-shelf](https://github.com/srikat/omarchy-shelf)** : Omarchy shell plugin: a drop zone that slides out of any screen edge. Throw files and folders at the edge to park them, click to open, drag them back out later, pin it to keep it open.
@@ -2255,8 +2257,6 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-30` · `omarchy plugin add tlun0911/omarchy-stopwatch --enable`
 - **[omarchy-sail](https://github.com/yoanntlm/omarchy-sail)** : An Omarchy shell plugin: an objective and a deadline become a voyage between real ports — a globe, a deck, a ship's log.
   - ⭐ **0** · 🍴 1 · Last updated: `2026-08-30` · `omarchy plugin add yoanntlm/omarchy-sail --enable`
-- **[omarchy-text-polish](https://github.com/vandaimer/omarchy-text-polish)** : Correct and refine clipboard text with Omarchy's default coding agent
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-30` · `omarchy plugin add vandaimer/omarchy-text-polish --enable`
 - **[omarchy-fleet-ssh-plugin](https://github.com/kszx11/omarchy-fleet-ssh-plugin)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-30` · `omarchy plugin add kszx11/omarchy-fleet-ssh-plugin --enable`
 - **[omarchy-herdr-collie](https://github.com/dpulpeiro/omarchy-herdr-collie)** : Omarchy bar widget to monitor and control Collie over Tailscale
@@ -2273,8 +2273,6 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add rechedev9/omarchy-pomodoro --enable`
 - **[omarchy-plugin-voxtype-history](https://github.com/okurmustafa/omarchy-plugin-voxtype-history)** : Omarchy bar plugin: search, copy, and pin past Voxtype dictations.
   - ⭐ **0** · 🍴 2 · Last updated: `2026-08-29` · `omarchy plugin add okurmustafa/omarchy-plugin-voxtype-history --enable`
-- **[omarchy-todoist-today](https://github.com/Erscheinung/omarchy-todoist-today)** : A theme-native Todoist day calendar for the Omarchy Quattro bar
-  - ⭐ **0** · 🍴 1 · Last updated: `2026-08-29` · `omarchy plugin add Erscheinung/omarchy-todoist-today --enable`
 - **[detrack](https://github.com/jvlianodorneles/detrack)** : Omarchy URL tracker cleaner
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add jvlianodorneles/detrack --enable`
 - **[voxbox](https://github.com/nousd/voxbox)** : Reads anything on your screen aloud. 100% offline. 51 languages.
@@ -2297,8 +2295,6 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add urveeshdadhich/omarchy-job-tracker --enable`
 - **[omatrack](https://github.com/Sh1d0w/omatrack)** : Freelance and Project time tracking plugin for Omarchy
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add Sh1d0w/omatrack --enable`
-- **[omarchy-hey-cal](https://github.com/28allday/omarchy-hey-cal)** : Your HEY Imbox and your next few calendar events, in one panel on your Omarchy desktop.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add 28allday/omarchy-hey-cal --enable`
 - **[omarchy-one-thing](https://github.com/parnoldx/omarchy-one-thing)** : One pinned sentence in the Omarchy bar. Click it to edit. That's the whole app.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add parnoldx/omarchy-one-thing --enable`
 - **[omarest](https://github.com/mirashif/omarest)** : Healthy limits for your digital focus — an Omarchy break and focus plugin.
@@ -2343,8 +2339,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-27` · `omarchy plugin add daniel-felipe/omarchy-plugin-omashelf --enable`
 - **[omarchy-plugin-minimalist-athan-notifier](https://github.com/Rockeyxx/omarchy-plugin-minimalist-athan-notifier)** : Prayer time notifications for Omarchy. Location and calculation method detected automatically.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-27` · `omarchy plugin add Rockeyxx/omarchy-plugin-minimalist-athan-notifier --enable`
-- **[omarchy-quick-notes](https://github.com/TibeDev/omarchy-quick-notes)** : Simple note taking plugin for Omarchy
-  - ⭐ **2** · 🍴 2 · Last updated: `2026-08-26` · `omarchy plugin add TibeDev/omarchy-quick-notes --enable`
 - **[omarchy-encyclopedic](https://github.com/kenhara/omarchy-encyclopedic)** : Fair Witness — look it up. Report what it says. Unofficial Omarchy Grokipedia search.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-26` · `omarchy plugin add kenhara/omarchy-encyclopedic --enable`
 - **[omarchy-enricherino](https://github.com/kenhara/omarchy-enricherino)** : Yellow Pixels — individual contact lookup for Omarchy (LeadMagic + ZoomInfo / GTM.AI). Not for blast outbound.
@@ -2409,8 +2403,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-24` · `omarchy plugin add Gabriel-Harfield/omarchy-protondrive-backup --enable`
 - **[omarchy-slack](https://github.com/Bottelet/omarchy-slack)** : Slack as a fast, themed Omarchy app — browser sign-in, DMs/channels, threads, reactions, presence & DND, mention badge in your bar
   - ⭐ **2** · 🍴 2 · Last updated: `2026-08-23` · `omarchy plugin add Bottelet/omarchy-slack --enable`
-- **[everything-coder](https://github.com/28allday/everything-coder)** : Batch media transcoder plugin for the Omarchy shell. Video, image sequences and audio in; video, stills or audio out.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add 28allday/everything-coder --enable`
 - **[omarchy-quick-look](https://github.com/andreconde21/omarchy-quick-look)** : macOS-style file preview for Omarchy — press Space in Files to see images, PDF pages, media stills, code and folders rendered
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add andreconde21/omarchy-quick-look --enable`
 - **[omarchy-open-notebook](https://github.com/dlpwaters/omarchy-open-notebook)** : A secure Omarchy panel for capturing, searching, chatting, generating podcasts, and playing your Open Notebook knowledge base.
@@ -2445,8 +2437,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add chameleonbr/omarchy_superrun --enable`
 - **[omarchy-do1mj.qrz](https://github.com/hirschnase/omarchy-do1mj.qrz)** : An Omarchy Quattro plugin for doing quick QRZ.com lookups (ham radio)
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add hirschnase/omarchy-do1mj.qrz --enable`
-- **[OmaGrid](https://github.com/GrzeskoByte/OmaGrid)** : Omarchy plugin.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-08-22` · `omarchy plugin add GrzeskoByte/OmaGrid --enable`
 - **[terminal-oma-plugin](https://github.com/bscott/terminal-oma-plugin)** : Omarchy shell plugin: a bar icon that drops down a persistent terminal (your Omarchy default) with up to five tabs, backed by a Hyprland special workspace
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-22` · `omarchy plugin add bscott/terminal-oma-plugin --enable`
 - **[omarchy-try](https://github.com/bhanuprassad/omarchy-try)** : Omarchy overlay for dated experiment directories
@@ -2483,10 +2473,10 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add ccdwyer/omarchy-notepad-calc --enable`
 - **[omarchy-voxtype-tray](https://github.com/matt-shearing/omarchy-voxtype-tray)** : VoxType Tray for Omarchy: recording state, toggle, and daemon control
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add matt-shearing/omarchy-voxtype-tray --enable`
+- **[omarchy-proton-drive-plugin](https://github.com/schneipp/omarchy-proton-drive-plugin)** : Browse Proton Drive from the Omarchy bar, drag and drop both ways, and keep folders in two-way sync.
+  - ⭐ **0** · 🍴 2 · Last updated: `2026-08-21` · `omarchy plugin add schneipp/omarchy-proton-drive-plugin --enable`
 - **[omarchy-file-picker](https://github.com/iamArham10/omarchy-file-picker)** : Omarchy plugin.
   - ⭐ **0** · 🍴 1 · Last updated: `2026-08-21` · `omarchy plugin add iamArham10/omarchy-file-picker --enable`
-- **[omarchy-proton-drive-plugin](https://github.com/schneipp/omarchy-proton-drive-plugin)** : Browse Proton Drive from the Omarchy bar, drag and drop both ways, and keep folders in two-way sync.
-  - ⭐ **0** · 🍴 1 · Last updated: `2026-08-21` · `omarchy plugin add schneipp/omarchy-proton-drive-plugin --enable`
 - **[omarchy-taskwarrior](https://github.com/AliSayyah/omarchy-taskwarrior)** : Native Omarchy QuickShell plugin for Taskwarrior
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add AliSayyah/omarchy-taskwarrior --enable`
 - **[porthole](https://github.com/marko-builds/porthole)** : Pin a live, cropped view of any window. Always on top, on every workspace. An Omarchy plugin.
@@ -2630,74 +2620,84 @@
 
 ### System
 
+- **[omasend-quattro](https://github.com/28allday/omasend-quattro)** : LocalSend-compatible file transfer and messaging, native to the Omarchy 4 shell
+  - ⭐ **12** · 🍴 3 · Last updated: `2026-12-06` · `omarchy plugin add 28allday/omasend-quattro --enable`
+- **[omarchy-network-scan](https://github.com/28allday/omarchy-network-scan)** : Omarchy shell plugin that scans your LAN and identifies every device on it — name, vendor, role and OS — plus your Tailscale peers.
+  - ⭐ **12** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add 28allday/omarchy-network-scan --enable`
+- **[omaonedrive](https://github.com/salemsayed/omaonedrive)** : OneDrive service status, cloud storage, and recent sync activity in the Omarchy bar.
+  - ⭐ **4** · 🍴 3 · Last updated: `2026-12-06` · `omarchy plugin add salemsayed/omaonedrive --enable`
+- **[omarchy-omapihole](https://github.com/BVisagie/omarchy-omapihole)** : OmaPihole — Pi-hole presence for the Omarchy bar
+  - ⭐ **4** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add BVisagie/omarchy-omapihole --enable`
+- **[omarchy-nexthop](https://github.com/x3me/omarchy-nexthop)** : Splits your Wi-Fi from your ISP, hop by hop. Internet quality monitor plugin for Omarchy.
+  - ⭐ **68** · 🍴 12 · Last updated: `2026-12-05` · `omarchy plugin add x3me/omarchy-nexthop --enable`
+- **[omaprox](https://github.com/AndresSM415/omaprox)** : Proxmox VE dashboard for the Omarchy bar — status and per-guest stats, with pct/SSH terminals for Linux, remote desktop for Windows.
+  - ⭐ **10** · 🍴 2 · Last updated: `2026-12-05` · `omarchy plugin add AndresSM415/omaprox --enable`
+- **[omarchy-omaglass](https://github.com/labrat-0/omarchy-omaglass)** : Puts an Android phone or iPhone on the Omarchy desktop as a live, shareable window.
+  - ⭐ **5** · 🍴 1 · Last updated: `2026-12-05` · `omarchy plugin add labrat-0/omarchy-omaglass --enable`
+- **[dockmarchy](https://github.com/This-Is-NPC/dockmarchy)** : Docker and Podman status in the Omarchy bar: containers, images, volumes, and networks.
+  - ⭐ **4** · 🍴 1 · Last updated: `2026-12-05` · `omarchy plugin add This-Is-NPC/dockmarchy --enable`
+- **[omavless](https://github.com/k-kostin/omavless)** : VLESS profiles and subscriptions in the Omarchy bar, powered by Mihomo
+  - ⭐ **3** · 🍴 1 · Last updated: `2026-12-05` · `omarchy plugin add k-kostin/omavless --enable`
+- **[omarchy-config-sync-plugin](https://github.com/gladimdim/omarchy-config-sync-plugin)** : A plugin for Omarchy Linux to sync all of your configs, shortcuts, plugins and other stuff.
+  - ⭐ **53** · 🍴 22 · Last updated: `2026-12-04` · `omarchy plugin add gladimdim/omarchy-config-sync-plugin --enable`
+- **[omarchy-plugin-manager](https://github.com/juancasanueva/omarchy-plugin-manager)** : An Omarchy bar widget that manages your plugins from the bar: browse the marketplace, install from it, and enable, disable, update, or remove what you already have.
+  - ⭐ **13** · 🍴 8 · Last updated: `2026-12-04` · `omarchy plugin add juancasanueva/omarchy-plugin-manager --enable`
+- **[omarchy-power-saving](https://github.com/selfcrypto/omarchy-power-saving)** : Idle power saving in three independent stages — screensaver, lock and suspend — each with its own switch and timeout, configured from a bar panel.
+  - ⭐ **3** · 🍴 2 · Last updated: `2026-12-04` · `omarchy plugin add selfcrypto/omarchy-power-saving --enable`
+- **[plugin-control-center](https://github.com/brm-src/plugin-control-center)** : See and manage installed Omarchy plugins from one compact bar panel
+  - ⭐ **3** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add brm-src/plugin-control-center --enable`
+- **[omarchy-time-machine](https://github.com/jankeesvw/omarchy-time-machine)** : Scheduled restic backups for Omarchy, with a snapshot browser in the bar
+  - ⭐ **164** · 🍴 19 · Last updated: `2026-12-03` · `omarchy plugin add jankeesvw/omarchy-time-machine --enable`
+- **[omarchy-quadrant](https://github.com/BVisagie/omarchy-quadrant)** : A unified system monitor for Omarchy.
+  - ⭐ **3** · 🍴 0 · Last updated: `2026-12-02` · `omarchy plugin add BVisagie/omarchy-quadrant --enable`
+- **[omastats](https://github.com/crmne/omastats)** : System monitor for the Omarchy bar: CPU, GPU, memory, disk, network, temperature, fan and battery stats with live graphs and a detailed panel. An iStat Menus-style activity monitor.
+  - ⭐ **70** · 🍴 18 · Last updated: `2026-12-01` · `omarchy plugin add crmne/omastats --enable`
+- **[dev.windscribe](https://github.com/ariadev/dev.windscribe)** : Omarchy plugin.
+  - ⭐ **3** · 🍴 1 · Last updated: `2026-12-01` · `omarchy plugin add ariadev/dev.windscribe --enable`
+- **[omarchy-control-panel](https://github.com/avillagran/omarchy-control-panel)** : Simple Control Panel for Mac and PC users!
+  - ⭐ **10** · 🍴 0 · Last updated: `2026-11-30` · `omarchy plugin add avillagran/omarchy-control-panel --enable`
+- **[tormarchy](https://github.com/TripleU613/tormarchy)** : A Omarchy plugin that put's all your network thru tor
+  - ⭐ **9** · 🍴 0 · Last updated: `2026-11-29` · `omarchy plugin add TripleU613/tormarchy --enable`
 - **[omarchy-transfer-manager](https://github.com/DevInBlack001/arch-transfer-manager)** : Crash-independent file transfer queue with an Omarchy Quickshell panel
   - ⭐ **3** · 🍴 1 · Last updated: `2026-11-29` · `omarchy plugin add DevInBlack001/arch-transfer-manager --enable`
-- **[omarchy-omaglass](https://github.com/labrat-0/omarchy-omaglass)** : Puts an Android phone or iPhone on the Omarchy desktop as a live, shareable window.
-  - ⭐ **4** · 🍴 1 · Last updated: `2026-11-28` · `omarchy plugin add labrat-0/omarchy-omaglass --enable`
+- **[omarchy-keybindings](https://github.com/Firstp1ck/omarchy-keybindings)** : Community keybinding editor for Omarchy: browse, record, remap, and reset Hyprland shortcuts.
+  - ⭐ **7** · 🍴 0 · Last updated: `2026-11-28` · `omarchy plugin add Firstp1ck/omarchy-keybindings --enable`
 - **[omarchy-monitor-studio](https://github.com/vuhungthang/omarchy-monitor-studio)** : Visual multi-monitor arrangement, resolution controls, and workspace assignment for Omarchy
   - ⭐ **3** · 🍴 4 · Last updated: `2026-11-28` · `omarchy plugin add vuhungthang/omarchy-monitor-studio --enable`
-- **[omarchy-control-panel](https://github.com/avillagran/omarchy-control-panel)** : Simple Control Panel for Mac and PC users!
-  - ⭐ **10** · 🍴 0 · Last updated: `2026-11-27` · `omarchy plugin add avillagran/omarchy-control-panel --enable`
-- **[omaonedrive](https://github.com/salemsayed/omaonedrive)** : OneDrive service status, cloud storage, and recent sync activity in the Omarchy bar.
-  - ⭐ **4** · 🍴 4 · Last updated: `2026-11-26` · `omarchy plugin add salemsayed/omaonedrive --enable`
-- **[omarchy-omapihole](https://github.com/BVisagie/omarchy-omapihole)** : OmaPihole — Pi-hole presence for the Omarchy bar
-  - ⭐ **4** · 🍴 0 · Last updated: `2026-11-25` · `omarchy plugin add BVisagie/omarchy-omapihole --enable`
-- **[omavless](https://github.com/k-kostin/omavless)** : VLESS profiles and subscriptions in the Omarchy bar, powered by Mihomo
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-11-25` · `omarchy plugin add k-kostin/omavless --enable`
-- **[dockmarchy](https://github.com/This-Is-NPC/dockmarchy)** : Docker and Podman status in the Omarchy bar: containers, images, volumes, and networks.
-  - ⭐ **4** · 🍴 1 · Last updated: `2026-11-23` · `omarchy plugin add This-Is-NPC/dockmarchy --enable`
-- **[omarchy-power-saving](https://github.com/selfcrypto/omarchy-power-saving)** : Idle power saving in three independent stages — screensaver, lock and suspend — each with its own switch and timeout, configured from a bar panel.
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-11-22` · `omarchy plugin add selfcrypto/omarchy-power-saving --enable`
 - **[omarchy_tableau](https://github.com/novuon/omarchy_tableau)** : Workspace layout manager for Omarchy
   - ⭐ **37** · 🍴 6 · Last updated: `2026-11-20` · `omarchy plugin add novuon/omarchy_tableau --enable`
-- **[omarchy-quadrant](https://github.com/BVisagie/omarchy-quadrant)** : A unified system monitor for Omarchy.
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-11-20` · `omarchy plugin add BVisagie/omarchy-quadrant --enable`
-- **[omarchy-plugin-manager](https://github.com/juancasanueva/omarchy-plugin-manager)** : An Omarchy bar widget that manages your plugins from the bar: browse the marketplace, install from it, and enable, disable, update, or remove what you already have.
-  - ⭐ **12** · 🍴 8 · Last updated: `2026-11-19` · `omarchy plugin add juancasanueva/omarchy-plugin-manager --enable`
-- **[omastats](https://github.com/crmne/omastats)** : System monitor for the Omarchy bar: CPU, GPU, memory, disk, network, temperature, fan and battery stats with live graphs and a detailed panel. An iStat Menus-style activity monitor.
-  - ⭐ **54** · 🍴 17 · Last updated: `2026-11-18` · `omarchy plugin add crmne/omastats --enable`
-- **[omarchy-config-sync-plugin](https://github.com/gladimdim/omarchy-config-sync-plugin)** : A plugin for Omarchy Linux to sync all of your configs, shortcuts, plugins and other stuff.
-  - ⭐ **53** · 🍴 22 · Last updated: `2026-11-18` · `omarchy plugin add gladimdim/omarchy-config-sync-plugin --enable`
 - **[omarchy-activity-monitor](https://github.com/stappmus/omarchy-activity-monitor)** : Lightweight system activity monitor for Omarchy Quattro.
   - ⭐ **43** · 🍴 14 · Last updated: `2026-11-18` · `omarchy plugin add stappmus/omarchy-activity-monitor --enable`
 - **[omarchy-dynamic-island](https://github.com/rblalock/omarchy-dynamic-island)** : A morphing bar widget for Omarchy controls, panels, and plugin-native activity views.
   - ⭐ **4** · 🍴 0 · Last updated: `2026-11-18` · `omarchy plugin add rblalock/omarchy-dynamic-island --enable`
 - **[omarchy-argus](https://github.com/diegopluna/omarchy-argus)** : Argus — system monitor plugin for the Omarchy shell bar
-  - ⭐ **10** · 🍴 9 · Last updated: `2026-11-17` · `omarchy plugin add diegopluna/omarchy-argus --enable`
+  - ⭐ **11** · 🍴 9 · Last updated: `2026-11-17` · `omarchy plugin add diegopluna/omarchy-argus --enable`
 - **[omarchy-controld-panel](https://github.com/joaodrp/omarchy-controld-panel)** : What Control D is doing on your machine, in the Omarchy bar. Powered by cdctl.
   - ⭐ **10** · 🍴 0 · Last updated: `2026-11-17` · `omarchy plugin add joaodrp/omarchy-controld-panel --enable`
-- **[omarchy-time-machine](https://github.com/jankeesvw/omarchy-time-machine)** : Scheduled restic backups for Omarchy, with a snapshot browser in the bar
-  - ⭐ **159** · 🍴 18 · Last updated: `2026-11-16` · `omarchy plugin add jankeesvw/omarchy-time-machine --enable`
-- **[tormarchy](https://github.com/TripleU613/tormarchy)** : A Omarchy plugin that put's all your network thru tor
-  - ⭐ **9** · 🍴 0 · Last updated: `2026-11-15` · `omarchy plugin add TripleU613/tormarchy --enable`
 - **[omarchy-zen](https://github.com/Davidxap/omarchy-zen)** : Syncs Omarchy's Pywal palette into Zen Browser — pure CSS, no extension. Omarchy plugin service.
   - ⭐ **7** · 🍴 3 · Last updated: `2026-11-13` · `omarchy plugin add Davidxap/omarchy-zen --enable`
 - **[omarchy-power-button](https://github.com/edgarsilva/omarchy-power-button)** : Omarchy bar widget: a power button with a keyboard-navigable session menu — screens off, lock, suspend, shutdown, reboot, logout
   - ⭐ **4** · 🍴 1 · Last updated: `2026-11-13` · `omarchy plugin add edgarsilva/omarchy-power-button --enable`
 - **[omarchy-adguard](https://github.com/thisisgm/omarchy-adguard)** : AdGuard for Linux filtering at a glance on the Omarchy bar
   - ⭐ **4** · 🍴 0 · Last updated: `2026-11-09` · `omarchy plugin add thisisgm/omarchy-adguard --enable`
-- **[plugin-control-center](https://github.com/brm-src/plugin-control-center)** : See and manage installed Omarchy plugins from one compact bar panel
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-11-09` · `omarchy plugin add brm-src/plugin-control-center --enable`
 - **[omarchy-btop-activity](https://github.com/omarchy-QOL/omarchy-btop-activity)** : Low-overhead btop access from the Omarchy bar with live CPU, RAM, GPU, and temperature meters.
-  - ⭐ **18** · 🍴 5 · Last updated: `2026-11-08` · `omarchy plugin add omarchy-QOL/omarchy-btop-activity --enable`
+  - ⭐ **19** · 🍴 5 · Last updated: `2026-11-08` · `omarchy plugin add omarchy-QOL/omarchy-btop-activity --enable`
 - **[omarchy-connect](https://github.com/seb-krz/omarchy-connect)** : Native KDE Connect integration for the Omarchy Quattro shell
   - ⭐ **4** · 🍴 2 · Last updated: `2026-11-06` · `omarchy plugin add seb-krz/omarchy-connect --enable`
 - **[omaqbt](https://github.com/Aweiward/omaqbt)** : OmaqBT: qBittorrent transfers in the Omarchy bar
   - ⭐ **12** · 🍴 5 · Last updated: `2026-11-05` · `omarchy plugin add Aweiward/omaqbt --enable`
 - **[dizziee.system-updates](https://github.com/JJDizz1L/dizziee.system-updates)** : Intended for use on Omarchy 4 (QUATTRO) with QuickShell Bar.
-  - ⭐ **21** · 🍴 7 · Last updated: `2026-11-01` · `omarchy plugin add JJDizz1L/dizziee.system-updates --enable`
-- **[dev.windscribe](https://github.com/ariadev/dev.windscribe)** : Omarchy plugin.
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-11-01` · `omarchy plugin add ariadev/dev.windscribe --enable`
+  - ⭐ **22** · 🍴 7 · Last updated: `2026-11-01` · `omarchy plugin add JJDizz1L/dizziee.system-updates --enable`
 - **[sia](https://github.com/AnubisQuantumCipher/sia)** : SIA — the Omarchy Brain: a persistent, associative, self-consolidating memory for your Linux desktop. Local embeddings, typed knowledge graph, deterministic cognitive core, outcome learning with an audited judge, mission-control cockpit, MCP for every agent.
-  - ⭐ **34** · 🍴 9 · Last updated: `2026-10-31` · `omarchy plugin add AnubisQuantumCipher/sia --enable`
+  - ⭐ **35** · 🍴 9 · Last updated: `2026-10-31` · `omarchy plugin add AnubisQuantumCipher/sia --enable`
 - **[dizziee.system-stats](https://github.com/JJDizz1L/dizziee.system-stats)** : Intended for use on Omarchy 4 (QUATTRO) with QuickShell Bar.
   - ⭐ **4** · 🍴 2 · Last updated: `2026-10-31` · `omarchy plugin add JJDizz1L/dizziee.system-stats --enable`
 - **[proton-vpn-omarchy](https://github.com/48hoursnonstop/proton-vpn-omarchy)** : Native Proton VPN client plugin for Omarchy Quattro
-  - ⭐ **8** · 🍴 1 · Last updated: `2026-10-28` · `omarchy plugin add 48hoursnonstop/proton-vpn-omarchy --enable`
+  - ⭐ **8** · 🍴 2 · Last updated: `2026-10-28` · `omarchy plugin add 48hoursnonstop/proton-vpn-omarchy --enable`
 - **[omarchy-minimal-monitor](https://github.com/andreireanu/omarchy-minimal-monitor)** : CPU, temperature, memory and every fan in the Omarchy bar. Reads /proc and /sys/class/hwmon directly — no lm_sensors, no vendor lock-in.
   - ⭐ **5** · 🍴 1 · Last updated: `2026-10-23` · `omarchy plugin add andreireanu/omarchy-minimal-monitor --enable`
 - **[omarchy-system-monitor](https://github.com/Harshith292002/omarchy-system-monitor)** : Low-overhead system dashboard for the Omarchy bar
-  - ⭐ **23** · 🍴 15 · Last updated: `2026-10-22` · `omarchy plugin add Harshith292002/omarchy-system-monitor --enable`
+  - ⭐ **24** · 🍴 15 · Last updated: `2026-10-22` · `omarchy plugin add Harshith292002/omarchy-system-monitor --enable`
 - **[omasettings](https://github.com/twiking/omasettings)** : One window for every Omarchy setting, from Hyprland to your keybindings to tmux
   - ⭐ **61** · 🍴 20 · Last updated: `2026-10-17` · `omarchy plugin add twiking/omasettings --enable`
 - **[omarchy-xray](https://github.com/RandaZraik/omarchy-xray)** : A live system inspector for the Omarchy bar - Trace a window, process, service, container, port, file, or device to the exact process behind it.
@@ -2707,29 +2707,25 @@
 - **[omarchy-battery-usage](https://github.com/OverStyleFR/omarchy-battery-usage)** : Omarchy Plugin - Battery Usage
   - ⭐ **6** · 🍴 2 · Last updated: `2026-10-12` · `omarchy plugin add OverStyleFR/omarchy-battery-usage --enable`
 - **[sandman](https://github.com/lgse/sandman)** : Omarchy plugin.
-  - ⭐ **28** · 🍴 8 · Last updated: `2026-10-10` · `omarchy plugin add lgse/sandman --enable`
+  - ⭐ **28** · 🍴 9 · Last updated: `2026-10-10` · `omarchy plugin add lgse/sandman --enable`
 - **[omarchy-openvpn](https://github.com/tug-benson/omarchy-openvpn)** : omarchy-openvpn
   - ⭐ **4** · 🍴 2 · Last updated: `2026-10-10` · `omarchy plugin add tug-benson/omarchy-openvpn --enable`
 - **[omarchy-resurrect](https://github.com/btsouth/omarchy-resurrect)** : Bare metal to your machine, in one command. Capture an Omarchy install — packages, dotfiles, themes, web apps, plugins — and replay it onto a fresh one. Share your setup as a link.
-  - ⭐ **8** · 🍴 2 · Last updated: `2026-10-09` · `omarchy plugin add btsouth/omarchy-resurrect --enable`
+  - ⭐ **7** · 🍴 2 · Last updated: `2026-10-09` · `omarchy plugin add btsouth/omarchy-resurrect --enable`
 - **[omarchy-mihomo-plugin](https://github.com/lijiawei0305-pixel/omarchy-mihomo-plugin)** : Omarchy status-bar plugin for a standalone mihomo core
-  - ⭐ **60** · 🍴 10 · Last updated: `2026-10-08` · `omarchy plugin add lijiawei0305-pixel/omarchy-mihomo-plugin --enable`
+  - ⭐ **62** · 🍴 10 · Last updated: `2026-10-08` · `omarchy plugin add lijiawei0305-pixel/omarchy-mihomo-plugin --enable`
 - **[omarchy-vi-mode](https://github.com/oliverlukschander/omarchy-vi-mode)** : Omarchy plugin: system-wide Caps Lock + hjkl arrow keys
   - ⭐ **3** · 🍴 0 · Last updated: `2026-10-01` · `omarchy plugin add oliverlukschander/omarchy-vi-mode --enable`
 - **[omarchy-vitals](https://github.com/Woogy7/omarchy-vitals)** : Vitals — a calm, tabbed btop-style system monitor panel for the Omarchy shell (CPU · Memory · Disks · Network · GPU · Processes)
   - ⭐ **6** · 🍴 5 · Last updated: `2026-09-29` · `omarchy plugin add Woogy7/omarchy-vitals --enable`
 - **[omarchy-rdp-manager](https://github.com/cahva/omarchy-rdp-manager)** : Saved RDP connections in the Omarchy bar — passwords in the system keyring, never in the process list
   - ⭐ **5** · 🍴 4 · Last updated: `2026-09-26` · `omarchy plugin add cahva/omarchy-rdp-manager --enable`
-- **[omarchy-nexthop](https://github.com/x3me/omarchy-nexthop)** : Splits your Wi-Fi from your ISP, hop by hop. Internet quality monitor plugin for Omarchy.
-  - ⭐ **67** · 🍴 13 · Last updated: `2026-09-25` · `omarchy plugin add x3me/omarchy-nexthop --enable`
 - **[omaplug](https://github.com/Pegorim/omaplug)** : Native Omarchy panel for installed packages, shell plugins, and local change history.
-  - ⭐ **3** · 🍴 2 · Last updated: `2026-09-23` · `omarchy plugin add Pegorim/omaplug --enable`
+  - ⭐ **4** · 🍴 2 · Last updated: `2026-09-23` · `omarchy plugin add Pegorim/omaplug --enable`
 - **[blip](https://github.com/yogeshojha/blip)** : Selection-aware actions for Omarchy: decode, format, convert, paste back.
   - ⭐ **7** · 🍴 3 · Last updated: `2026-09-21` · `omarchy plugin add yogeshojha/blip --enable`
 - **[omarchy-sidecar](https://github.com/mtolhuys/omarchy-sidecar)** : Private Omarchy phone companion for workspaces, themes, media controls, and bounded file Drop.
   - ⭐ **10** · 🍴 1 · Last updated: `2026-09-18` · `omarchy plugin add mtolhuys/omarchy-sidecar --enable`
-- **[omasend-quattro](https://github.com/28allday/omasend-quattro)** : LocalSend-compatible file transfer and messaging, native to the Omarchy 4 shell
-  - ⭐ **12** · 🍴 3 · Last updated: `2026-09-14` · `omarchy plugin add 28allday/omasend-quattro --enable`
 - **[omarchy-omatop](https://github.com/ryanyogan/omarchy-omatop)** : System monitor for Omarchy: pressure-aware chip in the bar, clean quick view, and a full-screen instrument-cluster overlay with vim keys
   - ⭐ **5** · 🍴 4 · Last updated: `2026-09-13` · `omarchy plugin add ryanyogan/omarchy-omatop --enable`
 - **[omarchy-disk-lens](https://github.com/mtolhuys/omarchy-disk-lens)** : See exactly what is eating your disk—right from the Omarchy bar.
@@ -2737,9 +2733,9 @@
 - **[hazel](https://github.com/ryrobes/hazel)** : A polished, read-only PostgreSQL, MySQL, MariaDB, Percona, and ClickHouse monitor for the Omarchy bar.
   - ⭐ **9** · 🍴 1 · Last updated: `2026-09-12` · `omarchy plugin add ryrobes/hazel --enable`
 - **[omarchy-power-manager](https://github.com/onlyVishesh/omarchy-power-manager)** : The ultimate power management and battery controller plugin for OMarchy. Completely replaces the default power plugin with smart thresholds, dynamic profile switching, and native Wayland lock-screen integration.
-  - ⭐ **21** · 🍴 8 · Last updated: `2026-09-10` · `omarchy plugin add onlyVishesh/omarchy-power-manager --enable`
-- **[omarchy-keybindings](https://github.com/Firstp1ck/omarchy-keybindings)** : Community keybinding editor for Omarchy: browse, record, remap, and reset Hyprland shortcuts.
-  - ⭐ **7** · 🍴 0 · Last updated: `2026-09-06` · `omarchy plugin add Firstp1ck/omarchy-keybindings --enable`
+  - ⭐ **24** · 🍴 8 · Last updated: `2026-09-10` · `omarchy plugin add onlyVishesh/omarchy-power-manager --enable`
+- **[omasnatch](https://github.com/weedwhitesandwine/omasnatch)** : OpenSnitch on Omarchy's menubar
+  - ⭐ **3** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add weedwhitesandwine/omasnatch --enable`
 - **[omarchy-input-method](https://github.com/komagata/omarchy-input-method)** : Omarchy bar widget for Fcitx 5 input methods
   - ⭐ **5** · 🍴 0 · Last updated: `2026-09-06` · `omarchy plugin add komagata/omarchy-input-method --enable`
 - **[omarchy-fido2-key-suite](https://github.com/Erijl/omarchy-fido2-key-suite)** : Omarchy Plugin extending support for multiple FIDO2 Tokens to the Lockscreen & SSH including a neat management UI
@@ -2769,13 +2765,13 @@
 - **[omarchy-plugin-netbird](https://github.com/nico-kovacs/omarchy-plugin-netbird)** : NetBird status, connection toggling, peer browsing, and exit node selection in the Omarchy bar
   - ⭐ **3** · 🍴 0 · Last updated: `2026-09-02` · `omarchy plugin add nico-kovacs/omarchy-plugin-netbird --enable`
 - **[Omarchy-PredatorSense](https://github.com/Rezwoan/Omarchy-PredatorSense)** : Omarchy omarchy-shell plugin: power/CPU/GPU/battery/keyboard control center for Acer Predator laptops
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-08-29` · `omarchy plugin add Rezwoan/Omarchy-PredatorSense --enable`
+  - ⭐ **4** · 🍴 2 · Last updated: `2026-08-29` · `omarchy plugin add Rezwoan/Omarchy-PredatorSense --enable`
 - **[omarchy-clamav-monitor](https://github.com/szentesg/omarchy-clamav-monitor)** : ClamAV on-access scan status bar widget for Omarchy
   - ⭐ **7** · 🍴 1 · Last updated: `2026-08-28` · `omarchy plugin add szentesg/omarchy-clamav-monitor --enable`
 - **[omasys](https://github.com/rookepoole/omasys)** : Native Omarchy task manager with CPU, RAM, GPU, live process monitoring, and safe end-task controls.
   - ⭐ **4** · 🍴 2 · Last updated: `2026-08-27` · `omarchy plugin add rookepoole/omasys --enable`
 - **[OmaKDEConnect](https://github.com/mintisan/OmaKDEConnect)** : An Omarchy bar plugin for KDE Connect with deep Tailscale integration, device pairing, clipboard sharing, and file transfer.
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-08-27` · `omarchy plugin add mintisan/OmaKDEConnect --enable`
+  - ⭐ **4** · 🍴 1 · Last updated: `2026-08-27` · `omarchy plugin add mintisan/OmaKDEConnect --enable`
 - **[omarchy-keymaps](https://github.com/Majkelll/omarchy-keymaps)** : Omarchy bar plugin to choose keyboard layouts and remap keys on Hyprland
   - ⭐ **3** · 🍴 0 · Last updated: `2026-08-27` · `omarchy plugin add Majkelll/omarchy-keymaps --enable`
 - **[omarchy-system-monitor](https://github.com/rmacy/omarchy-system-monitor)** : Native Omarchy system monitor bar widget, process viewer, hardware inventory, and task manager.
@@ -2783,7 +2779,7 @@
 - **[omarchy-orbital-lock](https://github.com/dumidulkdev/omarchy-orbital-lock)** : Omarchy plugin.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-08-26` · `omarchy plugin add dumidulkdev/omarchy-orbital-lock --enable`
 - **[omarchy-plugins](https://github.com/brianblakely/omarchy-plugins)** : Storefront and manager for plugins that provide useful new widgets and features for Omarchy (https://omarchy.org/).
-  - ⭐ **71** · 🍴 43 · Last updated: `2026-08-25` · `omarchy plugin add brianblakely/omarchy-plugins --enable`
+  - ⭐ **72** · 🍴 44 · Last updated: `2026-08-25` · `omarchy plugin add brianblakely/omarchy-plugins --enable`
 - **[omarchy-better-emojis](https://github.com/Wessel-Boers/omarchy-better-emojis)** : An Omarchy plugin that improves on the default emoji overlay by adding categories, sizing options, and hotkeys for accessing skin tones and genders. All while keeping the easy and fast emoji search accessible.
   - ⭐ **6** · 🍴 1 · Last updated: `2026-08-25` · `omarchy plugin add Wessel-Boers/omarchy-better-emojis --enable`
 - **[omarchy-session-restore](https://github.com/wbarakat/omarchy-session-restore)** : Session save & restore for Omarchy — dual-boot friendly workspace persistence with optional herdr agent resume
@@ -2792,16 +2788,12 @@
   - ⭐ **4** · 🍴 1 · Last updated: `2026-08-24` · `omarchy plugin add dotnetemmanuel/omarchy-vitals --enable`
 - **[omarchy-parametric-eq](https://github.com/prudhviy99/omarchy-parametric-eq)** : Omarchy plugin.
   - ⭐ **3** · 🍴 2 · Last updated: `2026-08-24` · `omarchy plugin add prudhviy99/omarchy-parametric-eq --enable`
-- **[omaprox](https://github.com/AndresSM415/omaprox)** : Proxmox VE dashboard for the Omarchy bar — status and per-guest stats, with pct/SSH terminals for Linux, remote desktop for Windows.
-  - ⭐ **8** · 🍴 1 · Last updated: `2026-08-23` · `omarchy plugin add AndresSM415/omaprox --enable`
 - **[omawall](https://github.com/sahzudin/omawall)** : Omarchy bar plugin for viewing and managing UFW firewall rules
   - ⭐ **6** · 🍴 0 · Last updated: `2026-08-22` · `omarchy plugin add sahzudin/omawall --enable`
 - **[omasync](https://github.com/dupontbertrand/omasync)** : Pair two Omarchy machines over your LAN and sync theme, bar, Hyprland and configs — one-way, authenticated, with live theme sync.
   - ⭐ **5** · 🍴 1 · Last updated: `2026-08-22` · `omarchy plugin add dupontbertrand/omasync --enable`
 - **[omarchy-synchro](https://github.com/harel/omarchy-synchro)** : Omarchy plugin.
   - ⭐ **4** · 🍴 1 · Last updated: `2026-08-22` · `omarchy plugin add harel/omarchy-synchro --enable`
-- **[omarchy-network-scan](https://github.com/28allday/omarchy-network-scan)** : Omarchy shell plugin that scans your LAN and identifies every device on it — name, vendor, role and OS — plus your Tailscale peers.
-  - ⭐ **12** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add 28allday/omarchy-network-scan --enable`
 - **[omalab](https://github.com/thebenwalther/omalab)** : OmaLab — Fearless Mode for Omarchy. Checkpoint your desktop, experiment freely, then keep or rewind.
   - ⭐ **6** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add thebenwalther/omalab --enable`
 - **[protonvpn-plugin-omarchy](https://github.com/nameless312/protonvpn-plugin-omarchy)** : Plugin created for Omarchy Quattro to allow the usage of protonvpn
@@ -2821,35 +2813,49 @@
 - **[omaguard](https://github.com/JustSpica/omaguard)** : 🛡️ A Mullvad VPN widget for the Omarchy quickshell bar; real tunnel state, one-click connect, and server switching
   - ⭐ **3** · 🍴 0 · Last updated: `2026-08-16` · `omarchy plugin add JustSpica/omaguard --enable`
 - **[omarchy-wireguard](https://github.com/glafeara/omarchy-wireguard)** : Omawire — an unofficial Omarchy bar widget for WireGuard tunnels: connect, switch, import, edit and QR-export from the bar
-  - ⭐ **15** · 🍴 9 · Last updated: `2026-08-02` · `omarchy plugin add glafeara/omarchy-wireguard --enable`
+  - ⭐ **15** · 🍴 12 · Last updated: `2026-08-02` · `omarchy plugin add glafeara/omarchy-wireguard --enable`
 
 <details>
-<summary><b>🐣 New & Emerging System (286 plugins · 0–2 ⭐)</b></summary>
+<summary><b>🐣 New & Emerging System (282 plugins · 0–2 ⭐)</b></summary>
 
+- **[omarchy-pipewire-control](https://github.com/adamtcroft/omarchy-pipewire-control)** : Native sample-rate and buffer controls for the Omarchy bar
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add adamtcroft/omarchy-pipewire-control --enable`
+- **[omarchy-omasift](https://github.com/labrat-0/omarchy-omasift)** : Search the Omarchy plugin marketplace from your shell — and see what has actually been reviewed before you install it.
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add labrat-0/omarchy-omasift --enable`
+- **[omarchy-nzbget-queue](https://github.com/Kyrunner/omarchy-nzbget-queue)** : Live NZBGet download speed in the Omarchy bar, with the queue, pause/resume and a speed limit one click away.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add Kyrunner/omarchy-nzbget-queue --enable`
+- **[omarchy-wireguard](https://github.com/selfcrypto/omarchy-wireguard)** : WireGuard tunnels from NetworkManager: bar indicator, one-click switching with a configurable default, live transfer and verified exit IP.
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-12-04` · `omarchy plugin add selfcrypto/omarchy-wireguard --enable`
+- **[parado.idle](https://github.com/manowar65-cloud/parado.idle)** : Omarchy idle service that locks the screen even with wake locks
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add manowar65-cloud/parado.idle --enable`
+- **[albus](https://github.com/oqullcan/albus)** : A kernel-level deep packet inspection (DPI) evasion engine and post-quantum DNS-over-HTTPS resolver for Linux.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add oqullcan/albus --enable`
+- **[omarchy-autostart-editor](https://github.com/SmartALB/omarchy-autostart-editor)** : An Omarchy bar widget that edits ~/.config/hypr/autostart.lua: see what starts with your session, and add, change or remove entries.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add SmartALB/omarchy-autostart-editor --enable`
+- **[omarchy-netspeed-plugin](https://github.com/Davedes83/omarchy-netspeed-plugin)** : Omarchy plugin.
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-03` · `omarchy plugin add Davedes83/omarchy-netspeed-plugin --enable`
+- **[omarchy-amneziawg](https://github.com/antesmd/omarchy-amneziawg)** : Omazia — an unofficial Omarchy bar widget for AmneziaWG tunnels: connect, switch, import, edit and QR-export from the bar
+  - ⭐ **2** · 🍴 3 · Last updated: `2026-12-02` · `omarchy plugin add antesmd/omarchy-amneziawg --enable`
+- **[omarchy-restic](https://github.com/orienw/omarchy-restic)** : Restic backup health monitoring plugin for Omarchy.
+  - ⭐ **1** · 🍴 2 · Last updated: `2026-12-02` · `omarchy plugin add orienw/omarchy-restic --enable`
+- **[yeleticc.vpn](https://github.com/chaitanyayeleti/yeleticc.vpn)** : Native WireGuard management widget and control panel for the Omarchy top bar.
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-12-02` · `omarchy plugin add chaitanyayeleti/yeleticc.vpn --enable`
+- **[omasot](https://github.com/kamal-v8/omasot)** : Screen time tracker plugin for the Omarchy shell bar
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-02` · `omarchy plugin add kamal-v8/omasot --enable`
 - **[luddite-gestures](https://github.com/TechLuddite/luddite-gestures)** : A panel for editing Hyprland touchpad gestures on Omarchy, and for telling you which of your swipes will never fire.
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-29` · `omarchy plugin add TechLuddite/luddite-gestures --enable`
-- **[albus](https://github.com/oqullcan/albus)** : A kernel-level deep packet inspection (DPI) evasion engine and post-quantum DNS-over-HTTPS resolver for Linux.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-29` · `omarchy plugin add oqullcan/albus --enable`
 - **[omarchy-monitor-switcher](https://github.com/amoltyagi/omarchy-monitor-switcher)** : A keyboard-friendly display control center for Omarchy: monitor gallery, persistent On/Off, live refresh rates, safe Keep/Revert trials, and wheel-safe brightness, text-size and scale sliders.
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-28` · `omarchy plugin add amoltyagi/omarchy-monitor-switcher --enable`
-- **[omarchy-omasift](https://github.com/labrat-0/omarchy-omasift)** : Search the Omarchy plugin marketplace from your shell — and see what has actually been reviewed before you install it.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-28` · `omarchy plugin add labrat-0/omarchy-omasift --enable`
 - **[omarchy-proton-drive](https://github.com/placq/omarchy-proton-drive)** : Omarchy plugin.
   - ⭐ **2** · 🍴 2 · Last updated: `2026-11-26` · `omarchy plugin add placq/omarchy-proton-drive --enable`
 - **[omarchy-sysmetrics](https://github.com/alextakitani/omarchy-sysmetrics)** : Live system gauges for the Omarchy bar: CPU, temperatures, memory, GPU, VRAM, storage, network and disk, with a detail popup
   - ⭐ **1** · 🍴 2 · Last updated: `2026-11-26` · `omarchy plugin add alextakitani/omarchy-sysmetrics --enable`
 - **[omarchy-display-panel](https://github.com/Apagafuegos/omarchy-display-panel)** : Draggable display management panel for Omarchy
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-25` · `omarchy plugin add Apagafuegos/omarchy-display-panel --enable`
-- **[omarchy-autostart-editor](https://github.com/SmartALB/omarchy-autostart-editor)** : An Omarchy bar widget that edits ~/.config/hypr/autostart.lua: see what starts with your session, and add, change or remove entries.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add SmartALB/omarchy-autostart-editor --enable`
 - **[omarchy-libvirt](https://github.com/Leyanora/omarchy-libvirt)** : An Omarchy bar widget that lets you interact with your local qemu/libvirt machines
   - ⭐ **2** · 🍴 2 · Last updated: `2026-11-22` · `omarchy plugin add Leyanora/omarchy-libvirt --enable`
-- **[omarchy-wireguard](https://github.com/selfcrypto/omarchy-wireguard)** : WireGuard tunnels from NetworkManager: bar indicator, one-click switching with a configurable default, live transfer and verified exit IP.
-  - ⭐ **1** · 🍴 1 · Last updated: `2026-11-22` · `omarchy plugin add selfcrypto/omarchy-wireguard --enable`
 - **[omarchy-howdy-face-unlock](https://github.com/tslove923/omarchy-howdy-face-unlock)** : Windows Hello–style unlocking for Omarchy — just look at the camera.
-  - ⭐ **0** · 🍴 3 · Last updated: `2026-11-21` · `omarchy plugin add tslove923/omarchy-howdy-face-unlock --enable`
-- **[omasot](https://github.com/kamal-v8/omasot)** : Screen time tracker plugin for the Omarchy shell bar
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-17` · `omarchy plugin add kamal-v8/omasot --enable`
+  - ⭐ **1** · 🍴 3 · Last updated: `2026-11-21` · `omarchy plugin add tslove923/omarchy-howdy-face-unlock --enable`
 - **[castr-indicator](https://github.com/mrCode/castr-indicator)** : Omarchy bar widget for castr: cast your screen to an Apple TV, mirror or extend
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-16` · `omarchy plugin add mrCode/castr-indicator --enable`
 - **[omarchy-sing-box](https://github.com/gustavohariel/omarchy-sing-box)** : Omarchy bar plugin for an on-demand sing-box VPN: one-click tunnel toggle, an explicit desktop-routing switch, and live traffic, latency and exit-address stats
@@ -2868,8 +2874,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-13` · `omarchy plugin add cytracon/omarchy-cytracon-bar-cctv-lite --enable`
 - **[OmaNetHub](https://github.com/yashwk/OmaNetHub)** : Unified Network, Tailscale, Firewall management plugin for Omarchy
   - ⭐ **2** · 🍴 2 · Last updated: `2026-11-11` · `omarchy plugin add yashwk/OmaNetHub --enable`
-- **[omarchy-restic](https://github.com/orienw/omarchy-restic)** : Restic backup health monitoring plugin for Omarchy.
-  - ⭐ **1** · 🍴 2 · Last updated: `2026-11-10` · `omarchy plugin add orienw/omarchy-restic --enable`
 - **[omarchy-ristretto](https://github.com/HalmyLyseas/omarchy-ristretto)** : Advanced idle management plugin for Omarchy
   - ⭐ **1** · 🍴 1 · Last updated: `2026-11-10` · `omarchy plugin add HalmyLyseas/omarchy-ristretto --enable`
 - **[simple-power-menu](https://github.com/jordanneenan/simple-power-menu)** : A compact, bar-anchored power menu for Omarchy
@@ -2898,8 +2902,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-24` · `omarchy plugin add santiagoalmeida/omarchy-sysmon --enable`
 - **[SystemStats](https://github.com/SaifOmar/SystemStats)** : Omarchy plugin.
   - ⭐ **2** · 🍴 1 · Last updated: `2026-10-21` · `omarchy plugin add SaifOmar/SystemStats --enable`
-- **[omarchy-netspeed-plugin](https://github.com/Davedes83/omarchy-netspeed-plugin)** : Omarchy plugin.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-10-21` · `omarchy plugin add Davedes83/omarchy-netspeed-plugin --enable`
 - **[omarchy-update-review](https://github.com/jampick/omarchy-update-review)** : Omarchy bar widget that shows exactly which packages an update would change, and whether a reboot follows, before you start it.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-21` · `omarchy plugin add jampick/omarchy-update-review --enable`
 - **[omarchy-tailscale-plus](https://github.com/hehh2001/omarchy-tailscale-plus)** : A full-featured native Tailscale control panel for Omarchy
@@ -2918,16 +2920,12 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-05` · `omarchy plugin add oliwier-xiao/omarchy-network-usage --enable`
 - **[omavault-plugin](https://github.com/skvggor/omavault-plugin)** : Omavault is a safe for your files, right in the Omarchy bar. Files stored in it are encrypted on your disk (both contents and file names) and are only readable while the vault is unlocked. When you are done, it locks itself.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-10-02` · `omarchy plugin add skvggor/omavault-plugin --enable`
-- **[omarchy-amneziawg](https://github.com/antesmd/omarchy-amneziawg)** : Omazia — an unofficial Omarchy bar widget for AmneziaWG tunnels: connect, switch, import, edit and QR-export from the bar
-  - ⭐ **2** · 🍴 2 · Last updated: `2026-10-01` · `omarchy plugin add antesmd/omarchy-amneziawg --enable`
 - **[omarchy-plugin-switcher](https://github.com/houz42/omarchy-plugin-switcher)** : Omarchy shell plugin: fuzzy-pick and toggle any plugin panel by name
   - ⭐ **1** · 🍴 1 · Last updated: `2026-09-29` · `omarchy plugin add houz42/omarchy-plugin-switcher --enable`
 - **[omarchy-systempulse](https://github.com/Coding-Sparrow/omarchy-systempulse)** : iStat Menus-style system monitor bar widget for Omarchy — CPU, memory, disk, network, battery, temp
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-26` · `omarchy plugin add Coding-Sparrow/omarchy-systempulse --enable`
 - **[omarchy-stats](https://github.com/yaotutu/omarchy-stats)** : A theme-aware system monitor for the Omarchy bar with real-time CPU, memory, disk, network, GPU, and process insights.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-09-25` · `omarchy plugin add yaotutu/omarchy-stats --enable`
-- **[omarchy-nzbget-queue](https://github.com/Kyrunner/omarchy-nzbget-queue)** : Live NZBGet download speed in the Omarchy bar, with the queue, pause/resume and a speed limit one click away.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-09-24` · `omarchy plugin add Kyrunner/omarchy-nzbget-queue --enable`
 - **[omarchy-stay-awake-sessions](https://github.com/Ignibyte/omarchy-stay-awake-sessions)** : Keep an Omarchy machine awake for a reason that ends by itself: a deadline, a running process, or any condition you can write as a command.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-23` · `omarchy plugin add Ignibyte/omarchy-stay-awake-sessions --enable`
 - **[omarchy-ollama-status](https://github.com/Brams-s/omarchy-ollama-status)** : Omarchy plugin.
@@ -2956,8 +2954,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-16` · `omarchy plugin add VillainRU/omarchy-panel-resources --enable`
 - **[omarchy-idle-screencounter](https://github.com/wbuf81/omarchy-idle-screencounter)** : A theme-aware mechanical split-flap countdown before Omarchy starts your screensaver.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-15` · `omarchy plugin add wbuf81/omarchy-idle-screencounter --enable`
-- **[omarchy-drift-detector](https://github.com/Abhishek-1804/omarchy-drift-detector)** : Omarchy bar widget that backs up everything you added on top of a stock install — packages, configs, and what you removed — to your own private git repo.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-09-14` · `omarchy plugin add Abhishek-1804/omarchy-drift-detector --enable`
 - **[omarchy-netdata](https://github.com/BonesGit/omarchy-netdata)** : Omarchy bar widget for GPU utilization via Netdata
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-14` · `omarchy plugin add BonesGit/omarchy-netdata --enable`
 - **[vex-system-monitor](https://github.com/vex-7k9/vex-system-monitor)** : Omarchy plugin.
@@ -2984,10 +2980,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-10` · `omarchy plugin add r3mcos3/omarchy-bar-toggle --enable`
 - **[quattro-stats](https://github.com/PtrckM/quattro-stats)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-10` · `omarchy plugin add PtrckM/quattro-stats --enable`
-- **[omarchy-pipewire-control](https://github.com/adamtcroft/omarchy-pipewire-control)** : Native sample-rate and buffer controls for the Omarchy bar
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-09-10` · `omarchy plugin add adamtcroft/omarchy-pipewire-control --enable`
-- **[omasnatch](https://github.com/weedwhitesandwine/omasnatch)** : OpenSnitch on Omarchy's menubar
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add weedwhitesandwine/omasnatch --enable`
 - **[Zenbu](https://github.com/weedwhitesandwine/Zenbu)** : 全部 — a theme-aware launcher for everything (Omarchy plugin)
   - ⭐ **2** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add weedwhitesandwine/Zenbu --enable`
 - **[omarchy-security-posture](https://github.com/omarkamal/omarchy-security-posture)** : Private, evidence-based security posture and activity monitor for the Omarchy bar
@@ -2998,8 +2990,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add iryzhkov/omarchy-nebula --enable`
 - **[omarchy-wired-vlan-picker](https://github.com/tnperron/omarchy-wired-vlan-picker)** : Omarchy bar widget to switch the wired LAN VLAN. Never touches Wi-Fi.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add tnperron/omarchy-wired-vlan-picker --enable`
-- **[oma-netscan](https://github.com/Kiryuuki/oma-netscan)** : Local network discovery, service fingerprinting, and security audit sidepanel for Omarchy Desktop
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-09-08` · `omarchy plugin add Kiryuuki/oma-netscan --enable`
 - **[omarchy-super-button](https://github.com/knivfjell/omarchy-super-button)** : Drive Hyprland from a remote desktop that swallows Super. An Omarchy shell plugin: clickable Super, a floating modifier pad, and a leader layer mirroring every Super binding.
   - ⭐ **0** · 🍴 1 · Last updated: `2026-09-08` · `omarchy plugin add knivfjell/omarchy-super-button --enable`
 - **[NightsWatch](https://github.com/yenst/NightsWatch)** : Omarchy plugin.
@@ -3076,8 +3066,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-04` · `omarchy plugin add kidultx/omarchy-any-monitor --enable`
 - **[omaglobe](https://github.com/zamak/omaglobe)** : Live planetary event globe for the Omarchy bar
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-03` · `omarchy plugin add zamak/omaglobe --enable`
-- **[oma-pulse](https://github.com/Kiryuuki/oma-pulse)** : Real-time hardware vitals, per-core CPU load, memory breakdown, GPU telemetry, I/O rates, and one-click process triage for Omarchy Quattro.
-  - ⭐ **0** · 🍴 1 · Last updated: `2026-09-03` · `omarchy plugin add Kiryuuki/oma-pulse --enable`
 - **[omarchy-ptbr-polkit](https://github.com/robertlindomar/omarchy-ptbr-polkit)** : Tradução pt-BR do plugin Polkit para Omarchy 🇧🇷
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-03` · `omarchy plugin add robertlindomar/omarchy-ptbr-polkit --enable`
 - **[omarchy-ptbr-lock](https://github.com/robertlindomar/omarchy-ptbr-lock)** : Tradução pt-BR do plugin Bloqueio para Omarchy 🇧🇷
@@ -3144,6 +3132,8 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-31` · `omarchy plugin add dbohry/omarchy-sysmon --enable`
 - **[omarchy-game-awake](https://github.com/nathanp/omarchy-game-awake)** : Omarchy plugin: keep the system awake while Steam/RetroArch games or any watched app is running
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-31` · `omarchy plugin add nathanp/omarchy-game-awake --enable`
+- **[omarchy-network-devices](https://github.com/intrepid-developer/omarchy-network-devices)** : Omarchy Plugin that lists Network Devices
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-08-30` · `omarchy plugin add intrepid-developer/omarchy-network-devices --enable`
 - **[omarchy-plugin-aether-guard](https://github.com/eerengz/omarchy-plugin-aether-guard)** : Omarchy plugin.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-30` · `omarchy plugin add eerengz/omarchy-plugin-aether-guard --enable`
 - **[omasecurity](https://github.com/idor777/omasecurity)** : Security posture auditor and plugin code health monitor for Omarchy Quattro shell
@@ -3152,8 +3142,6 @@
   - ⭐ **1** · 🍴 1 · Last updated: `2026-08-30` · `omarchy plugin add fcsonline/omaguard --enable`
 - **[omarchy-system-health](https://github.com/DevInBlack001/omarchy-system-health)** : Task Manager style system monitor for the Omarchy Quickshell bar: CPU, memory, battery, and disk SMART health
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-30` · `omarchy plugin add DevInBlack001/omarchy-system-health --enable`
-- **[omarchy-network-devices](https://github.com/intrepid-developer/omarchy-network-devices)** : Omarchy Plugin that lists Network Devices
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-08-30` · `omarchy plugin add intrepid-developer/omarchy-network-devices --enable`
 - **[OmaFonts](https://github.com/giodc/OmaFonts)** : Browse Omarchy fonts in a live preview grid, apply one with Activate, and install fonts from the panel.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-30` · `omarchy plugin add giodc/OmaFonts --enable`
 - **[refresh-rate](https://github.com/tngyema/refresh-rate)** : Omarchy plugin.
@@ -3186,12 +3174,12 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add DevInBlack001/omarchy-wazuh-view --enable`
 - **[omarchy-omarchomander](https://github.com/asfarsadewa/omarchy-omarchomander)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add asfarsadewa/omarchy-omarchomander --enable`
+- **[omarchy-cloud-drives](https://github.com/edbron/omarchy-cloud-drives)** : Omarchy plugin: mount Google Drive, OneDrive and iCloud Drive under ~/Cloud with rclone, credentials in the keyring
+  - ⭐ **2** · 🍴 5 · Last updated: `2026-08-28` · `omarchy plugin add edbron/omarchy-cloud-drives --enable`
 - **[omarchy-windows-vm-plugin](https://github.com/jkwuc89/omarchy-windows-vm-plugin)** : Omarchy plugin.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add jkwuc89/omarchy-windows-vm-plugin --enable`
 - **[omarchy-juicemaxx](https://github.com/cagano/omarchy-juicemaxx)** : Agentic, hardware-aware battery diagnostics and safe, measured power optimization for Omarchy.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add cagano/omarchy-juicemaxx --enable`
-- **[omarchy-cloud-drives](https://github.com/edbron/omarchy-cloud-drives)** : Omarchy plugin: mount Google Drive, OneDrive and iCloud Drive under ~/Cloud with rclone, credentials in the keyring
-  - ⭐ **1** · 🍴 5 · Last updated: `2026-08-28` · `omarchy plugin add edbron/omarchy-cloud-drives --enable`
 - **[dockhand-control-omarchy-plugin](https://github.com/nag3sy/dockhand-control-omarchy-plugin)** : Bar-widget plugin for Omarchy that shows a badge when containers on your Dockhand instance have image updates available
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add nag3sy/dockhand-control-omarchy-plugin --enable`
 - **[omarchy-power-idle](https://github.com/rustyoz/omarchy-power-idle)** : Omarchy plugin: power and idle settings for plugged in vs on battery
@@ -3310,8 +3298,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add denisdmarques/omarchy-openvpn-certpass --enable`
 - **[omarchy-sys-process-manager](https://github.com/joshivivek67/omarchy-sys-process-manager)** : Omarchy bar widget: live CPU/RAM, processes, systemd services, and packages
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add joshivivek67/omarchy-sys-process-manager --enable`
-- **[yeleticc.vpn](https://github.com/chaitanyayeleti/yeleticc.vpn)** : Native WireGuard management widget and control panel for the Omarchy top bar.
-  - ⭐ **1** · 🍴 1 · Last updated: `2026-08-22` · `omarchy plugin add chaitanyayeleti/yeleticc.vpn --enable`
 - **[macbook-auto-brightness-plugin](https://github.com/huangzuo/macbook-auto-brightness-plugin)** : Macbook auto brightness plugin for omarchy
   - ⭐ **0** · 🍴 1 · Last updated: `2026-08-22` · `omarchy plugin add huangzuo/macbook-auto-brightness-plugin --enable`
 - **[omarchy-keymap](https://github.com/sahzudin/omarchy-keymap)** : Settings-style Omarchy panel for viewing and editing Hyprland keyboard shortcuts
@@ -3330,8 +3316,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add vltic/omarchy-guard --enable`
 - **[omarchy-vpn-plugin](https://github.com/schneipp/omarchy-vpn-plugin)** : Connect and disconnect NetworkManager VPN and WireGuard tunnels from the Omarchy bar, credentials dialog included.
   - ⭐ **0** · 🍴 2 · Last updated: `2026-08-20` · `omarchy plugin add schneipp/omarchy-vpn-plugin --enable`
-- **[parado.idle](https://github.com/manowar65-cloud/parado.idle)** : Omarchy idle service that locks the screen even with wake locks
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add manowar65-cloud/parado.idle --enable`
 - **[omavet](https://github.com/vonsensey/omavet)** : Local security review for Omarchy plugins — deterministic capability scan, trust dials, per-finding evidence, and a review gate for plugin updates. Never phones home.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add vonsensey/omavet --enable`
 - **[omarewind](https://github.com/vonsensey/omarewind)** : Config time machine for Omarchy — automatic git snapshots of your config, a visual timeline, real per-file diffs, and one-click restore that is itself undoable.
@@ -3403,24 +3387,32 @@
 
 ### Hardware
 
-- **[omarchy-pods](https://github.com/thisisgm/omarchy-pods)** : AirPods in the Omarchy bar: per-pod and case battery, listening mode, adaptive noise level, conversation awareness, one-bud ANC and ear detection.
-  - ⭐ **267** · 🍴 53 · Last updated: `2026-11-28` · `omarchy plugin add thisisgm/omarchy-pods --enable`
-- **[omarchy-audio-control](https://github.com/ssupt/omarchy-audio-control)** : Route application audio and manage PipeWire device profiles and Bluetooth codecs
-  - ⭐ **18** · 🍴 11 · Last updated: `2026-11-25` · `omarchy plugin add ssupt/omarchy-audio-control --enable`
-- **[omarchy-bluetooth-audio](https://github.com/ssupt/omarchy-bluetooth-audio)** : View and switch Bluetooth audio codecs from Omarchy's native panel
-  - ⭐ **11** · 🍴 3 · Last updated: `2026-11-25` · `omarchy plugin add ssupt/omarchy-bluetooth-audio --enable`
 - **[omarchy-headphones](https://github.com/ncr/omarchy-headphones)** : Wireless headphones in the Omarchy bar — per-earbud battery and noise control
-  - ⭐ **25** · 🍴 30 · Last updated: `2026-11-24` · `omarchy plugin add ncr/omarchy-headphones --enable`
-- **[omarchy-bambu-lab](https://github.com/jankeesvw/omarchy-bambu-lab)** : Your Bambu Lab printer in the Omarchy bar: chamber camera, AMS spools, progress and stop, over your own network without the cloud
-  - ⭐ **4** · 🍴 5 · Last updated: `2026-11-22` · `omarchy plugin add jankeesvw/omarchy-bambu-lab --enable`
+  - ⭐ **26** · 🍴 31 · Last updated: `2026-12-04` · `omarchy plugin add ncr/omarchy-headphones --enable`
+- **[omarchy-bambu-companion](https://github.com/ypMrg/omarchy-bambu-companion)** : Omarchy plugin.
+  - ⭐ **4** · 🍴 5 · Last updated: `2026-12-04` · `omarchy plugin add ypMrg/omarchy-bambu-companion --enable`
+- **[omarchy-audio-control](https://github.com/ssupt/omarchy-audio-control)** : Route application audio and manage PipeWire device profiles and Bluetooth codecs
+  - ⭐ **18** · 🍴 11 · Last updated: `2026-12-03` · `omarchy plugin add ssupt/omarchy-audio-control --enable`
+- **[omarchy-bluetooth-audio](https://github.com/ssupt/omarchy-bluetooth-audio)** : View and switch Bluetooth audio codecs from Omarchy's native panel
+  - ⭐ **12** · 🍴 3 · Last updated: `2026-12-03` · `omarchy plugin add ssupt/omarchy-bluetooth-audio --enable`
+- **[mouse-keybind-plugin](https://github.com/Davedes83/mouse-keybind-plugin)** : Combined Omarchy plugin for mouse/pointer settings and Hyprland keybinding management
+  - ⭐ **9** · 🍴 2 · Last updated: `2026-12-03` · `omarchy plugin add Davedes83/mouse-keybind-plugin --enable`
 - **[omarchy-hw-monitor](https://github.com/meviusisback/omarchy-hw-monitor)** : Omarchy bar widget: memory, CPU, and GPU as gauges, temperatures, or spelled-out figures — read straight from /proc and /sys
-  - ⭐ **6** · 🍴 13 · Last updated: `2026-11-21` · `omarchy plugin add meviusisback/omarchy-hw-monitor --enable`
+  - ⭐ **6** · 🍴 13 · Last updated: `2026-12-02` · `omarchy plugin add meviusisback/omarchy-hw-monitor --enable`
+- **[mouse-settings](https://github.com/meviusisback/mouse-settings)** : Graphical mouse & pointer configuration tool for Omarchy: cursor speed, precision/flat acceleration, natural scroll, left-handed mode, button remapping, synthetic button presses (ydotool), and mouse battery display.
+  - ⭐ **5** · 🍴 3 · Last updated: `2026-12-02` · `omarchy plugin add meviusisback/mouse-settings --enable`
+- **[omarchy-hyprmoncfg](https://github.com/crmne/omarchy-hyprmoncfg)** : Omarchy monitor profiles with automatic switching on monitor hotplug
+  - ⭐ **160** · 🍴 28 · Last updated: `2026-12-01` · `omarchy plugin add crmne/omarchy-hyprmoncfg --enable`
+- **[omarchy-monitor-layout](https://github.com/CJgarcia1229/omarchy-monitor-layout)** : Windows-style visual monitor arrangement for Omarchy and Hyprland
+  - ⭐ **3** · 🍴 1 · Last updated: `2026-11-30` · `omarchy plugin add CJgarcia1229/omarchy-monitor-layout --enable`
+- **[omarchy-pods](https://github.com/thisisgm/omarchy-pods)** : AirPods in the Omarchy bar: per-pod and case battery, listening mode, adaptive noise level, conversation awareness, one-bud ANC and ear detection.
+  - ⭐ **272** · 🍴 53 · Last updated: `2026-11-28` · `omarchy plugin add thisisgm/omarchy-pods --enable`
+- **[omarchy-bambu-lab](https://github.com/jankeesvw/omarchy-bambu-lab)** : Your Bambu Lab printer in the Omarchy bar: chamber camera, AMS spools, progress and stop, over your own network without the cloud
+  - ⭐ **5** · 🍴 5 · Last updated: `2026-11-22` · `omarchy plugin add jankeesvw/omarchy-bambu-lab --enable`
 - **[omarchy-nothing-buds](https://github.com/SaiAungMinKhant/omarchy-nothing-buds)** : ANC, battery and playback controls for Nothing and CMF earbuds, as an Omarchy bar widget
   - ⭐ **4** · 🍴 3 · Last updated: `2026-11-21` · `omarchy plugin add SaiAungMinKhant/omarchy-nothing-buds --enable`
 - **[decomposer](https://github.com/fidecastro/decomposer)** : Composer-inspired looks for the Opal C1 (Linux-first)
   - ⭐ **6** · 🍴 2 · Last updated: `2026-11-20` · `omarchy plugin add fidecastro/decomposer --enable`
-- **[omarchy-hyprmoncfg](https://github.com/crmne/omarchy-hyprmoncfg)** : Omarchy monitor profiles with automatic switching on monitor hotplug
-  - ⭐ **156** · 🍴 27 · Last updated: `2026-11-19` · `omarchy plugin add crmne/omarchy-hyprmoncfg --enable`
 - **[omarchy-hw-tooltip](https://github.com/IM0001GT/omarchy-hw-tooltip)** : Omarchy hover panel that names your CPU, RAM, GPU, and disks, with live load bars that follow the theme. Tuned for the ASRock BC-250.
   - ⭐ **9** · 🍴 9 · Last updated: `2026-11-19` · `omarchy plugin add IM0001GT/omarchy-hw-tooltip --enable`
 - **[omarchy-asus](https://github.com/moneytosms/omarchy-asus)** : Tabbed ASUS laptop control panel for the Omarchy bar (GHelper-style), built on asusctl
@@ -3428,17 +3420,11 @@
 - **[omarchy-nothing-ear](https://github.com/r-witz/omarchy-nothing-ear)** : Nothing Ear in the Omarchy bar: per-earbud and case battery, noise control, codec selection, and low-latency mode.
   - ⭐ **11** · 🍴 4 · Last updated: `2026-11-17` · `omarchy plugin add r-witz/omarchy-nothing-ear --enable`
 - **[camera-effects](https://github.com/alanfortlink/camera-effects)** : MacOS-like camera effects on quickshell
-  - ⭐ **19** · 🍴 5 · Last updated: `2026-11-16` · `omarchy plugin add alanfortlink/camera-effects --enable`
-- **[mouse-keybind-plugin](https://github.com/Davedes83/mouse-keybind-plugin)** : Combined Omarchy plugin for mouse/pointer settings and Hyprland keybinding management
-  - ⭐ **9** · 🍴 2 · Last updated: `2026-11-16` · `omarchy plugin add Davedes83/mouse-keybind-plugin --enable`
+  - ⭐ **20** · 🍴 5 · Last updated: `2026-11-16` · `omarchy plugin add alanfortlink/camera-effects --enable`
 - **[omarchy-hw-monitor](https://github.com/edgarsilva/omarchy-hw-monitor)** : Omarchy bar widget: memory, CPU, and GPU as gauges, temperatures, or spelled-out figures — read straight from /proc and /sys
   - ⭐ **4** · 🍴 16 · Last updated: `2026-11-16` · `omarchy plugin add edgarsilva/omarchy-hw-monitor --enable`
-- **[mouse-settings](https://github.com/meviusisback/mouse-settings)** : Graphical mouse & pointer configuration tool for Omarchy: cursor speed, precision/flat acceleration, natural scroll, left-handed mode, button remapping, synthetic button presses (ydotool), and mouse battery display.
-  - ⭐ **4** · 🍴 3 · Last updated: `2026-11-15` · `omarchy plugin add meviusisback/mouse-settings --enable`
 - **[omaFrigate](https://github.com/luccast/omafrigate)** : Frigate NVR camera viewer plugin for Omarchy
   - ⭐ **4** · 🍴 1 · Last updated: `2026-11-14` · `omarchy plugin add luccast/omafrigate --enable`
-- **[omarchy-bambu-companion](https://github.com/ypMrg/omarchy-bambu-companion)** : Omarchy plugin.
-  - ⭐ **4** · 🍴 5 · Last updated: `2026-11-12` · `omarchy plugin add ypMrg/omarchy-bambu-companion --enable`
 - **[android-mirroring-omarchy](https://github.com/camburalex/android-mirroring-omarchy)** : Bring your Android phone into Omarchy! Mirror your favorite apps, control, record, and connect over USB or Wi-Fi with a native Omarchy experience powered by scrcpy.
   - ⭐ **5** · 🍴 0 · Last updated: `2026-11-11` · `omarchy plugin add camburalex/android-mirroring-omarchy --enable`
 - **[omavoice](https://github.com/gigasolo/omavoice)** : Virtual microphone for Omarchy: noise cancellation and echo cancel for Zoom, Meet, and podcasts
@@ -3448,23 +3434,21 @@
 - **[omalegion](https://github.com/tedwester/omalegion)** : Omarchy bar widget for Lenovo Legion laptops. Implements features such as power modes, GPU, battery, and fan controls from the shell.
   - ⭐ **5** · 🍴 4 · Last updated: `2026-10-30` · `omarchy plugin add tedwester/omalegion --enable`
 - **[omarchy-screens](https://github.com/IM0001GT/omarchy-screens)** : Snap-to-edge monitor layout for Omarchy: HDR, VRR, refresh, and hardware-aware profiles in the bar.
-  - ⭐ **26** · 🍴 12 · Last updated: `2026-10-28` · `omarchy plugin add IM0001GT/omarchy-screens --enable`
+  - ⭐ **27** · 🍴 13 · Last updated: `2026-10-28` · `omarchy plugin add IM0001GT/omarchy-screens --enable`
 - **[printbar](https://github.com/mryll/printbar)** : Printer status, supplies, and jobs for Waybar and the Omarchy shell. IPP, SNMP, or CUPS. Rust, AUR.
   - ⭐ **6** · 🍴 1 · Last updated: `2026-10-22` · `omarchy plugin add mryll/printbar --enable`
 - **[logibar](https://github.com/mryll/logibar)** : Logitech Lightspeed battery status for Waybar and the Omarchy shell. Event-driven. No Solaar or vendor daemon. Bash, AUR.
   - ⭐ **6** · 🍴 4 · Last updated: `2026-10-21` · `omarchy plugin add mryll/logibar --enable`
 - **[omarchy-logitech](https://github.com/rvcabc/omarchy-logitech)** : Control Logitech devices from the Omarchy bar: battery, DPI, keyboard RGB, headset sidetone and EQ over HID++
-  - ⭐ **6** · 🍴 6 · Last updated: `2026-10-20` · `omarchy plugin add rvcabc/omarchy-logitech --enable`
+  - ⭐ **8** · 🍴 6 · Last updated: `2026-10-20` · `omarchy plugin add rvcabc/omarchy-logitech --enable`
 - **[omarchy-pixelbuds](https://github.com/rdoupe/omarchy-pixelbuds)** : Pixel Buds battery and ANC control in the Omarchy bar (Quickshell plugin)
   - ⭐ **4** · 🍴 3 · Last updated: `2026-10-18` · `omarchy plugin add rdoupe/omarchy-pixelbuds --enable`
 - **[omarchy-webcam](https://github.com/kristoferlund/omarchy-webcam)** : Webcam preview and V4L2 controls for the Omarchy bar
-  - ⭐ **28** · 🍴 4 · Last updated: `2026-10-14` · `omarchy plugin add kristoferlund/omarchy-webcam --enable`
+  - ⭐ **28** · 🍴 3 · Last updated: `2026-10-14` · `omarchy plugin add kristoferlund/omarchy-webcam --enable`
 - **[omarchy-laptop-power-center](https://github.com/cbayschm74/omarchy-laptop-power-center)** : Omarchy laptop power widget with battery health, travel controls, energy saving, and optional NVIDIA GPU modes
   - ⭐ **6** · 🍴 2 · Last updated: `2026-10-13` · `omarchy plugin add cbayschm74/omarchy-laptop-power-center --enable`
 - **[omarchy-battery-health](https://github.com/patcastle/omarchy-battery-health)** : Omarchy power widget with battery charge protection
   - ⭐ **12** · 🍴 1 · Last updated: `2026-09-26` · `omarchy plugin add patcastle/omarchy-battery-health --enable`
-- **[omarchy-cpu](https://github.com/DanSmith888/omarchy-cpu)** : Omarchy plugin.
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-09-22` · `omarchy plugin add DanSmith888/omarchy-cpu --enable`
 - **[galaxy-buds-control](https://github.com/aislandener/galaxy-buds-control)** : Galaxy Buds control for the Omarchy bar: noise modes, per-earbud battery, 360 Audio, touch controls, quick connect and Bluetooth codec.
   - ⭐ **4** · 🍴 6 · Last updated: `2026-09-15` · `omarchy plugin add aislandener/galaxy-buds-control --enable`
 - **[gpu-selecta](https://github.com/Rufussed/gpu-selecta)** : Global and per-app GPU renderer switching for hybrid AMD/NVIDIA laptops (Omarchy plugin)
@@ -3472,27 +3456,25 @@
 - **[omarchy-insta360](https://github.com/illegalstudio/omarchy-insta360)** : A native Insta360 Link webcam widget for Omarchy: live preview, natural drag control, PTZ, tracking, presets, and image settings.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-09-11` · `omarchy plugin add illegalstudio/omarchy-insta360 --enable`
 - **[omarchy-removable-drives](https://github.com/Wian47/omarchy-removable-drives)** : USB sticks, SD cards, and external drives in the Omarchy bar: mount, open, and safely eject.
-  - ⭐ **11** · 🍴 3 · Last updated: `2026-09-04` · `omarchy plugin add Wian47/omarchy-removable-drives --enable`
+  - ⭐ **12** · 🍴 3 · Last updated: `2026-09-04` · `omarchy plugin add Wian47/omarchy-removable-drives --enable`
 - **[touch-bar](https://github.com/niraj-envision/touch-bar)** : Context-aware Touch Bar for Intel T2 MacBooks running Omarchy and Hyprland, built on tiny-dfr.
-  - ⭐ **5** · 🍴 5 · Last updated: `2026-09-04` · `omarchy plugin add niraj-envision/touch-bar --enable`
+  - ⭐ **5** · 🍴 6 · Last updated: `2026-09-04` · `omarchy plugin add niraj-envision/touch-bar --enable`
+- **[omarchy-keyboard-backlight](https://github.com/alexanderpuschkinberlin/omarchy-keyboard-backlight)** : ThinkPad keyboard backlight controls and automatic day/night scheduling for the Omarchy bar
+  - ⭐ **3** · 🍴 3 · Last updated: `2026-09-04` · `omarchy plugin add alexanderpuschkinberlin/omarchy-keyboard-backlight --enable`
 - **[keyboard-brightness-plugin](https://github.com/Anes-03/keyboard-brightness-plugin)** : Omarchy bar widget for controlling keyboard backlight brightness
   - ⭐ **3** · 🍴 0 · Last updated: `2026-09-04` · `omarchy plugin add Anes-03/keyboard-brightness-plugin --enable`
 - **[omarchy-touchpad-widget](https://github.com/awkent01/omarchy-touchpad-widget)** : Omarchy bar widget for Hyprland touchpad settings: enable/disable, scroll speed, natural scrolling, tap-to-click
   - ⭐ **8** · 🍴 1 · Last updated: `2026-09-02` · `omarchy plugin add awkent01/omarchy-touchpad-widget --enable`
 - **[omarchy-phone](https://github.com/AdamMusa/omarchy-phone)** : Android control and iPhone AirPlay mirroring for Omarchy, built with Omarchy UI
-  - ⭐ **12** · 🍴 2 · Last updated: `2026-09-01` · `omarchy plugin add AdamMusa/omarchy-phone --enable`
+  - ⭐ **13** · 🍴 2 · Last updated: `2026-09-01` · `omarchy plugin add AdamMusa/omarchy-phone --enable`
 - **[omarchy-buds](https://github.com/jzuijlek/omarchy-buds)** : Galaxy Buds 3 Pro in the Omarchy bar: per-bud and case battery, listening mode, wear state.
   - ⭐ **3** · 🍴 1 · Last updated: `2026-09-01` · `omarchy plugin add jzuijlek/omarchy-buds --enable`
 - **[omarchy-mirror](https://github.com/RektyRowdyy/omarchy-mirror)** : Omarchy plugin.
   - ⭐ **4** · 🍴 0 · Last updated: `2026-08-31` · `omarchy plugin add RektyRowdyy/omarchy-mirror --enable`
-- **[omarchy-airpods](https://github.com/s0up4200/omarchy-airpods)** : AirPods noise control, battery, and ear-detection auto-pause in the Omarchy bar
-  - ⭐ **3** · 🍴 2 · Last updated: `2026-08-31` · `omarchy plugin add s0up4200/omarchy-airpods --enable`
-- **[omarchy-monitor-layout](https://github.com/CJgarcia1229/omarchy-monitor-layout)** : Windows-style visual monitor arrangement for Omarchy and Hyprland
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-08-31` · `omarchy plugin add CJgarcia1229/omarchy-monitor-layout --enable`
 - **[omagpu](https://github.com/idor777/omagpu)** : High-performance GPU controller and hardware telemetry dashboard for Omarchy Quattro (LACT-inspired). Features DPM power governors, acoustic fan tuning, and graphics stack diagnostics.
   - ⭐ **6** · 🍴 4 · Last updated: `2026-08-29` · `omarchy plugin add idor777/omagpu --enable`
 - **[omarchy-dori](https://github.com/infiniV/omarchy-dori)** : Use your Android phone as a webcam and second screen on Linux. Works with Google Meet, Zoom, Teams, Discord, OBS. Omarchy/Hyprland plugin built on adb, scrcpy and v4l2loopback.
-  - ⭐ **18** · 🍴 3 · Last updated: `2026-08-28` · `omarchy plugin add infiniV/omarchy-dori --enable`
+  - ⭐ **19** · 🍴 3 · Last updated: `2026-08-28` · `omarchy plugin add infiniV/omarchy-dori --enable`
 - **[omarchy-nvidia](https://github.com/dimapanov/omarchy-nvidia)** : Omarchy bar widget: NVIDIA GPU utilization, memory, temperature and power from nvidia-smi
   - ⭐ **4** · 🍴 2 · Last updated: `2026-08-28` · `omarchy plugin add dimapanov/omarchy-nvidia --enable`
 - **[omarchy-plugin-ring-cam](https://github.com/bitshaker/omarchy-plugin-ring-cam)** : Native Omarchy bar plugin for Ring camera notifications, live views, and recorded events
@@ -3500,9 +3482,11 @@
 - **[omarchy-peripheral-battery](https://github.com/hlasensky/omarchy-peripheral-battery)** : Omarchy plugin.
   - ⭐ **3** · 🍴 3 · Last updated: `2026-08-25` · `omarchy plugin add hlasensky/omarchy-peripheral-battery --enable`
 - **[omarchy-display-manager](https://github.com/Bmontythe3rd/omarchy-display-manager)** : Windows-style multi-monitor management for Omarchy's Quickshell desktop
-  - ⭐ **12** · 🍴 5 · Last updated: `2026-08-20` · `omarchy plugin add Bmontythe3rd/omarchy-display-manager --enable`
+  - ⭐ **13** · 🍴 5 · Last updated: `2026-08-20` · `omarchy plugin add Bmontythe3rd/omarchy-display-manager --enable`
 - **[omarchy-unifi](https://github.com/hegjon/omarchy-unifi)** : Omarchy plugin.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add hegjon/omarchy-unifi --enable`
+- **[omarchy-plugin-wwan](https://github.com/serg3k/omarchy-plugin-wwan)** : Omarchy bar widget for cellular / WWAN: signal, operator, and one switch for the NetworkManager gsm profile.
+  - ⭐ **3** · 🍴 2 · Last updated: `2026-08-19` · `omarchy plugin add serg3k/omarchy-plugin-wwan --enable`
 - **[omarchy-yubikey](https://github.com/achevalier-dev/omarchy-yubikey)** : YubiKey in the Omarchy menu — 2FA codes matched to the focused window, typed or copied, plus key applications and repairs
   - ⭐ **3** · 🍴 2 · Last updated: `2026-08-17` · `omarchy plugin add achevalier-dev/omarchy-yubikey --enable`
 - **[omarchy-dgpu-control](https://github.com/rawritude/omarchy-dgpu-control)** : Hybrid GPU control for the Omarchy bar: switch Integrated/Hybrid/Smart via cardwire, see the discrete GPU's real power state, and find what is keeping it awake. Optional ASUS power profile and limits.
@@ -3511,12 +3495,18 @@
   - ⭐ **6** · 🍴 1 · Last updated: `2026-08-15` · `omarchy plugin add didlix/omarchy-openrgb --enable`
 
 <details>
-<summary><b>🐣 New & Emerging Hardware (164 plugins · 0–2 ⭐)</b></summary>
+<summary><b>🐣 New & Emerging Hardware (163 plugins · 0–2 ⭐)</b></summary>
 
+- **[omarchy-dyson](https://github.com/AllStars101-sudo/omarchy-dyson)** : Dyson air treatment control for the Omarchy bar, via Home Assistant
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add AllStars101-sudo/omarchy-dyson --enable`
+- **[omarchy-g14-controls](https://github.com/Ayumad/omarchy-g14-controls)** : Native Omarchy controls for ASUS ROG Zephyrus G14 laptops
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add Ayumad/omarchy-g14-controls --enable`
+- **[omadrives](https://github.com/brm-src/omadrives)** : A beautiful Omarchy bar widget for mounting, repairing, and safely ejecting drives.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add brm-src/omadrives --enable`
+- **[omarchy-monitor-profiles](https://github.com/Mario-Mohar/omarchy-monitor-profiles)** : Omarchy bar widget: named monitor arrangements. Capture how your screens are placed, save it as a setup, switch back with one click. Auto follows what is plugged in.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-03` · `omarchy plugin add Mario-Mohar/omarchy-monitor-profiles --enable`
 - **[omarchy-nvme-health](https://github.com/qadram/omarchy-nvme-health)** : NVMe/ATA SMART health bar widget for Omarchy Quattro
   - ⭐ **2** · 🍴 4 · Last updated: `2026-11-28` · `omarchy plugin add qadram/omarchy-nvme-health --enable`
-- **[omarchy-monitor-profiles](https://github.com/Mario-Mohar/omarchy-monitor-profiles)** : Omarchy bar widget: named monitor arrangements. Capture how your screens are placed, save it as a setup, switch back with one click. Auto follows what is plugged in.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-22` · `omarchy plugin add Mario-Mohar/omarchy-monitor-profiles --enable`
 - **[Veilleuse](https://github.com/ZnOw01/Veilleuse)** : Native Omarchy Quattro bar widget for safe brightness, night-light, and schedule controls
   - ⭐ **2** · 🍴 0 · Last updated: `2026-11-21` · `omarchy plugin add ZnOw01/Veilleuse --enable`
 - **[faraday](https://github.com/bprendie/faraday)** : Reversible radio and firewall isolation widget for Omarchy Quattro
@@ -3533,8 +3523,6 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-10` · `omarchy plugin add villenull/mimarchy --enable`
 - **[omarchy-headsetcontrol](https://github.com/hrzlgnm/omarchy-headsetcontrol)** : Omarchy bar widget: control HeadsetControl-compatible headsets (battery, sidetone, EQ, chatmix, more)
   - ⭐ **2** · 🍴 2 · Last updated: `2026-11-09` · `omarchy plugin add hrzlgnm/omarchy-headsetcontrol --enable`
-- **[omadrives](https://github.com/brm-src/omadrives)** : A beautiful Omarchy bar widget for mounting, repairing, and safely ejecting drives.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-09` · `omarchy plugin add brm-src/omadrives --enable`
 - **[omarchy-plugin-deco](https://github.com/ZestyBytes/omarchy-plugin-deco)** : Omarchy plugin.
   - ⭐ **0** · 🍴 1 · Last updated: `2026-11-08` · `omarchy plugin add ZestyBytes/omarchy-plugin-deco --enable`
 - **[omarchy-plugin-tapo](https://github.com/ZestyBytes/omarchy-plugin-tapo)** : Omarchy plugin: live preview and quick access to your TP-Link Tapo cameras from the bar
@@ -3552,7 +3540,7 @@
 - **[omarchy-walkingpad-control](https://github.com/shllg/omarchy-walkingpad-control)** : Control a KingSmith WalkingPad from the Omarchy bar over Bluetooth LE. No vendor app, no account, no network access.
   - ⭐ **0** · 🍴 1 · Last updated: `2026-11-01` · `omarchy plugin add shllg/omarchy-walkingpad-control --enable`
 - **[omarchy-gpu](https://github.com/DanSmith888/omarchy-gpu)** : Omarchy plugin.
-  - ⭐ **1** · 🍴 2 · Last updated: `2026-10-27` · `omarchy plugin add DanSmith888/omarchy-gpu --enable`
+  - ⭐ **0** · 🍴 2 · Last updated: `2026-10-27` · `omarchy plugin add DanSmith888/omarchy-gpu --enable`
 - **[omacam](https://github.com/rahulmanuwas/omacam)** : Android phone webcam for Omarchy
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-23` · `omarchy plugin add rahulmanuwas/omacam --enable`
 - **[omarchy-controller-control](https://github.com/perminder-klair/omarchy-controller-control)** : Bind game controller button combos to desktop shortcuts. An Omarchy shell plugin for Hyprland, with zero dependencies.
@@ -3567,16 +3555,14 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-18` · `omarchy plugin add deadjoe/omarchy-mbpfan --enable`
 - **[omarchy-aura](https://github.com/DonovanSB/omarchy-aura)** : ASUS Aura keyboard lighting as an Omarchy shell plugin
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-17` · `omarchy plugin add DonovanSB/omarchy-aura --enable`
-- **[omarchy-dyson](https://github.com/AllStars101-sudo/omarchy-dyson)** : Dyson air treatment control for the Omarchy bar, via Home Assistant
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-10-14` · `omarchy plugin add AllStars101-sudo/omarchy-dyson --enable`
 - **[omarchy-obsbot-center](https://github.com/stefanomainardi/omarchy-obsbot-center)** : OBSBOT Meet 2 control panel for the Omarchy bar
   - ⭐ **2** · 🍴 1 · Last updated: `2026-10-11` · `omarchy plugin add stefanomainardi/omarchy-obsbot-center --enable`
 - **[omarchy-zmk](https://github.com/ashmortar/omarchy-zmk)** : ZMK keyboard status for the Omarchy bar: connection path, per-piece battery, charging
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-10` · `omarchy plugin add ashmortar/omarchy-zmk --enable`
+- **[omadroid](https://github.com/tug-benson/omadroid)** : Android Phone on Panel
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-10-09` · `omarchy plugin add tug-benson/omadroid --enable`
 - **[omarchy-battery-alerts](https://github.com/NeroSong/omarchy-battery-alerts)** : Configurable two-stage battery notifications for the Omarchy
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-09` · `omarchy plugin add NeroSong/omarchy-battery-alerts --enable`
-- **[omadroid](https://github.com/tug-benson/omadroid)** : Android Phone on Panel
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-10-09` · `omarchy plugin add tug-benson/omadroid --enable`
 - **[omarchy-framework-led-matrix-helper](https://github.com/godlewski/omarchy-framework-led-matrix-helper)** : Omarchy bar widget for Framework 16 LED Matrix panels: live panel emulation, patterns, text, animations, pixel-art editor, firmware updates
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-08` · `omarchy plugin add godlewski/omarchy-framework-led-matrix-helper --enable`
 - **[omarchy-plugin-ups](https://github.com/KRING-Ventures/omarchy-plugin-ups)** : Omarchy shell bar widget for any UPS served by NUT (Network UPS Tools). No dependencies - speaks the NUT protocol over bash /dev/tcp.
@@ -3597,6 +3583,8 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-28` · `omarchy plugin add andrewf403/omarchy-keyboard-idle --enable`
 - **[omarchy-anker-c200](https://github.com/camerontucker/omarchy-anker-c200)** : Omarchy bar controls, live preview, and OBS framing for the Anker PowerConf C200 webcam
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-23` · `omarchy plugin add camerontucker/omarchy-anker-c200 --enable`
+- **[omarchy-cpu](https://github.com/DanSmith888/omarchy-cpu)** : Omarchy plugin.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-09-22` · `omarchy plugin add DanSmith888/omarchy-cpu --enable`
 - **[omarchy-synology-drive](https://github.com/DanSmith888/omarchy-synology-drive)** : Synology Drive Client status in the Omarchy bar: live transfers, log, pause/resume — without the Qt tray icon
   - ⭐ **2** · 🍴 0 · Last updated: `2026-09-22` · `omarchy plugin add DanSmith888/omarchy-synology-drive --enable`
 - **[omarchy-momentum4](https://github.com/DanSmith888/omarchy-momentum4)** : Sennheiser Momentum 4 battery, noise control, EQ and touch controls in the Omarchy bar
@@ -3627,10 +3615,10 @@
   - ⭐ **0** · 🍴 1 · Last updated: `2026-09-09` · `omarchy plugin add melonamin/omarchy-audio-priority --enable`
 - **[omarchy-bose](https://github.com/andresantonioriveros/omarchy-bose)** : Omarchy plugin.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-09-08` · `omarchy plugin add andresantonioriveros/omarchy-bose --enable`
-- **[omarchy-bandwidth](https://github.com/DanSmith888/omarchy-bandwidth)** : Omarchy plugin.
-  - ⭐ **2** · 🍴 1 · Last updated: `2026-09-07` · `omarchy plugin add DanSmith888/omarchy-bandwidth --enable`
 - **[omarchy-display](https://github.com/marashiai/omarchy-display)** : Omarchy display arrangement and picture settings from the bar.
   - ⭐ **1** · 🍴 1 · Last updated: `2026-09-07` · `omarchy plugin add marashiai/omarchy-display --enable`
+- **[omarchy-bandwidth](https://github.com/DanSmith888/omarchy-bandwidth)** : Omarchy plugin.
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-09-07` · `omarchy plugin add DanSmith888/omarchy-bandwidth --enable`
 - **[omarchy-keylights](https://github.com/Milofax/omarchy-keylights)** : Omarchy bar plugin for discovering, controlling, and setting up Elgato Key Lights
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-07` · `omarchy plugin add Milofax/omarchy-keylights --enable`
 - **[omarchy-stay-clean](https://github.com/martlets/omarchy-stay-clean)** : Stay Clean: Omarchy bar control that locks the keyboard or touchscreen so you can wipe them
@@ -3653,8 +3641,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-05` · `omarchy plugin add GrantAbell/Omarchy-Mic-Gain-Over-100 --enable`
 - **[Omarchy-Mic-Gain-Microphone-Widget](https://github.com/GrantAbell/Omarchy-Mic-Gain-Microphone-Widget)** : Sister plugin to Omarchy-Mic-Gain-Over-100: lifts the standalone microphone bar widget's 100% scroll-wheel cap to 150%.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-05` · `omarchy plugin add GrantAbell/Omarchy-Mic-Gain-Microphone-Widget --enable`
-- **[omarchy-keyboard-backlight](https://github.com/alexanderpuschkinberlin/omarchy-keyboard-backlight)** : ThinkPad keyboard backlight controls and automatic day/night scheduling for the Omarchy bar
-  - ⭐ **2** · 🍴 3 · Last updated: `2026-09-04` · `omarchy plugin add alexanderpuschkinberlin/omarchy-keyboard-backlight --enable`
 - **[omarchy-keyboard-backlight](https://github.com/DataKnox/omarchy-keyboard-backlight)** : macOS-style keyboard backlight for Omarchy on Apple Silicon: ambient light + idle control (Omarchy shell plugin)
   - ⭐ **0** · 🍴 1 · Last updated: `2026-09-04` · `omarchy plugin add DataKnox/omarchy-keyboard-backlight --enable`
 - **[omarchy-macbook-fn-keys](https://github.com/alnandr/omarchy-macbook-fn-keys)** : Omarchy plugin: MacBook function row sends brightness, volume and media without Fn, with a bar toggle back to F1-F12
@@ -3695,14 +3681,14 @@
   - ⭐ **2** · 🍴 1 · Last updated: `2026-08-29` · `omarchy plugin add phenasdev/omarchy-kinesis-advantage360 --enable`
 - **[omarchy-peripheral-batteries](https://github.com/xgborgeso/omarchy-peripheral-batteries)** : Wireless mice, keyboards, headsets and controllers in the Omarchy bar
   - ⭐ **2** · 🍴 1 · Last updated: `2026-08-29` · `omarchy plugin add xgborgeso/omarchy-peripheral-batteries --enable`
+- **[omarchy-drawing-tablet](https://github.com/alxcrt/omarchy-drawing-tablet)** : Drawing Tablet for Omarchy: map a pen tablet to the right screen from the bar and keep it there across hotplug and Hyprland reloads
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add alxcrt/omarchy-drawing-tablet --enable`
 - **[omarchy-framework-fan-control](https://github.com/njhoersch/omarchy-framework-fan-control)** : Native Omarchy bar widget for Framework laptop fan control, RPM, and CPU temperature
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add njhoersch/omarchy-framework-fan-control --enable`
 - **[flipper-omarchy](https://github.com/DegenApeDev/flipper-omarchy)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add DegenApeDev/flipper-omarchy --enable`
 - **[omarchy-mac-fan-control](https://github.com/moerdowo/omarchy-mac-fan-control)** : Manual fan speed control for Apple SMC (MacBook) laptops on Omarchy — bar widget with live RPM readout, plus a fanctl CLI
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add moerdowo/omarchy-mac-fan-control --enable`
-- **[omarchy-drawing-tablet](https://github.com/alxcrt/omarchy-drawing-tablet)** : Drawing Tablet for Omarchy: map a pen tablet to the right screen from the bar and keep it there across hotplug and Hyprland reloads
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add alxcrt/omarchy-drawing-tablet --enable`
 - **[omarchy-keyboard-backlight-plugin](https://github.com/majesticio/omarchy-keyboard-backlight-plugin)** : Omarchy Quattro bar widget for cycling and adjusting laptop keyboard backlight brightness
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add majesticio/omarchy-keyboard-backlight-plugin --enable`
 - **[omarchy-vivobook-rgb](https://github.com/DanielSuhett/omarchy-vivobook-rgb)** : Control supported ASUS Vivobook keyboard lighting with Omarchy theme colors, manual RGB, and brightness.
@@ -3713,10 +3699,10 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add Djjamonconqueso/steelseries.mouse-controller --enable`
 - **[briotune](https://github.com/shawnyeager/briotune)** : Logi Tune-like for the Brio line, Quattro-native.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add shawnyeager/briotune --enable`
+- **[omarchy-plugin-iphone](https://github.com/dicemans/omarchy-plugin-iphone)** : Your iPhone on the Omarchy bar: battery at a glance and your camera roll one click away, over USB. No jailbreak, no app on the phone.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add dicemans/omarchy-plugin-iphone --enable`
 - **[omarchy-smartac](https://github.com/artur-hash/omarchy-smartac)** : Control an air conditioner from the Omarchy bar through the SmartThings API: power, temperature, mode, fan, swing and presets.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add artur-hash/omarchy-smartac --enable`
-- **[omarchy-plugin-iphone](https://github.com/dicemans/omarchy-plugin-iphone)** : Your iPhone on the Omarchy bar: battery at a glance and your camera roll one click away, over USB. No jailbreak, no app on the phone.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add dicemans/omarchy-plugin-iphone --enable`
 - **[omajabra](https://github.com/dupontbertrand/omajabra)** : Jabra Bluetooth headset controls in the Omarchy bar — battery, connection, audio profiles, volume, mute
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add dupontbertrand/omajabra --enable`
 - **[omarchy-ddc-input-switcher](https://github.com/HazIQ-DevOps/omarchy-ddc-input-switcher)** : Omarchy bar plugin for visually configuring and switching monitor inputs over DDC/CI.
@@ -3753,8 +3739,6 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-25` · `omarchy plugin add djsmanchanda/Blue_Star_Smart_AC_control --enable`
 - **[wireview-pro2-qs](https://github.com/LucaNerlich/wireview-pro2-qs)** : Quickshell Plugin that displays the current power draw via the WireView Pro 2
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-25` · `omarchy plugin add LucaNerlich/wireview-pro2-qs --enable`
-- **[omarchy-g14-controls](https://github.com/Ayumad/omarchy-g14-controls)** : Native Omarchy controls for ASUS ROG Zephyrus G14 laptops
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-08-24` · `omarchy plugin add Ayumad/omarchy-g14-controls --enable`
 - **[omarchy-meshpeek](https://github.com/monomyth/omarchy-meshpeek)** : Omarchy Quattro plugin: keyboard-first STL/3MF/OBJ/glTF glance (Super+Shift+Ctrl+V) via Chromium + Three.js
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-24` · `omarchy plugin add monomyth/omarchy-meshpeek --enable`
 - **[omarchy-key-swap](https://github.com/wqsaali/omarchy-key-swap)** : Omarchy plugin.
@@ -3786,7 +3770,7 @@
 - **[OmaKeyboard-Brightness](https://github.com/odessa2/OmaKeyboard-Brightness)** : Omarchy Quattro plugin for automatically setting daily bing wallpaper
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-22` · `omarchy plugin add odessa2/OmaKeyboard-Brightness --enable`
 - **[echo-shelf](https://github.com/subirats345/echo-shelf)** : Snowsky Echo Mini control, library, and firmware panel for Omarchy Quattro.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add subirats345/echo-shelf --enable`
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add subirats345/echo-shelf --enable`
 - **[Ember-Tray](https://github.com/Confined-/Ember-Tray)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add Confined-/Ember-Tray --enable`
 - **[omarchy-govee](https://github.com/mlambert-uk/omarchy-govee)** : Omarchy Shell to allow control of Govee lights from your desktop
@@ -3799,10 +3783,8 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add Aryagorjipour/nitro-keyboard --enable`
 - **[omarchy-acer-keyboard-plugin](https://github.com/kshatriya-abhay/omarchy-acer-keyboard-plugin)** : Plugin to control Acer laptop keyboard RGB lights
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add kshatriya-abhay/omarchy-acer-keyboard-plugin --enable`
-- **[omarchy-plugin-wwan](https://github.com/serg3k/omarchy-plugin-wwan)** : Omarchy bar widget for cellular / WWAN: signal, operator, and one switch for the NetworkManager gsm profile.
-  - ⭐ **2** · 🍴 2 · Last updated: `2026-08-19` · `omarchy plugin add serg3k/omarchy-plugin-wwan --enable`
 - **[omarchy-keyboard-cleaner](https://github.com/roymelgarv/omarchy-keyboard-cleaner)** : Disable your keyboard for cleaning, unlock with the mouse — an Omarchy plugin
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-08-19` · `omarchy plugin add roymelgarv/omarchy-keyboard-cleaner --enable`
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-08-19` · `omarchy plugin add roymelgarv/omarchy-keyboard-cleaner --enable`
 - **[power-mode](https://github.com/Ghosthunter5599/power-mode)** : Omarchy plugin.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-19` · `omarchy plugin add Ghosthunter5599/power-mode --enable`
 - **[omarchy.mac-fans](https://github.com/benekuehn/omarchy.mac-fans)** : Omarchy plugin.
@@ -3846,34 +3828,38 @@
 
 ### Desktop
 
+- **[omadock](https://github.com/thepathless/omadock)** : Clean, minimal application dock for Omarchy with autohide, multi-window management, and deep customization
+  - ⭐ **59** · 🍴 17 · Last updated: `2026-12-06` · `omarchy plugin add thepathless/omadock --enable`
 - **[SHIBUMI](https://github.com/HANCORE-linux/Shibumi-Shell)** : A native bar and modular plugin suite for Omarchy Quattro, with layouts, controls, widgets, panels, and a guided user-scoped installation.
-  - ⭐ **261** · 🍴 26 · Last updated: `2026-11-29` · `omarchy plugin add HANCORE-linux/Shibumi-Shell --enable`
+  - ⭐ **261** · 🍴 27 · Last updated: `2026-12-05` · `omarchy plugin add HANCORE-linux/Shibumi-Shell --enable`
 - **[omarchy-dock](https://github.com/rosakodu/omarchy-dock)** : Plugin Dock for Omarchy
-  - ⭐ **61** · 🍴 22 · Last updated: `2026-11-29` · `omarchy plugin add rosakodu/omarchy-dock --enable`
+  - ⭐ **63** · 🍴 22 · Last updated: `2026-12-05` · `omarchy plugin add rosakodu/omarchy-dock --enable`
 - **[omarchy-expose](https://github.com/kristofferR/omarchy-expose)** : macOS-style Exposé for Omarchy: one key or a hot corner shows every open window as a live preview. Type to search, press Space to Quick Look, press Enter to launch
-  - ⭐ **49** · 🍴 28 · Last updated: `2026-11-28` · `omarchy plugin add kristofferR/omarchy-expose --enable`
-- **[omavibes](https://github.com/mshareef-git/omavibes)** : Cozy typing sounds with 40+ sound effects, detailed analytics, random playback, and volume control.
-  - ⭐ **22** · 🍴 9 · Last updated: `2026-11-28` · `omarchy plugin add mshareef-git/omavibes --enable`
+  - ⭐ **52** · 🍴 30 · Last updated: `2026-12-05` · `omarchy plugin add kristofferR/omarchy-expose --enable`
+- **[hyprland-alttab](https://github.com/c4software/hyprland-alttab)** : Alt+Tab window switcher for Hyprland using a GTK4 layer-shell overlay. App icons, Omarchy theme colors, single-command daemon. Available in Rust (release binary) and Python.
+  - ⭐ **16** · 🍴 9 · Last updated: `2026-12-05` · `omarchy plugin add c4software/hyprland-alttab --enable`
+- **[omarchy-workspace-navigator](https://github.com/roubilibo/omarchy-workspace-navigator)** : Omarchy plugin.
+  - ⭐ **3** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add roubilibo/omarchy-workspace-navigator --enable`
+- **[omarchy-notification-center](https://github.com/jankeesvw/omarchy-notification-center)** : Every notification you were sent, kept and readable again: a notification center for the Omarchy bar
+  - ⭐ **117** · 🍴 38 · Last updated: `2026-12-04` · `omarchy plugin add jankeesvw/omarchy-notification-center --enable`
+- **[omarchy-spotify-wallpaper](https://github.com/emilsall/omarchy-spotify-wallpaper)** : Use current Spotify album art as desktop wallpaper in Omarchy.
+  - ⭐ **4** · 🍴 1 · Last updated: `2026-12-04` · `omarchy plugin add emilsall/omarchy-spotify-wallpaper --enable`
+- **[keybinds-plugin](https://github.com/meviusisback/keybinds-plugin)** : Graphical frontend to view, modify, create, and manage Hyprland keybindings with conflict detection.
+  - ⭐ **11** · 🍴 7 · Last updated: `2026-12-02` · `omarchy plugin add meviusisback/keybinds-plugin --enable`
+- **[Mirador](https://github.com/sanjyay/Mirador)** : Omarchy plugin.
+  - ⭐ **40** · 🍴 8 · Last updated: `2026-12-01` · `omarchy plugin add sanjyay/Mirador --enable`
 - **[omaswitch](https://github.com/piyush97/omaswitch)** : Windows-style Alt-Tab overlay for Omarchy with MRU ordering, search, and live previews.
-  - ⭐ **14** · 🍴 14 · Last updated: `2026-11-24` · `omarchy plugin add piyush97/omaswitch --enable`
+  - ⭐ **14** · 🍴 14 · Last updated: `2026-11-30` · `omarchy plugin add piyush97/omaswitch --enable`
+- **[i3-workspaces](https://github.com/coquer/i3-workspaces)** : i3bar-style workspace numbers.
+  - ⭐ **3** · 🍴 1 · Last updated: `2026-11-30` · `omarchy plugin add coquer/i3-workspaces --enable`
+- **[omavibes](https://github.com/mshareef-git/omavibes)** : Cozy typing sounds with 40+ sound effects, detailed analytics, random playback, and volume control.
+  - ⭐ **27** · 🍴 9 · Last updated: `2026-11-29` · `omarchy plugin add mshareef-git/omavibes --enable`
+- **[omarchy-minimizable-dock](https://github.com/bogdart/omarchy-minimizable-dock)** : Omarchy plugin.
+  - ⭐ **3** · 🍴 2 · Last updated: `2026-11-29` · `omarchy plugin add bogdart/omarchy-minimizable-dock --enable`
 - **[omarchy-stage](https://github.com/zzwong/omarchy-stage)** : Mission Control for Omarchy: theme-picker carousel of live workspace previews with pane zoom and now-playing pills
-  - ⭐ **12** · 🍴 1 · Last updated: `2026-11-24` · `omarchy plugin add zzwong/omarchy-stage --enable`
+  - ⭐ **13** · 🍴 1 · Last updated: `2026-11-24` · `omarchy plugin add zzwong/omarchy-stage --enable`
 - **[omaramp](https://github.com/JoeJoeflyn/omaramp)** : Retro Winamp-inspired music player and live 37-mode spectrum visualizer for Omarchy
   - ⭐ **6** · 🍴 2 · Last updated: `2026-11-24` · `omarchy plugin add JoeJoeflyn/omaramp --enable`
-- **[keybinds-plugin](https://github.com/meviusisback/keybinds-plugin)** : Graphical frontend to view, modify, create, and manage Hyprland keybindings with conflict detection.
-  - ⭐ **11** · 🍴 7 · Last updated: `2026-11-23` · `omarchy plugin add meviusisback/keybinds-plugin --enable`
-- **[hyprland-alttab](https://github.com/c4software/hyprland-alttab)** : Alt+Tab window switcher for Hyprland using a GTK4 layer-shell overlay. App icons, Omarchy theme colors, single-command daemon. Available in Rust (release binary) and Python.
-  - ⭐ **16** · 🍴 9 · Last updated: `2026-11-21` · `omarchy plugin add c4software/hyprland-alttab --enable`
-- **[Mirador](https://github.com/sanjyay/Mirador)** : Omarchy plugin.
-  - ⭐ **40** · 🍴 8 · Last updated: `2026-11-20` · `omarchy plugin add sanjyay/Mirador --enable`
-- **[omarchy-notification-center](https://github.com/jankeesvw/omarchy-notification-center)** : Every notification you were sent, kept and readable again: a notification center for the Omarchy bar
-  - ⭐ **83** · 🍴 36 · Last updated: `2026-11-19` · `omarchy plugin add jankeesvw/omarchy-notification-center --enable`
-- **[i3-workspaces](https://github.com/coquer/i3-workspaces)** : i3bar-style workspace numbers.
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-11-17` · `omarchy plugin add coquer/i3-workspaces --enable`
-- **[omadock](https://github.com/thepathless/omadock)** : Clean, minimal application dock for Omarchy with autohide, multi-window management, and deep customization
-  - ⭐ **56** · 🍴 17 · Last updated: `2026-11-13` · `omarchy plugin add thepathless/omadock --enable`
-- **[omarchy-workspace-navigator](https://github.com/roubilibo/omarchy-workspace-navigator)** : Omarchy plugin.
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-11-11` · `omarchy plugin add roubilibo/omarchy-workspace-navigator --enable`
 - **[omarchy-youtube-music](https://github.com/levyvix/omarchy-youtube-music)** : YouTube Music MPRIS controller for Omarchy
   - ⭐ **8** · 🍴 7 · Last updated: `2026-11-10` · `omarchy plugin add levyvix/omarchy-youtube-music --enable`
 - **[omarchy-philips-hue](https://github.com/sethchev/omarchy-philips-hue)** : Omarchy plugin.
@@ -3886,10 +3872,8 @@
   - ⭐ **3** · 🍴 2 · Last updated: `2026-10-21` · `omarchy plugin add nlboris/omarchy-scratchpad --enable`
 - **[omarchy-windows](https://github.com/jwm3000/omarchy-windows)** : toggle to window mode in omarchy
   - ⭐ **3** · 🍴 1 · Last updated: `2026-10-19` · `omarchy plugin add jwm3000/omarchy-windows --enable`
-- **[omarchy-minimizable-dock](https://github.com/bogdart/omarchy-minimizable-dock)** : Omarchy plugin.
-  - ⭐ **3** · 🍴 2 · Last updated: `2026-10-17` · `omarchy plugin add bogdart/omarchy-minimizable-dock --enable`
 - **[omarchy-key-visualizer](https://github.com/felixzsh/omarchy-key-visualizer)** : Omarchy plugin to see what you type on the screen
-  - ⭐ **15** · 🍴 7 · Last updated: `2026-10-09` · `omarchy plugin add felixzsh/omarchy-key-visualizer --enable`
+  - ⭐ **16** · 🍴 7 · Last updated: `2026-10-09` · `omarchy plugin add felixzsh/omarchy-key-visualizer --enable`
 - **[omarchy-dock](https://github.com/Robindfuller/omarchy-dock)** : A macOS-style dock for the Omarchy shell: auto-hiding, pinned and running apps, live window previews, Desktop Actions, themed tiles, any screen edge.
   - ⭐ **3** · 🍴 3 · Last updated: `2026-09-30` · `omarchy plugin add Robindfuller/omarchy-dock --enable`
 - **[burninc0de.dock](https://github.com/burninc0de/burninc0de.dock)** : A simple dock that respects your space.
@@ -3897,7 +3881,7 @@
 - **[omarchy-pane-manager](https://github.com/momoi-labs/omarchy-pane-manager)** : Omarchy shell plugin for managing tiled panes: drag-the-border resizing, a live drop indicator, border thickness and corners, and one-click layout reset.
   - ⭐ **13** · 🍴 1 · Last updated: `2026-09-23` · `omarchy plugin add momoi-labs/omarchy-pane-manager --enable`
 - **[vimarchy](https://github.com/clickety-clacks/vimarchy)** : Vimium-style window management UI for Omarchy
-  - ⭐ **64** · 🍴 6 · Last updated: `2026-09-21` · `omarchy plugin add clickety-clacks/vimarchy --enable`
+  - ⭐ **65** · 🍴 6 · Last updated: `2026-09-21` · `omarchy plugin add clickety-clacks/vimarchy --enable`
 - **[omarchy-overview-workspaces](https://github.com/iamcheyan/omarchy-overview-workspaces)** : A full-screen Omarchy workspace overview with live window thumbnails, wallpaper-backed cards, dynamic and native ordering, drag-and-drop movement, and keyboard navigation.
   - ⭐ **13** · 🍴 2 · Last updated: `2026-09-20` · `omarchy plugin add iamcheyan/omarchy-overview-workspaces --enable`
 - **[Omate](https://github.com/Palccod/Omate)** : Desktop-mate for Omarchy
@@ -3936,12 +3920,10 @@
   - ⭐ **8** · 🍴 0 · Last updated: `2026-08-28` · `omarchy plugin add silvaio/gamemode-switcher --enable`
 - **[omarchy-hot-corners](https://github.com/sahzudin/omarchy-hot-corners)** : macOS-style hot corners for Omarchy
   - ⭐ **3** · 🍴 0 · Last updated: `2026-08-27` · `omarchy plugin add sahzudin/omarchy-hot-corners --enable`
-- **[omarchy-spotify-wallpaper](https://github.com/emilsall/omarchy-spotify-wallpaper)** : Use current Spotify album art as desktop wallpaper in Omarchy.
-  - ⭐ **4** · 🍴 1 · Last updated: `2026-08-26` · `omarchy plugin add emilsall/omarchy-spotify-wallpaper --enable`
 - **[Omalive](https://github.com/nikbos/Omalive)** : Omarchy plugin.
   - ⭐ **4** · 🍴 0 · Last updated: `2026-08-26` · `omarchy plugin add nikbos/Omalive --enable`
 - **[hyprscroll2d](https://github.com/kirollosatef/hyprscroll2d)** : Verified Omarchy marketplace plugin: an infinite 2D scrolling layout for Hyprland
-  - ⭐ **17** · 🍴 5 · Last updated: `2026-08-24` · `omarchy plugin add kirollosatef/hyprscroll2d --enable`
+  - ⭐ **19** · 🍴 5 · Last updated: `2026-08-24` · `omarchy plugin add kirollosatef/hyprscroll2d --enable`
 - **[omarchy-workspace-switcher](https://github.com/Woogy7/omarchy-workspace-switcher)** : Workspace Switcher for Omarchy: alt-tab through live workspace previews (ribbon or carousel)
   - ⭐ **6** · 🍴 2 · Last updated: `2026-08-23` · `omarchy plugin add Woogy7/omarchy-workspace-switcher --enable`
 - **[omarchy-chess](https://github.com/rodrix2000/omarchy-chess)** : Native offline chess for Omarchy with computer and local two-player modes.
@@ -3962,14 +3944,26 @@
   - ⭐ **3** · 🍴 1 · Last updated: `2026-08-16` · `omarchy plugin add NathanRGagnon/omawhoop --enable`
 
 <details>
-<summary><b>🐣 New & Emerging Desktop (144 plugins · 0–2 ⭐)</b></summary>
+<summary><b>🐣 New & Emerging Desktop (143 plugins · 0–2 ⭐)</b></summary>
 
+- **[peek](https://github.com/brianblakely/peek)** : Peek behind floating Hyprland windows in Omarchy
+  - ⭐ **2** · 🍴 1 · Last updated: `2026-12-05` · `omarchy plugin add brianblakely/peek --enable`
+- **[omahud](https://github.com/brianblakely/omahud)** : A temporary workspace layout HUD for Omarchy.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add brianblakely/omahud --enable`
+- **[nordstart](https://github.com/ekrist1/nordstart)** : Omarchy plugin.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add ekrist1/nordstart --enable`
+- **[omarchy-inappropriate-clippy](https://github.com/CostaFot/omarchy-inappropriate-clippy)** : Clippy as-a-plugin, on the Omarchy bar. He walks, parks between your widgets, and mouths off every few minutes.
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-12-04` · `omarchy plugin add CostaFot/omarchy-inappropriate-clippy --enable`
 - **[omarchy-widget-islands](https://github.com/felixzsh/omarchy-widget-islands)** : native omarchy bar but with edge widget islands!
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-28` · `omarchy plugin add felixzsh/omarchy-widget-islands --enable`
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-04` · `omarchy plugin add felixzsh/omarchy-widget-islands --enable`
+- **[omarchy-workspace-overview](https://github.com/pablopunk/omarchy-workspace-overview)** : Preview your Hyprland workspaces while switching
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-12-03` · `omarchy plugin add pablopunk/omarchy-workspace-overview --enable`
+- **[omarchy-roma-workspaces](https://github.com/SmartALB/omarchy-roma-workspaces)** : Workspace indicators for the Omarchy bar in Roman numerals, with a right-click menu for how many to show.
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-12-02` · `omarchy plugin add SmartALB/omarchy-roma-workspaces --enable`
+- **[wiggle](https://github.com/sanjyay/wiggle)** : Omarchy plugin.
+  - ⭐ **2** · 🍴 4 · Last updated: `2026-11-29` · `omarchy plugin add sanjyay/wiggle --enable`
 - **[omarchy-workscape](https://github.com/calebhat/omarchy-workscape)** : Monitor and workspace management suite for Omarchy + Hyprland: display profiles, window presets, overflow automation.
   - ⭐ **2** · 🍴 3 · Last updated: `2026-11-26` · `omarchy plugin add calebhat/omarchy-workscape --enable`
-- **[omarchy-inappropriate-clippy](https://github.com/CostaFot/omarchy-inappropriate-clippy)** : Clippy as-a-plugin, on the Omarchy bar. He walks, parks between your widgets, and mouths off every few minutes.
-  - ⭐ **1** · 🍴 1 · Last updated: `2026-11-25` · `omarchy plugin add CostaFot/omarchy-inappropriate-clippy --enable`
 - **[omarchy-nightlight-auto](https://github.com/matt-shearing/omarchy-nightlight-auto)** : Sunset Night Light — a blue-light ramp anchored to real local sunset, for the Omarchy bar
   - ⭐ **2** · 🍴 2 · Last updated: `2026-11-22` · `omarchy plugin add matt-shearing/omarchy-nightlight-auto --enable`
 - **[IkeA](https://github.com/ike-kavas/IkeA)** : IkeA — I know every App. An Omarchy shell plugin for switching running windows.
@@ -3992,10 +3986,6 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-14` · `omarchy plugin add nahuelvara/omarchy-windows-menu --enable`
 - **[omarchy-overview](https://github.com/itsmoorgrove/omarchy-overview)** : Workspace overview for Omarchy - live window previews, drag-and-drop window moving, and a bar icon. A Quickshell plugin for Hyprland.
   - ⭐ **2** · 🍴 2 · Last updated: `2026-11-13` · `omarchy plugin add itsmoorgrove/omarchy-overview --enable`
-- **[omarchy-workspace-overview](https://github.com/pablopunk/omarchy-workspace-overview)** : Preview your Hyprland workspaces while switching
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-11-11` · `omarchy plugin add pablopunk/omarchy-workspace-overview --enable`
-- **[omarchy-roma-workspaces](https://github.com/SmartALB/omarchy-roma-workspaces)** : Workspace indicators for the Omarchy bar in Roman numerals, with a right-click menu for how many to show.
-  - ⭐ **1** · 🍴 1 · Last updated: `2026-11-11` · `omarchy plugin add SmartALB/omarchy-roma-workspaces --enable`
 - **[omarchy-tour](https://github.com/mrbraendt/omarchy-tour)** : Interactive desktop tour for Omarchy
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-05` · `omarchy plugin add mrbraendt/omarchy-tour --enable`
 - **[omarchy-bottom-launcher](https://github.com/taisau/omarchy-bottom-launcher)** : Mouse-activated and Alt+Tab rising window switcher and launcher for Omarchy on Hyprland
@@ -4006,8 +3996,6 @@
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-30` · `omarchy plugin add maiosx/min-launcher --enable`
 - **[omarchy-zoom-space](https://github.com/cytracon/omarchy-cytracon-zoom-space)** : Click-to-zoom window overlays with configurable enlargement for Omarchy Quattro and Hyprland
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-30` · `omarchy plugin add cytracon/omarchy-cytracon-zoom-space --enable`
-- **[wiggle](https://github.com/sanjyay/wiggle)** : Omarchy plugin.
-  - ⭐ **2** · 🍴 4 · Last updated: `2026-10-24` · `omarchy plugin add sanjyay/wiggle --enable`
 - **[orbit](https://github.com/rohan-patnaik/orbit)** : Orbit — a three-mode visual window switcher for Omarchy Quattro.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-21` · `omarchy plugin add rohan-patnaik/orbit --enable`
 - **[omarchy-menu-esc-back](https://github.com/devgtv/omarchy-menu-esc-back)** : Omarchy shell plugin: Escape in the Omarchy menu navigates back to the previous submenu instead of closing
@@ -4019,7 +4007,7 @@
 - **[Keyboard-Layout-for-Omarchy](https://github.com/Somnius/Keyboard-Layout-for-Omarchy)** : Omarchy shell plugin: live keyboard layout indicator in the bar — switch layouts, pick any xkb pair, center-or-right placement, Caps LED support.
   - ⭐ **2** · 🍴 1 · Last updated: `2026-10-15` · `omarchy plugin add Somnius/Keyboard-Layout-for-Omarchy --enable`
 - **[controller-launcher](https://github.com/perfektnacht/controller-launcher)** : Hold a controller button for a radial wheel of your game launchers, each opening in its console/gaming mode. An Omarchy shell plugin.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-10-11` · `omarchy plugin add perfektnacht/controller-launcher --enable`
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-10-11` · `omarchy plugin add perfektnacht/controller-launcher --enable`
 - **[dynamic-bar](https://github.com/grechman/dynamic-bar)** : Dynamic-island top bar for Omarchy: coding agents, AI limits, music, system
   - ⭐ **1** · 🍴 1 · Last updated: `2026-10-09` · `omarchy plugin add grechman/dynamic-bar --enable`
 - **[omarchy-desktop-icons](https://github.com/Henri1130/omarchy-desktop-icons)** : Windows-style desktop icons for Omarchy
@@ -4028,8 +4016,6 @@
   - ⭐ **1** · 🍴 1 · Last updated: `2026-10-02` · `omarchy plugin add jgarza9788/scrollmap --enable`
 - **[omarchy-window-ward](https://github.com/r404r/omarchy-window-ward)** : Protect selected Omarchy applications from accidental window closes
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-25` · `omarchy plugin add r404r/omarchy-window-ward --enable`
-- **[nordstart](https://github.com/ekrist1/nordstart)** : Omarchy plugin.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-09-22` · `omarchy plugin add ekrist1/nordstart --enable`
 - **[OmaGoku](https://github.com/BrianBoitano/OmaGoku)** : A Dragon Ball desktop pet for Omarchy. It hatches from an attack pod in your bar, grows up in its own room, roams your screen, and transforms when the machine works hard.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-20` · `omarchy plugin add BrianBoitano/OmaGoku --enable`
 - **[omarchy-capture-overlay](https://github.com/imcmurray/omarchy-capture-overlay)** : Overlay Screenrecord for Omarchy: live 1080p grab, a webcam pip in the file, crop/zoom, fades, and key overlay.
@@ -4088,8 +4074,6 @@
   - ⭐ **1** · 🍴 1 · Last updated: `2026-09-04` · `omarchy plugin add StavWasPlayZ/omarchy-jump-to --enable`
 - **[omarchy-panes](https://github.com/RogerGdot/omarchy-panes)** : Constrain the tiling area of a Hyprland workspace on ultrawide monitors — an Omarchy bar widget
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-04` · `omarchy plugin add RogerGdot/omarchy-panes --enable`
-- **[oma-pad](https://github.com/Kiryuuki/oma-pad)** : App-to-Workspace pinning and boot auto-launch manager with smart app dropdown for Hyprland on Omarchy.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-09-04` · `omarchy plugin add Kiryuuki/oma-pad --enable`
 - **[omarchy-pip-handler](https://github.com/SoftARV/omarchy-pip-handler)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-04` · `omarchy plugin add SoftARV/omarchy-pip-handler --enable`
 - **[omarchy-lan-mouse](https://github.com/mdelgert/omarchy-lan-mouse)** : An Omarchy bar widget for Lan Mouse: install and diagnose the Wayland-friendly LAN keyboard/mouse sharing service, manage its headless daemon, and open its GUI, configuration, and logs.
@@ -4229,7 +4213,7 @@
 - **[Set-your-nightlight](https://github.com/Darksam08/Set-your-nightlight)** : Omarchy plugin to let you set a custom automatic nightlight period that can be manual or based on the sun
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add Darksam08/Set-your-nightlight --enable`
 - **[omarchy-workspace-overview](https://github.com/sirmenef/omarchy-workspace-overview)** : Full-screen workspace overview for Omarchy with live window thumbnails — click to jump, drag to move a workspace between monitors.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-08-18` · `omarchy plugin add sirmenef/omarchy-workspace-overview --enable`
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-08-18` · `omarchy plugin add sirmenef/omarchy-workspace-overview --enable`
 - **[omarchy-encore](https://github.com/fernandomenolli/omarchy-encore)** : Reopen the window you just closed by mistake, in the directory and on the workspace it was on.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-18` · `omarchy plugin add fernandomenolli/omarchy-encore --enable`
 - **[omarchy-window-tree](https://github.com/chagel/omarchy-window-tree)** : Jump to any window from a searchable tree of every monitor, workspace, and window
@@ -4248,33 +4232,29 @@
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-15` · `omarchy plugin add brianblakely/blink --enable`
 - **[omarchy-dual-monitor-workspaces](https://github.com/derluke/omarchy-dual-monitor-workspaces)** : Independent workspace banks, navigation, safe window movement, and per-screen dots for dual-monitor Omarchy
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-14` · `omarchy plugin add derluke/omarchy-dual-monitor-workspaces --enable`
-- **[peek](https://github.com/brianblakely/peek)** : Peek behind floating Hyprland windows in Omarchy
-  - ⭐ **2** · 🍴 1 · Last updated: `2026-08-11` · `omarchy plugin add brianblakely/peek --enable`
-- **[omahud](https://github.com/brianblakely/omahud)** : A temporary workspace layout HUD for Omarchy.
-  - ⭐ **2** · 🍴 0 · Last updated: `2026-08-11` · `omarchy plugin add brianblakely/omahud --enable`
 
 </details>
 
 ### Developer Tools
 
 - **[agent-usage-plus](https://github.com/viganogabriele/agent-usage-plus)** : Omarchy bar widget for AI coding usage, limits, balances, pace, costs and history.
-  - ⭐ **4** · 🍴 7 · Last updated: `2026-11-27` · `omarchy plugin add viganogabriele/agent-usage-plus --enable`
+  - ⭐ **4** · 🍴 7 · Last updated: `2026-12-05` · `omarchy plugin add viganogabriele/agent-usage-plus --enable`
+- **[plugin-control](https://github.com/omarchy-QOL/plugin-control)** : Ctrl+P fuzzy command palette for managing Omarchy plugins.
+  - ⭐ **6** · 🍴 4 · Last updated: `2026-12-02` · `omarchy plugin add omarchy-QOL/plugin-control --enable`
 - **[wg-omarchy](https://github.com/Liran-shternberg/wg-omarchy)** : Minimal plugin for Omarchy distro that manages the WireGuard vpn
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-11-27` · `omarchy plugin add Liran-shternberg/wg-omarchy --enable`
+  - ⭐ **3** · 🍴 1 · Last updated: `2026-12-01` · `omarchy plugin add Liran-shternberg/wg-omarchy --enable`
 - **[portwatch](https://github.com/ZerubbabelT/portwatch)** : Omarchy plugin.
-  - ⭐ **51** · 🍴 5 · Last updated: `2026-11-26` · `omarchy plugin add ZerubbabelT/portwatch --enable`
+  - ⭐ **52** · 🍴 5 · Last updated: `2026-11-26` · `omarchy plugin add ZerubbabelT/portwatch --enable`
 - **[omarchy-github-build-monitor](https://github.com/jankeesvw/omarchy-github-build-monitor)** : Whether the branch you deploy from is green right now, in the Omarchy bar.
-  - ⭐ **9** · 🍴 2 · Last updated: `2026-11-25` · `omarchy plugin add jankeesvw/omarchy-github-build-monitor --enable`
+  - ⭐ **10** · 🍴 2 · Last updated: `2026-11-25` · `omarchy plugin add jankeesvw/omarchy-github-build-monitor --enable`
 - **[omarchy-docker](https://github.com/devgtv/omarchy-docker)** : Omarchy plugin.
   - ⭐ **5** · 🍴 1 · Last updated: `2026-11-25` · `omarchy plugin add devgtv/omarchy-docker --enable`
-- **[plugin-control](https://github.com/omarchy-QOL/plugin-control)** : Ctrl+P fuzzy command palette for managing Omarchy plugins.
-  - ⭐ **6** · 🍴 4 · Last updated: `2026-11-18` · `omarchy plugin add omarchy-QOL/plugin-control --enable`
 - **[omarchy-herdr](https://github.com/jankeesvw/omarchy-herdr)** : Running herdr servers in the Omarchy bar, with every agent inside them, and a click that lands you on the one you picked
-  - ⭐ **62** · 🍴 13 · Last updated: `2026-11-16` · `omarchy plugin add jankeesvw/omarchy-herdr --enable`
+  - ⭐ **63** · 🍴 13 · Last updated: `2026-11-16` · `omarchy plugin add jankeesvw/omarchy-herdr --enable`
 - **[lerd-omarchy-glance](https://github.com/lerd-env/lerd-omarchy-glance)** : Your lerd dashboard at a glance in the Omarchy Quattro bar
   - ⭐ **11** · 🍴 1 · Last updated: `2026-11-13` · `omarchy plugin add lerd-env/lerd-omarchy-glance --enable`
 - **[omarchy-herdr](https://github.com/fabean/omarchy-herdr)** : Omarchy plugin.
-  - ⭐ **12** · 🍴 4 · Last updated: `2026-11-10` · `omarchy plugin add fabean/omarchy-herdr --enable`
+  - ⭐ **12** · 🍴 5 · Last updated: `2026-11-10` · `omarchy plugin add fabean/omarchy-herdr --enable`
 - **[omaports](https://github.com/mich-nduka/omaports)** : Open dev ports on localhost in the Omarchy bar: which project holds which port, what is reachable beyond this machine, and a way to close it.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-11-07` · `omarchy plugin add mich-nduka/omaports --enable`
 - **[opencode-config-manager](https://github.com/oliwier-xiao/opencode-config-manager)** : Saved opencode model profiles, one click from your Omarchy bar. Switch which model every agent runs on, and edit any profile from a searchable list of every model your opencode can reach.
@@ -4282,7 +4262,7 @@
 - **[omarchy-mise-radar](https://github.com/chyld/omarchy-mise-radar)** : Omarchy plugin.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-10-20` · `omarchy plugin add chyld/omarchy-mise-radar --enable`
 - **[omarchy-omcp](https://github.com/btsouth/omarchy-omcp)** : Your Omarchy desktop as an MCP server. Your agent drives it — and you watch it happen.
-  - ⭐ **14** · 🍴 2 · Last updated: `2026-10-16` · `omarchy plugin add btsouth/omarchy-omcp --enable`
+  - ⭐ **13** · 🍴 2 · Last updated: `2026-10-16` · `omarchy plugin add btsouth/omarchy-omcp --enable`
 - **[omarchy-cloudflare](https://github.com/meirdick/omarchy-cloudflare)** : Cloudflare account overview in the Omarchy bar: deploy status, usage, resource drill-down, and dashboard token shortcuts. Runs on your existing wrangler login.
   - ⭐ **6** · 🍴 0 · Last updated: `2026-10-06` · `omarchy plugin add meirdick/omarchy-cloudflare --enable`
 - **[omarchy-antigravity-usage](https://github.com/gokivego/omarchy-antigravity-usage)** : Omarchy plugin.
@@ -4296,9 +4276,9 @@
 - **[Udder](https://github.com/stappmus/Udder)** : See your Herdr agents in the Omarchy bar, get notified when one finishes, and jump straight back to it.
   - ⭐ **4** · 🍴 2 · Last updated: `2026-09-21` · `omarchy plugin add stappmus/Udder --enable`
 - **[omarchy-netneighbours](https://github.com/i12bp8/omarchy-netneighbours)** : Omarchy plugin that allows you to easily inspect who and what is connected to the network you are on.
-  - ⭐ **8** · 🍴 3 · Last updated: `2026-09-17` · `omarchy plugin add i12bp8/omarchy-netneighbours --enable`
+  - ⭐ **9** · 🍴 3 · Last updated: `2026-09-17` · `omarchy plugin add i12bp8/omarchy-netneighbours --enable`
 - **[omarchy-github](https://github.com/robzolkos/omarchy-github)** : A keyboard-friendly GitHub command center for the Omarchy bar
-  - ⭐ **65** · 🍴 20 · Last updated: `2026-09-16` · `omarchy plugin add robzolkos/omarchy-github --enable`
+  - ⭐ **67** · 🍴 20 · Last updated: `2026-09-16` · `omarchy plugin add robzolkos/omarchy-github --enable`
 - **[omakuma](https://github.com/daanlenaerts/omakuma)** : Omarchy plugin.
   - ⭐ **4** · 🍴 1 · Last updated: `2026-09-15` · `omarchy plugin add daanlenaerts/omakuma --enable`
 - **[antigravity-usage](https://github.com/jesseburlamaque/antigravity-usage)** : Google Antigravity usage stats, prompt telemetry, and active session monitor widget for Omarchy
@@ -4310,11 +4290,11 @@
 - **[omarchy-beam-deck](https://github.com/nshkrdotcom/omarchy-beam-deck)** : Host-aware BEAM and OTP control plane for Omarchy Quattro. Observes every local and distributed BEAM VM, manages host scheduler budgets and density, detects process pathologies and mailbox backpressure, visualizes supervision and cluster topology, and provides reversible runtime controls with zero application instrumentation required.
   - ⭐ **4** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add nshkrdotcom/omarchy-beam-deck --enable`
 - **[omarchy-docker](https://github.com/Majkelll/omarchy-docker)** : Omarchy bar plugin: manage Docker containers, watch logs, and see live CPU/RAM per container and in total
-  - ⭐ **5** · 🍴 3 · Last updated: `2026-09-07` · `omarchy plugin add Majkelll/omarchy-docker --enable`
+  - ⭐ **5** · 🍴 4 · Last updated: `2026-09-07` · `omarchy plugin add Majkelll/omarchy-docker --enable`
 - **[omarchy-quick-chat](https://github.com/goktugvatandas/omarchy-quick-chat)** : Keyboard-first quick chat for Omarchy: summon your agent CLIs (Codex, Claude Code, OpenCode, Grok, Cursor, Pi) in a floating window with launchers, history, and markdown replies
   - ⭐ **4** · 🍴 0 · Last updated: `2026-09-06` · `omarchy plugin add goktugvatandas/omarchy-quick-chat --enable`
 - **[vernier](https://github.com/jondkinney/vernier)** : Cross-platform measurement tool written in Rust (macOS, Windows, Linux X11+Wayland)
-  - ⭐ **13** · 🍴 0 · Last updated: `2026-09-05` · `omarchy plugin add jondkinney/vernier --enable`
+  - ⭐ **14** · 🍴 0 · Last updated: `2026-09-05` · `omarchy plugin add jondkinney/vernier --enable`
 - **[omarchy-codex](https://github.com/rookepoole/omarchy-codex)** : OpenAI's graphical Codex desktop app, packaged natively for Omarchy
   - ⭐ **3** · 🍴 0 · Last updated: `2026-09-05` · `omarchy plugin add rookepoole/omarchy-codex --enable`
 - **[omarchy-git-switcher](https://github.com/syntaxboybe/omarchy-git-switcher)** : Omarchy plugin.
@@ -4334,9 +4314,9 @@
 - **[omarchy-ambient-agent](https://github.com/fjalvarezdd/omarchy-ambient-agent)** : Ambient screen-edge glow for Omarchy that reflects what your AI agents are doing
   - ⭐ **4** · 🍴 0 · Last updated: `2026-08-25` · `omarchy plugin add fjalvarezdd/omarchy-ambient-agent --enable`
 - **[omarchy-resume](https://github.com/anagrius/omarchy-resume)** : Telescope-style AI session picker overlay for Omarchy
-  - ⭐ **6** · 🍴 3 · Last updated: `2026-08-24` · `omarchy plugin add anagrius/omarchy-resume --enable`
+  - ⭐ **6** · 🍴 4 · Last updated: `2026-08-24` · `omarchy plugin add anagrius/omarchy-resume --enable`
 - **[omarchy-openvpn](https://github.com/dstankovd/omarchy-openvpn)** : Omarchy plugin.
-  - ⭐ **5** · 🍴 8 · Last updated: `2026-08-24` · `omarchy plugin add dstankovd/omarchy-openvpn --enable`
+  - ⭐ **5** · 🍴 9 · Last updated: `2026-08-24` · `omarchy plugin add dstankovd/omarchy-openvpn --enable`
 - **[omarchy-grok-usage](https://github.com/dougfour/omarchy-grok-usage)** : Adds Grok Build usage to Omarchy's built-in AI agents bar panel
   - ⭐ **3** · 🍴 4 · Last updated: `2026-08-24` · `omarchy plugin add dougfour/omarchy-grok-usage --enable`
 - **[omarchy-microsandbox](https://github.com/ya-luotao/omarchy-microsandbox)** : Omarchy shell plugin for managing microsandbox microVMs from the bar
@@ -4346,29 +4326,33 @@
 - **[omarchy-opencode-usage](https://github.com/markbus-ai/omarchy-opencode-usage)** : Omarchy Quattro bar widget: OpenCode token usage by day and by model from the local OpenCode database
   - ⭐ **3** · 🍴 1 · Last updated: `2026-08-19` · `omarchy plugin add markbus-ai/omarchy-opencode-usage --enable`
 - **[omarchy-dev-git](https://github.com/ariadev/omarchy-dev-git)** : Omarchy plugin.
-  - ⭐ **7** · 🍴 6 · Last updated: `2026-08-18` · `omarchy plugin add ariadev/omarchy-dev-git --enable`
+  - ⭐ **8** · 🍴 6 · Last updated: `2026-08-18` · `omarchy plugin add ariadev/omarchy-dev-git --enable`
 - **[omarchy-vercel](https://github.com/wesleycole/omarchy-vercel)** : Vercel projects and deployment monitoring for the Omarchy bar
   - ⭐ **3** · 🍴 1 · Last updated: `2026-08-17` · `omarchy plugin add wesleycole/omarchy-vercel --enable`
 - **[omarchy-plugin-opencode-go](https://github.com/M4Marvin/omarchy-plugin-opencode-go)** : OpenCode Go usage bar widget for Omarchy — live usage, limits, and token history
   - ⭐ **8** · 🍴 6 · Last updated: `2026-08-14` · `omarchy plugin add M4Marvin/omarchy-plugin-opencode-go --enable`
 
 <details>
-<summary><b>🐣 New & Emerging Developer Tools (141 plugins · 0–2 ⭐)</b></summary>
+<summary><b>🐣 New & Emerging Developer Tools (140 plugins · 0–2 ⭐)</b></summary>
 
+- **[Omarchy-Shop](https://github.com/ronald2wing/Omarchy-Shop)** : Omarchy plugin.
+  - ⭐ **1** · 🍴 1 · Last updated: `2026-12-05` · `omarchy plugin add ronald2wing/Omarchy-Shop --enable`
+- **[omarchy-localhost](https://github.com/EmilsValdmanis/omarchy-localhost)** : Local dev servers in the Omarchy bar, with LAN detection and instant phone-ready QR codes.
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add EmilsValdmanis/omarchy-localhost --enable`
+- **[omarchy-gitlab-ci](https://github.com/edgarsilva/omarchy-gitlab-ci)** : Omarchy bar widget for GitLab CI: shows the pipelines you triggered or own, and notifies when one finishes.
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-03` · `omarchy plugin add edgarsilva/omarchy-gitlab-ci --enable`
+- **[omarchy-opencode-launcher](https://github.com/SmartALB/omarchy-opencode-launcher)** : Open opencode in a project directory, with the model chosen before it starts. The model travels as a flag; your opencode.json is never written to.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-02` · `omarchy plugin add SmartALB/omarchy-opencode-launcher --enable`
 - **[analytics-omarchy](https://github.com/Liran-shternberg/analytics-omarchy)** : Omarchy plugin.
   - ⭐ **2** · 🍴 2 · Last updated: `2026-11-27` · `omarchy plugin add Liran-shternberg/analytics-omarchy --enable`
-- **[omarchy-localhost](https://github.com/EmilsValdmanis/omarchy-localhost)** : Local dev servers in the Omarchy bar, with LAN detection and instant phone-ready QR codes.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-25` · `omarchy plugin add EmilsValdmanis/omarchy-localhost --enable`
+- **[omarchy-remnic](https://github.com/joshuaswarren/omarchy-remnic)** : Your AI agents' memory in the Omarchy bar: recall search, recent captures, morning briefing, and a live capture chip. Works instantly in demo mode.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add joshuaswarren/omarchy-remnic --enable`
+- **[omarchy-fleet-shepherd](https://github.com/joshuaswarren/omarchy-fleet-shepherd)** : Read-only Herdr agent operations and OMP usage telemetry across an Omarchy connector fleet
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add joshuaswarren/omarchy-fleet-shepherd --enable`
 - **[gitarchy](https://github.com/miseriae/gitarchy)** : Omarchy plugin.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add miseriae/gitarchy --enable`
-- **[omarchy-remnic](https://github.com/joshuaswarren/omarchy-remnic)** : Your AI agents' memory in the Omarchy bar: recall search, recent captures, morning briefing, and a live capture chip. Works instantly in demo mode.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add joshuaswarren/omarchy-remnic --enable`
-- **[omarchy-fleet-shepherd](https://github.com/joshuaswarren/omarchy-fleet-shepherd)** : Read-only Herdr agent operations and OMP usage telemetry across an Omarchy connector fleet
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add joshuaswarren/omarchy-fleet-shepherd --enable`
 - **[omarchy-shiplog](https://github.com/joshuaswarren/omarchy-shiplog)** : A captain's log of what you shipped today, in the Omarchy bar. Spec phase.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add joshuaswarren/omarchy-shiplog --enable`
-- **[Omarchy-Shop](https://github.com/ronald2wing/Omarchy-Shop)** : Omarchy plugin.
-  - ⭐ **1** · 🍴 1 · Last updated: `2026-11-19` · `omarchy plugin add ronald2wing/Omarchy-Shop --enable`
 - **[omarchy-foundry-entry](https://github.com/jeremylongshore/omarchy-foundry-entry)** : Foundry turns an ID, name, and 500-character pitch into a proof-ready Omarchy bar-widget draft with matched manifest copy, a unique SVG banner, offline tests, CI, security gates, and install docs. It never installs, commits, pushes, publishes, calls AI, or uses the network.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-16` · `omarchy plugin add jeremylongshore/omarchy-foundry-entry --enable`
 - **[omarchy-docket-entry](https://github.com/jeremylongshore/omarchy-docket-entry)** : Docket turns GitHub pull requests into an obligation queue: reviews waiting on you, your blocked work, and branches ready to merge, oldest first. A review clock marks overdue rows; dismissed items return when the PR changes. One bounded GraphQL poll; credentials remain local.
@@ -4379,8 +4363,6 @@
   - ⭐ **2** · 🍴 1 · Last updated: `2026-11-10` · `omarchy plugin add HalmyLyseas/omarchy-github-status --enable`
 - **[omarchy-port-manager](https://github.com/AdemBenAbdallah/omarchy-port-manager)** : Every port listening on this machine, named by the project that holds it. An Omarchy bar widget with a keyboard-first panel to open, copy, or stop it.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-07` · `omarchy plugin add AdemBenAbdallah/omarchy-port-manager --enable`
-- **[omarchy-gitlab-ci](https://github.com/edgarsilva/omarchy-gitlab-ci)** : Omarchy bar widget for GitLab CI: shows the pipelines you triggered or own, and notifies when one finishes.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-11-06` · `omarchy plugin add edgarsilva/omarchy-gitlab-ci --enable`
 - **[omarchy-jira](https://github.com/tmn73/omarchy-jira)** : Your Jira work in the Omarchy bar: assigned tickets, sprint progress, and search across your whole site.
   - ⭐ **2** · 🍴 1 · Last updated: `2026-11-04` · `omarchy plugin add tmn73/omarchy-jira --enable`
 - **[omarchy-tilix](https://github.com/cytracon/omarchy-cytracon-bar-tilix)** : Bar plugin for Cytracon Tilix — tiling terminal; installs Tilix if missing
@@ -4395,12 +4377,8 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-17` · `omarchy plugin add ianswope/omarchy-deploys --enable`
 - **[omarchy-pipelines](https://github.com/alexandre-vl/omarchy-pipelines)** : Track GitHub Actions across your projects from the Omarchy bar. Rust helper, conditional requests, theme-aware status badge.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-16` · `omarchy plugin add alexandre-vl/omarchy-pipelines --enable`
-- **[omarchy-opencode-launcher](https://github.com/SmartALB/omarchy-opencode-launcher)** : Open opencode in a project directory, with the model chosen before it starts. The model travels as a flag; your opencode.json is never written to.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-10-16` · `omarchy plugin add SmartALB/omarchy-opencode-launcher --enable`
 - **[omarchy-reload](https://github.com/remigius-labs/omarchy-reload)** : Omarchy plugin.
   - ⭐ **0** · 🍴 1 · Last updated: `2026-10-15` · `omarchy plugin add remigius-labs/omarchy-reload --enable`
-- **[signal](https://github.com/btsouth/signal)** : Native Sentry incident inbox for Omarchy—regressions, alerts, search, and issue actions from the bar.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-10-09` · `omarchy plugin add btsouth/signal --enable`
 - **[omarci](https://github.com/matiacone/omarci)** : Local CI jobs in the Omarchy bar
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-07` · `omarchy plugin add matiacone/omarci --enable`
 - **[agent-folder-picker-for-omarchy](https://github.com/Alront/agent-folder-picker-for-omarchy)** : Choose a folder and launch the default Omarchy coding agent
@@ -4455,10 +4433,10 @@
   - ⭐ **1** · 🍴 1 · Last updated: `2026-09-07` · `omarchy plugin add parker-brown-family/omarchy-crook --enable`
 - **[omarchy-repo-watcher](https://github.com/whelanh/omarchy-repo-watcher)** : Omarchy plugin.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-07` · `omarchy plugin add whelanh/omarchy-repo-watcher --enable`
+- **[omarchy-zsh-alias-manager](https://github.com/r3mcos3/omarchy-zsh-alias-manager)** : Omarchy shell plugin: view, add, edit, and delete your zsh aliases from a bar panel. A zsh port of leoom's omarchy-alias-manager.
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-09-06` · `omarchy plugin add r3mcos3/omarchy-zsh-alias-manager --enable`
 - **[omaherd](https://github.com/salemsayed/omaherd)** : Your coding agents, in the Omarchy bar: who needs you, what each HerdR agent is doing, local and remote.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-06` · `omarchy plugin add salemsayed/omaherd --enable`
-- **[omarchy-zsh-alias-manager](https://github.com/r3mcos3/omarchy-zsh-alias-manager)** : Omarchy shell plugin: view, add, edit, and delete your zsh aliases from a bar panel. A zsh port of leoom's omarchy-alias-manager.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-09-06` · `omarchy plugin add r3mcos3/omarchy-zsh-alias-manager --enable`
 - **[deepspend-omarchy-plugin](https://github.com/Shirak-Semonian/deepspend-omarchy-plugin)** : Live DeepSeek API balance & cost monitor for the Omarchy shell bar: current balance and API availability at a glance, quiet configurable low-balance alerts — straight from DeepSeek's own API.
   - ⭐ **0** · 🍴 1 · Last updated: `2026-09-06` · `omarchy plugin add Shirak-Semonian/deepspend-omarchy-plugin --enable`
 - **[nvag-omarchy-plugin](https://github.com/Shirak-Semonian/nvag-omarchy-plugin)** : Omarchy shell plugin: Nvag launcher bar-widget with running indicator and panel
@@ -4587,10 +4565,10 @@
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-22` · `omarchy plugin add fabiopauli/omarchy-omaharness-plugin --enable`
 - **[fukumei](https://github.com/RegionallyFamous/fukumei)** : Fukumei runs one trusted local project task in Omarchy, lets you keep working elsewhere, then returns you to its originating workspace and exact log.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-22` · `omarchy plugin add RegionallyFamous/fukumei --enable`
+- **[omarchy-simfarm](https://github.com/ryuhzk/omarchy-simfarm)** : Watch and drive iOS, Android and WeChat simulators from the Omarchy bar.
+  - ⭐ **2** · 🍴 1 · Last updated: `2026-08-21` · `omarchy plugin add ryuhzk/omarchy-simfarm --enable`
 - **[omaprune](https://github.com/oorestisime/omaprune)** : An Omarchy bar plugin for finding and safely pruning forgotten Git worktrees
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add oorestisime/omaprune --enable`
-- **[omarchy-simfarm](https://github.com/ryuhzk/omarchy-simfarm)** : Watch and drive iOS, Android and WeChat simulators from the Omarchy bar.
-  - ⭐ **1** · 🍴 1 · Last updated: `2026-08-21` · `omarchy plugin add ryuhzk/omarchy-simfarm --enable`
 - **[omiru](https://github.com/ussego/omiru)** : Icon picker for Omarchy: search and copy icons to the clipboard.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add ussego/omiru --enable`
 - **[omarchy-secret-canary](https://github.com/ccdwyer/omarchy-secret-canary)** : Screams when AWS keys, tokens, or private keys escape into your clipboard or staged git diffs. An Omarchy plugin.
@@ -4642,48 +4620,54 @@
 
 ### Appearance
 
+- **[Motion-Wallpaper-Omarchy](https://github.com/28allday/Motion-Wallpaper-Omarchy)** : Animated video wallpapers for Omarchy 4 - native omarchy-shell plugin with a different clip per monitor, cross-fades and auto-pause on fullscreen
+  - ⭐ **33** · 🍴 4 · Last updated: `2026-12-06` · `omarchy plugin add 28allday/Motion-Wallpaper-Omarchy --enable`
+- **[omarchy-background-display](https://github.com/fchtngr/omarchy-background-display)** : Flexible background display options for Omarchy
+  - ⭐ **3** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add fchtngr/omarchy-background-display --enable`
+- **[omaland](https://github.com/bobby-nicholas/omaland)** : A GUI for the visual half of Hyprland's look and feel — an Omarchy shell plugin with live preview
+  - ⭐ **61** · 🍴 6 · Last updated: `2026-12-05` · `omarchy plugin add bobby-nicholas/omaland --enable`
+- **[omagen](https://github.com/prettyletto/omagen)** : Generate, preview, and safely apply cohesive Omarchy themes from any wallpaper, with optional desktop and bar customization.
+  - ⭐ **56** · 🍴 5 · Last updated: `2026-12-05` · `omarchy plugin add prettyletto/omagen --enable`
+- **[omarchy-plugin-lock-plus](https://github.com/Rockeyxx/omarchy-plugin-lock-plus)** : Omarchy lock screen with a live clock, date, and shutdown/reboot buttons. Built on Omarchy's stock lock plugin — password and fingerprint PAM flows unchanged.
+  - ⭐ **5** · 🍴 2 · Last updated: `2026-12-05` · `omarchy plugin add Rockeyxx/omarchy-plugin-lock-plus --enable`
+- **[Omarchy-Islands-Bar](https://github.com/raavail-lasso/Omarchy-Islands-Bar)** : A styling layer over the Omarchy bar: every widget floats as its own rounded island on the wallpaper, themed automatically from the active theme.
+  - ⭐ **3** · 🍴 0 · Last updated: `2026-12-05` · `omarchy plugin add raavail-lasso/Omarchy-Islands-Bar --enable`
+- **[omarchy-lock-explorer](https://github.com/SirJul1337/omarchy-lock-explorer)** : Lock screen designs for Omarchy with a picker to preview and switch between them
+  - ⭐ **278** · 🍴 41 · Last updated: `2026-12-04` · `omarchy plugin add SirJul1337/omarchy-lock-explorer --enable`
+- **[omarchy-pocket](https://github.com/jrmmhm/omarchy-pocket)** : Hide the bar widgets you rarely use behind one mark and reveal them on hover — a drawer that declutters a crowded bar. Drag a widget onto the mark to tuck it away, drag it back past it to take it out. Call it folding, grouping, collapse or overflow. Nothing moves: the hidden icons keep their own bar slots and settings, and stay enabled.
+  - ⭐ **22** · 🍴 1 · Last updated: `2026-12-04` · `omarchy plugin add jrmmhm/omarchy-pocket --enable`
+- **[omarchy-fcitx5-theme](https://github.com/gmaxxxie/omarchy-fcitx5-theme)** : fcitx5 candidate box automatically follows the Omarchy theme — theme-set hook extension
+  - ⭐ **5** · 🍴 4 · Last updated: `2026-12-02` · `omarchy plugin add gmaxxxie/omarchy-fcitx5-theme --enable`
+- **[omarchy-hyprsunset](https://github.com/marioxabel/omarchy-hyprsunset)** : Omarchy bar widget to toggle hyprsunset and set the screen color temperature.
+  - ⭐ **3** · 🍴 1 · Last updated: `2026-12-02` · `omarchy plugin add marioxabel/omarchy-hyprsunset --enable`
+- **[omarchy-fresh-wallpaper](https://github.com/orienw/omarchy-fresh-wallpaper)** : A minimal Omarchy plugin for rotating high-resolution daily wallpapers.
+  - ⭐ **3** · 🍴 0 · Last updated: `2026-12-02` · `omarchy plugin add orienw/omarchy-fresh-wallpaper --enable`
+- **[dizziee.auto-wallpaper](https://github.com/JJDizz1L/dizziee.auto-wallpaper)** : Automatically switch between local theme's wallpapers on Omarchy.
+  - ⭐ **10** · 🍴 6 · Last updated: `2026-12-01` · `omarchy plugin add JJDizz1L/dizziee.auto-wallpaper --enable`
 - **[omarchy-themebook](https://github.com/calebhat/omarchy-themebook)** : ThemeBook — Omarchy installed-theme catalog with favorites and folders
   - ⭐ **5** · 🍴 1 · Last updated: `2026-11-26` · `omarchy plugin add calebhat/omarchy-themebook --enable`
 - **[primo.global-menu](https://github.com/PrimoGameStudio/primo.global-menu)** : Omarchy plugin.
   - ⭐ **8** · 🍴 1 · Last updated: `2026-11-24` · `omarchy plugin add PrimoGameStudio/primo.global-menu --enable`
 - **[omarchy-dock](https://github.com/ifubaraboye/omarchy-dock)** : macOS inspired Dock for Linux Omarchy
-  - ⭐ **19** · 🍴 16 · Last updated: `2026-11-23` · `omarchy plugin add ifubaraboye/omarchy-dock --enable`
+  - ⭐ **20** · 🍴 16 · Last updated: `2026-11-23` · `omarchy plugin add ifubaraboye/omarchy-dock --enable`
 - **[live-wallpaper](https://github.com/yesheytenzin/live-wallpaper)** : Omarchy shell plugin: live video wallpapers alongside static images in the background picker
   - ⭐ **19** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add yesheytenzin/live-wallpaper --enable`
 - **[omarchy-theme-forge](https://github.com/kairos-tech-oh/omarchy-theme-forge)** : Design an Omarchy theme in a real tiled window, with a live mock-desktop preview, a contrast-solved palette roller, and palette extraction from a wallpaper.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add kairos-tech-oh/omarchy-theme-forge --enable`
 - **[omarchy-window-close-buttons](https://github.com/axelfontaine/omarchy-window-close-buttons)** : Omarchy shell plugin: hover a window's corner to reveal a theme-colored close button
   - ⭐ **6** · 🍴 0 · Last updated: `2026-11-22` · `omarchy plugin add axelfontaine/omarchy-window-close-buttons --enable`
-- **[omarchy-lock-explorer](https://github.com/SirJul1337/omarchy-lock-explorer)** : Lock screen designs for Omarchy with a picker to preview and switch between them
-  - ⭐ **267** · 🍴 40 · Last updated: `2026-11-21` · `omarchy plugin add SirJul1337/omarchy-lock-explorer --enable`
 - **[wallpaper-omarchy-manager](https://github.com/guiestrela/wallpaper-omarchy-manager)** : Omarchy plugin.
-  - ⭐ **4** · 🍴 1 · Last updated: `2026-11-21` · `omarchy plugin add guiestrela/wallpaper-omarchy-manager --enable`
-- **[dizziee.auto-wallpaper](https://github.com/JJDizz1L/dizziee.auto-wallpaper)** : Automatically switch between local theme's wallpapers on Omarchy.
-  - ⭐ **10** · 🍴 6 · Last updated: `2026-11-20` · `omarchy plugin add JJDizz1L/dizziee.auto-wallpaper --enable`
-- **[omarchy-hyprsunset](https://github.com/marioxabel/omarchy-hyprsunset)** : Omarchy bar widget to toggle hyprsunset and set the screen color temperature.
-  - ⭐ **3** · 🍴 1 · Last updated: `2026-11-20` · `omarchy plugin add marioxabel/omarchy-hyprsunset --enable`
-- **[omarchy-fresh-wallpaper](https://github.com/orienw/omarchy-fresh-wallpaper)** : A minimal Omarchy plugin for rotating high-resolution daily wallpapers.
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-11-19` · `omarchy plugin add orienw/omarchy-fresh-wallpaper --enable`
-- **[omarchy-pocket](https://github.com/jrmmhm/omarchy-pocket)** : Hide the bar widgets you rarely use behind one mark and reveal them on hover — a drawer that declutters a crowded bar. Drag a widget onto the mark to tuck it away, drag it back past it to take it out. Call it folding, grouping, collapse or overflow. Nothing moves: the hidden icons keep their own bar slots and settings, and stay enabled.
-  - ⭐ **22** · 🍴 1 · Last updated: `2026-11-15` · `omarchy plugin add jrmmhm/omarchy-pocket --enable`
-- **[omarchy-background-display](https://github.com/fchtngr/omarchy-background-display)** : Flexible background display options for Omarchy
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-11-10` · `omarchy plugin add fchtngr/omarchy-background-display --enable`
+  - ⭐ **4** · 🍴 2 · Last updated: `2026-11-21` · `omarchy plugin add guiestrela/wallpaper-omarchy-manager --enable`
 - **[omarchy-theme-manager](https://github.com/mtolhuys/omarchy-theme-manager)** : Browse, install, and remove Omarchy themes from the native full-screen theme switcher.
   - ⭐ **6** · 🍴 6 · Last updated: `2026-11-09` · `omarchy plugin add mtolhuys/omarchy-theme-manager --enable`
-- **[Omarchy-Islands-Bar](https://github.com/raavail-lasso/Omarchy-Islands-Bar)** : A styling layer over the Omarchy bar: every widget floats as its own rounded island on the wallpaper, themed automatically from the active theme.
-  - ⭐ **3** · 🍴 0 · Last updated: `2026-11-09` · `omarchy plugin add raavail-lasso/Omarchy-Islands-Bar --enable`
-- **[omaland](https://github.com/bobby-nicholas/omaland)** : A GUI for the visual half of Hyprland's look and feel — an Omarchy shell plugin with live preview
-  - ⭐ **59** · 🍴 6 · Last updated: `2026-11-07` · `omarchy plugin add bobby-nicholas/omaland --enable`
-- **[omarchy-plugin-lock-plus](https://github.com/Rockeyxx/omarchy-plugin-lock-plus)** : Omarchy lock screen with a live clock, date, and shutdown/reboot buttons. Built on Omarchy's stock lock plugin — password and fingerprint PAM flows unchanged.
-  - ⭐ **5** · 🍴 2 · Last updated: `2026-11-07` · `omarchy plugin add Rockeyxx/omarchy-plugin-lock-plus --enable`
 - **[omarchy-workspaces-per-monitor](https://github.com/ragnacron/omarchy-workspaces-per-monitor)** : An Omarchy bar widget that shows only the workspaces belonging to the monitor each bar is on.
   - ⭐ **4** · 🍴 0 · Last updated: `2026-11-06` · `omarchy plugin add ragnacron/omarchy-workspaces-per-monitor --enable`
 - **[omarchy-overview](https://github.com/AyushKr2003/omarchy-overview)** : Workspace overview with live window previews for omarchy shell.
-  - ⭐ **9** · 🍴 4 · Last updated: `2026-10-31` · `omarchy plugin add AyushKr2003/omarchy-overview --enable`
-- **[omagen](https://github.com/prettyletto/omagen)** : Generate, preview, and safely apply cohesive Omarchy themes from any wallpaper, with optional desktop and bar customization.
-  - ⭐ **54** · 🍴 5 · Last updated: `2026-10-28` · `omarchy plugin add prettyletto/omagen --enable`
+  - ⭐ **9** · 🍴 5 · Last updated: `2026-10-31` · `omarchy plugin add AyushKr2003/omarchy-overview --enable`
+- **[omarchy-bar-autohide](https://github.com/ericvrp/omarchy-bar-autohide)** : Event-driven auto-hide plugin for the Omarchy bar
+  - ⭐ **3** · 🍴 4 · Last updated: `2026-10-31` · `omarchy plugin add ericvrp/omarchy-bar-autohide --enable`
 - **[omarchy-floating-bar](https://github.com/Charlieras262/omarchy-floating-bar)** : Omarchy bar plugin: floats above the desktop with rounded corners, gap auto-matched to Hyprland
-  - ⭐ **4** · 🍴 1 · Last updated: `2026-10-19` · `omarchy plugin add Charlieras262/omarchy-floating-bar --enable`
+  - ⭐ **5** · 🍴 1 · Last updated: `2026-10-19` · `omarchy plugin add Charlieras262/omarchy-floating-bar --enable`
 - **[wallarchy](https://github.com/perminder-klair/wallarchy)** : Browse Wallhaven by category or tag, set any wallpaper as your Omarchy background, and rotate on a timer.
   - ⭐ **4** · 🍴 1 · Last updated: `2026-10-18` · `omarchy plugin add perminder-klair/wallarchy --enable`
 - **[omarchy-theme-rotate](https://github.com/ninepointlabs/omarchy-theme-rotate)** : Omarchy bar widget to randomize your theme on demand or auto-rotate it on a schedule
@@ -4698,14 +4682,10 @@
   - ⭐ **6** · 🍴 2 · Last updated: `2026-10-13` · `omarchy plugin add ivanskodje/omarchy-animated-backgrounds --enable`
 - **[nova-lock](https://github.com/dkgamer02ai/nova-lock)** : Omarchy Quickshell lock screen: split two-tone clock, profile picture, pill password field. Theme-aware.
   - ⭐ **5** · 🍴 2 · Last updated: `2026-10-13` · `omarchy plugin add dkgamer02ai/nova-lock --enable`
-- **[omarchy-fcitx5-theme](https://github.com/gmaxxxie/omarchy-fcitx5-theme)** : fcitx5 candidate box automatically follows the Omarchy theme — theme-set hook extension
-  - ⭐ **5** · 🍴 4 · Last updated: `2026-10-05` · `omarchy plugin add gmaxxxie/omarchy-fcitx5-theme --enable`
 - **[glassbar](https://github.com/guiestrela/glassbar)** : Omarchy plugin.
   - ⭐ **4** · 🍴 0 · Last updated: `2026-10-04` · `omarchy plugin add guiestrela/glassbar --enable`
 - **[omadrop](https://github.com/lucascnunes/omadrop)** : A floating dropzone for Omarchy
   - ⭐ **3** · 🍴 1 · Last updated: `2026-09-26` · `omarchy plugin add lucascnunes/omadrop --enable`
-- **[Motion-Wallpaper-Omarchy](https://github.com/28allday/Motion-Wallpaper-Omarchy)** : Animated video wallpapers for Omarchy 4 - native omarchy-shell plugin with a different clip per monitor, cross-fades and auto-pause on fullscreen
-  - ⭐ **33** · 🍴 4 · Last updated: `2026-09-19` · `omarchy plugin add 28allday/Motion-Wallpaper-Omarchy --enable`
 - **[displaywright-shell-plugin](https://github.com/BlackKingBarOrg/displaywright-shell-plugin)** : Omarchy shell plugin: a different wallpaper on each display, with every fit mode Windows has
   - ⭐ **4** · 🍴 3 · Last updated: `2026-09-18` · `omarchy plugin add BlackKingBarOrg/displaywright-shell-plugin --enable`
 - **[omarchy-island-bar](https://github.com/mscurtescu/omarchy-island-bar)** : Omarchy bar with three rounded islands (left, center, right) on a transparent strip
@@ -4729,15 +4709,15 @@
 - **[omarchy-custom-bar](https://github.com/josejaguirre/omarchy-custom-bar)** : Omarchy plugin.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-09-06` · `omarchy plugin add josejaguirre/omarchy-custom-bar --enable`
 - **[Omarchy-Voxtype-OSD](https://github.com/Blizl/Omarchy-Voxtype-OSD)** : A modern UI for Voxtype, built with the Omarchy Quattro plugin ecosystem
-  - ⭐ **15** · 🍴 2 · Last updated: `2026-09-02` · `omarchy plugin add Blizl/Omarchy-Voxtype-OSD --enable`
+  - ⭐ **14** · 🍴 2 · Last updated: `2026-09-02` · `omarchy plugin add Blizl/Omarchy-Voxtype-OSD --enable`
 - **[omacord](https://github.com/ASwenia/omacord)** : A Vencord theme that follows your Omarchy desktop theme. Recolours Discord live on every theme change, no client patching and no restart. Works with Vesktop and Vencord.
-  - ⭐ **5** · 🍴 3 · Last updated: `2026-08-31` · `omarchy plugin add ASwenia/omacord --enable`
+  - ⭐ **6** · 🍴 3 · Last updated: `2026-08-31` · `omarchy plugin add ASwenia/omacord --enable`
 - **[omarchy-ink-mode](https://github.com/bradjinks/omarchy-ink-mode)** : Omarchy bar widget: cycle Normal, Color Ink, and Ink compositor screen filters
   - ⭐ **3** · 🍴 0 · Last updated: `2026-08-31` · `omarchy plugin add bradjinks/omarchy-ink-mode --enable`
 - **[om-custom-font](https://github.com/WhiskeyTuesday/om-custom-font)** : Easily set a custom font in omarchy
   - ⭐ **3** · 🍴 0 · Last updated: `2026-08-29` · `omarchy plugin add WhiskeyTuesday/om-custom-font --enable`
 - **[Omarchy-music-flow](https://github.com/Clifford-Baidoo/Omarchy-music-flow)** : Omarchy plugin.
-  - ⭐ **8** · 🍴 8 · Last updated: `2026-08-28` · `omarchy plugin add Clifford-Baidoo/Omarchy-music-flow --enable`
+  - ⭐ **8** · 🍴 9 · Last updated: `2026-08-28` · `omarchy plugin add Clifford-Baidoo/Omarchy-music-flow --enable`
 - **[Pillbar](https://github.com/fillmefab4/Pillbar)** : Omarchy shell bar that renders every widget and plugin widget as a rounded pill on a fully transparent strip
   - ⭐ **3** · 🍴 1 · Last updated: `2026-08-27` · `omarchy plugin add fillmefab4/Pillbar --enable`
 - **[omarchy-icons](https://github.com/rosakodu/omarchy-icons)** : Omarchy plugin.
@@ -4747,7 +4727,7 @@
 - **[desktop-ambience](https://github.com/OldJobobo/desktop-ambience)** : Animated desktop ambience effects for Omarchy Shell
   - ⭐ **12** · 🍴 1 · Last updated: `2026-08-24` · `omarchy plugin add OldJobobo/desktop-ambience --enable`
 - **[omarchy-themes](https://github.com/gotar/omarchy-themes)** : Omarchy plugin.
-  - ⭐ **9** · 🍴 3 · Last updated: `2026-08-24` · `omarchy plugin add gotar/omarchy-themes --enable`
+  - ⭐ **9** · 🍴 4 · Last updated: `2026-08-24` · `omarchy plugin add gotar/omarchy-themes --enable`
 - **[omarchyweathereffects](https://github.com/ogarza/omarchyweathereffects)** : Post processing weather effects for Omarchy
   - ⭐ **4** · 🍴 0 · Last updated: `2026-08-24` · `omarchy plugin add ogarza/omarchyweathereffects --enable`
 - **[Grayscale-omarchy-plugin](https://github.com/archisman-panigrahi/Grayscale-omarchy-plugin)** : Omarchy plugin.
@@ -4757,7 +4737,7 @@
 - **[bg-pasticcio](https://github.com/WinCisky/bg-pasticcio)** : Omarchy shell plugin that changes your desktop background on a timer, pulling images from a JSON endpoint.
   - ⭐ **3** · 🍴 0 · Last updated: `2026-08-22` · `omarchy plugin add WinCisky/bg-pasticcio --enable`
 - **[Omarchy-lock-style](https://github.com/MrDemonc/Omarchy-lock-style)** : Lock Style is a customization engine and bar widget for the Omarchy lock screen based on Quickshell. It provides an interactive real-time preview, deep visual customization (LockView), automatic backup of the stock lock screen, custom lock wallpapers with blur control, and one-click factory restoration.
-  - ⭐ **4** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add MrDemonc/Omarchy-lock-style --enable`
+  - ⭐ **5** · 🍴 0 · Last updated: `2026-08-21` · `omarchy plugin add MrDemonc/Omarchy-lock-style --enable`
 - **[omarchy-display-scanlines](https://github.com/TyRichards/omarchy-display-scanlines)** : Resolution-aware CRT scanline presets for Omarchy's Display panel
   - ⭐ **13** · 🍴 0 · Last updated: `2026-08-20` · `omarchy plugin add TyRichards/omarchy-display-scanlines --enable`
 - **[omarchy-navbar-cat](https://github.com/yeehahboogie/omarchy-navbar-cat)** : A cat that walks along your Omarchy bar, reacts to what you're doing, and can be petted
@@ -4773,29 +4753,43 @@
 - **[omaled](https://github.com/brianblakely/omaled)** : Dim the Omarchy bar when it is not in use
   - ⭐ **3** · 🍴 2 · Last updated: `2026-08-11` · `omarchy plugin add brianblakely/omaled --enable`
 - **[omarchy-wallpaper-engine](https://github.com/dkgamer02ai/omarchy-wallpaper-engine)** : Simple Integration of Omarchy with official Wallpaper Engine.
-  - ⭐ **13** · 🍴 2 · Last updated: `2026-08-03` · `omarchy plugin add dkgamer02ai/omarchy-wallpaper-engine --enable`
+  - ⭐ **13** · 🍴 3 · Last updated: `2026-08-03` · `omarchy plugin add dkgamer02ai/omarchy-wallpaper-engine --enable`
 - **[shell-settings](https://github.com/AyushKr2003/shell-settings)** : Omarchy plugin.
   - ⭐ **6** · 🍴 1 · Last updated: `2026-08-02` · `omarchy plugin add AyushKr2003/shell-settings --enable`
 - **[oma-cursor-style](https://github.com/taxin-404/oma-cursor-style)** : Omarchy plugin.
   - ⭐ **4** · 🍴 0 · Last updated: `2026-08-02` · `omarchy plugin add taxin-404/oma-cursor-style --enable`
 
 <details>
-<summary><b>🐣 New & Emerging Appearance (114 plugins · 0–2 ⭐)</b></summary>
+<summary><b>🐣 New & Emerging Appearance (113 plugins · 0–2 ⭐)</b></summary>
 
-- **[bar-glow](https://github.com/07dcolem/bar-glow)** : Full-width glow behind the stock Omarchy bar
-  - ⭐ **2** · 🍴 1 · Last updated: `2026-11-23` · `omarchy plugin add 07dcolem/bar-glow --enable`
-- **[omanetwork.center](https://github.com/Kylar514/omanetwork.center)** : Omarchy network controls in a screen-centered popup
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add Kylar514/omanetwork.center --enable`
-- **[omaaudio.center](https://github.com/Kylar514/omaaudio.center)** : Omarchy audio controls in a screen-centered popup
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-23` · `omarchy plugin add Kylar514/omaaudio.center --enable`
+- **[omarcharium](https://github.com/DailenG/omarcharium)** : A living TTE-inspired tropical aquarium screensaver for Omarchy
+  - ⭐ **1** · 🍴 2 · Last updated: `2026-12-06` · `omarchy plugin add DailenG/omarcharium --enable`
+- **[omalava](https://github.com/28allday/omalava)** : A live liquid motion lamp for the Omarchy desktop — wax that rises, necks, breaks and sinks, simulated on the fly and never the same twice. Omarchy 4 shell plugin.
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-06` · `omarchy plugin add 28allday/omalava --enable`
 - **[omarchy-boringday](https://github.com/jopesh/omarchy-boringday)** : Hand-picked fine art from anotherboring.day as your Omarchy background — a bar widget, a panel, and an optional rotation schedule.
-  - ⭐ **2** · 🍴 1 · Last updated: `2026-11-19` · `omarchy plugin add jopesh/omarchy-boringday --enable`
+  - ⭐ **2** · 🍴 1 · Last updated: `2026-12-05` · `omarchy plugin add jopesh/omarchy-boringday --enable`
+- **[bar-glow](https://github.com/07dcolem/bar-glow)** : Full-width glow behind the stock Omarchy bar
+  - ⭐ **2** · 🍴 1 · Last updated: `2026-12-05` · `omarchy plugin add 07dcolem/bar-glow --enable`
+- **[nordsettings](https://github.com/ekrist1/nordsettings)** : Omarchy plugin.
+  - ⭐ **0** · 🍴 1 · Last updated: `2026-12-05` · `omarchy plugin add ekrist1/nordsettings --enable`
+- **[omarchy-swatch](https://github.com/jmckible/omarchy-swatch)** : Swatch — an Omarchy theme picker that tries the theme on: full-screen preview, live shell retint, background filmstrip, video-ready
+  - ⭐ **1** · 🍴 0 · Last updated: `2026-12-02` · `omarchy plugin add jmckible/omarchy-swatch --enable`
 - **[primo.dock](https://github.com/PrimoGameStudio/primo.dock)** : Omarchy plugin.
-  - ⭐ **0** · 🍴 2 · Last updated: `2026-11-19` · `omarchy plugin add PrimoGameStudio/primo.dock --enable`
+  - ⭐ **0** · 🍴 2 · Last updated: `2026-12-02` · `omarchy plugin add PrimoGameStudio/primo.dock --enable`
+- **[omarchy-roma](https://github.com/SmartALB/omarchy-roma)** : A Latin date line for the Omarchy bar: weekday, date, season, time and ISO week in Roman numerals.
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-02` · `omarchy plugin add SmartALB/omarchy-roma --enable`
+- **[omamode](https://github.com/andrewmsboyd/omamode)** : Sync GNOME light/dark mode with Omarchy themes, manually or on a schedule
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-12-01` · `omarchy plugin add andrewmsboyd/omamode --enable`
+- **[omadisplay.center](https://github.com/Kylar514/omadisplay.center)** : Omarchy display controls in a screen-centered popup
+  - ⭐ **0** · 🍴 1 · Last updated: `2026-11-30` · `omarchy plugin add Kylar514/omadisplay.center --enable`
+- **[omanetwork.center](https://github.com/Kylar514/omanetwork.center)** : Omarchy network controls in a screen-centered popup
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-30` · `omarchy plugin add Kylar514/omanetwork.center --enable`
+- **[omaaudio.center](https://github.com/Kylar514/omaaudio.center)** : Omarchy audio controls in a screen-centered popup
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-30` · `omarchy plugin add Kylar514/omaaudio.center --enable`
+- **[omabluetooth.center](https://github.com/Kylar514/omabluetooth.center)** : Omarchy Bluetooth controls in a screen-centered popup
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-11-30` · `omarchy plugin add Kylar514/omabluetooth.center --enable`
 - **[omarchy-empty-gap](https://github.com/syaifulmain/omarchy-empty-gap)** : Omarchy shell plugin: reserve a damaged screen edge with an empty strip (Quickshell)
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-17` · `omarchy plugin add syaifulmain/omarchy-empty-gap --enable`
-- **[omadisplay.center](https://github.com/Kylar514/omadisplay.center)** : Omarchy display controls in a screen-centered popup
-  - ⭐ **0** · 🍴 1 · Last updated: `2026-11-16` · `omarchy plugin add Kylar514/omadisplay.center --enable`
 - **[omarchy-omablur](https://github.com/Charlieras262/omarchy-omablur)** : Bar panel to tune Hyprland window corner rounding and blur intensity live
   - ⭐ **1** · 🍴 0 · Last updated: `2026-11-12` · `omarchy plugin add Charlieras262/omarchy-omablur --enable`
 - **[glass-bar-omarchy](https://github.com/Pmacdon15/glass-bar-omarchy)** : Omarchy plugin.
@@ -4806,14 +4800,8 @@
   - ⭐ **0** · 🍴 1 · Last updated: `2026-11-05` · `omarchy plugin add nzkritik/omarchy-matrix-rain --enable`
 - **[omarchy-nvim-screensaver](https://github.com/osszoi/omarchy-nvim-screensaver)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-11-03` · `omarchy plugin add osszoi/omarchy-nvim-screensaver --enable`
-- **[omarchy-bar-autohide](https://github.com/ericvrp/omarchy-bar-autohide)** : Event-driven auto-hide plugin for the Omarchy bar
-  - ⭐ **2** · 🍴 4 · Last updated: `2026-10-31` · `omarchy plugin add ericvrp/omarchy-bar-autohide --enable`
 - **[omarchy-td-palette](https://github.com/parker-brown-family/omarchy-td-palette)** : Give every terminal tile on the workspace its own Omarchy theme, and its own CRT tube. An Omarchy bar widget.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-26` · `omarchy plugin add parker-brown-family/omarchy-td-palette --enable`
-- **[omabluetooth.center](https://github.com/Kylar514/omabluetooth.center)** : Omarchy Bluetooth controls in a screen-centered popup
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-10-26` · `omarchy plugin add Kylar514/omabluetooth.center --enable`
-- **[omarcharium](https://github.com/DailenG/omarcharium)** : A living TTE-inspired tropical aquarium screensaver for Omarchy
-  - ⭐ **1** · 🍴 2 · Last updated: `2026-10-25` · `omarchy plugin add DailenG/omarcharium --enable`
 - **[omarchy-old-theme-switcher](https://github.com/bruce-forte/omarchy-old-theme-switcher)** : Pre-Quattro theme switcher for Omarchy: a textual theme list with a preview pane
   - ⭐ **0** · 🍴 0 · Last updated: `2026-10-23` · `omarchy plugin add bruce-forte/omarchy-old-theme-switcher --enable`
 - **[omarchy-desktop-hue](https://github.com/nzkritik/omarchy-desktop-hue)** : Omarchy bar widget: tint the whole desktop with a duotone screen shader, or turn it off
@@ -4823,11 +4811,7 @@
 - **[omarchy-flush-bar](https://github.com/scottjones/omarchy-flush-bar)** : Omarchy shell plugin: let a transparent bar sit flush over the windows below it
   - ⭐ **2** · 🍴 0 · Last updated: `2026-10-15` · `omarchy plugin add scottjones/omarchy-flush-bar --enable`
 - **[omaframes](https://github.com/bitshaker/omaframes)** : Playful, extensible window decorations for Omarchy and Hyprland
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-10-14` · `omarchy plugin add bitshaker/omaframes --enable`
-- **[omarchy-swatch](https://github.com/jmckible/omarchy-swatch)** : Swatch — an Omarchy theme picker that tries the theme on: full-screen preview, live shell retint, background filmstrip, video-ready
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-10-13` · `omarchy plugin add jmckible/omarchy-swatch --enable`
-- **[omarchy-roma](https://github.com/SmartALB/omarchy-roma)** : A Latin date line for the Omarchy bar: weekday, date, season, time and ISO week in Roman numerals.
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-10-13` · `omarchy plugin add SmartALB/omarchy-roma --enable`
+  - ⭐ **0** · 🍴 0 · Last updated: `2026-10-14` · `omarchy plugin add bitshaker/omaframes --enable`
 - **[omarchy-theme-roulette](https://github.com/haydenmckay/omarchy-theme-roulette)** : Omarchy plugin.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-10-04` · `omarchy plugin add haydenmckay/omarchy-theme-roulette --enable`
 - **[omarchy-follow-your-team](https://github.com/paulohenrique000/omarchy-follow-your-team)** : An Omarchy bar widget for up to four teams, live scores, recent results, and fixtures.
@@ -4863,13 +4847,11 @@
 - **[omarchy-auto-dark-mode-plugin](https://github.com/digitalfrost84/omarchy-auto-dark-mode-plugin)** : Automatically switch Omarchy themes at local dawn and dusk.
   - ⭐ **0** · 🍴 1 · Last updated: `2026-09-10` · `omarchy plugin add digitalfrost84/omarchy-auto-dark-mode-plugin --enable`
 - **[solar-nightlight](https://github.com/sunshine144/solar-nightlight)** : Astronomical solar nightlight daemon for hyprsunset on Hyprland & Omarchy Linux
-  - ⭐ **2** · 🍴 1 · Last updated: `2026-09-09` · `omarchy plugin add sunshine144/solar-nightlight --enable`
+  - ⭐ **2** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add sunshine144/solar-nightlight --enable`
 - **[cinder-rot](https://github.com/majesticio/cinder-rot)** : GPU-accelerated contour fire effects and an ember-lit theme for Omarchy and Hyprland.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add majesticio/cinder-rot --enable`
 - **[omarchy-horizon](https://github.com/owainharris/omarchy-horizon)** : Span one wallpaper continuously across selected monitors in Omarchy
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-09` · `omarchy plugin add owainharris/omarchy-horizon --enable`
-- **[nordsettings](https://github.com/ekrist1/nordsettings)** : Omarchy plugin.
-  - ⭐ **0** · 🍴 1 · Last updated: `2026-09-09` · `omarchy plugin add ekrist1/nordsettings --enable`
 - **[omarchy-shell-font](https://github.com/skuthus/omarchy-shell-font)** : Choose the Omarchy Quickshell font family and weight. Survives shell updates.
   - ⭐ **2** · 🍴 0 · Last updated: `2026-09-08` · `omarchy plugin add skuthus/omarchy-shell-font --enable`
 - **[omarchy-grid-wallpaper-picker](https://github.com/rblalock/omarchy-grid-wallpaper-picker)** : Grid wallpaper picker for Omarchy themes, backgrounds, and a 3000+ theme gallery.
@@ -4894,8 +4876,6 @@
   - ⭐ **2** · 🍴 0 · Last updated: `2026-09-03` · `omarchy plugin add Expri-commits/omarchy-anki-theme --enable`
 - **[terminal-wallpaper](https://github.com/knappkevin/terminal-wallpaper)** : Omarchy plugin.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-09-03` · `omarchy plugin add knappkevin/terminal-wallpaper --enable`
-- **[omamode](https://github.com/andrewmsboyd/omamode)** : Sync GNOME light/dark mode with Omarchy themes, manually or on a schedule
-  - ⭐ **0** · 🍴 0 · Last updated: `2026-09-03` · `omarchy plugin add andrewmsboyd/omamode --enable`
 - **[token-fish](https://github.com/closetheloop-dev/token-fish)** : Omarchy plugin that feeds the fish when LLM tokens are used
   - ⭐ **0** · 🍴 0 · Last updated: `2026-09-03` · `omarchy plugin add closetheloop-dev/token-fish --enable`
 - **[omarchy-themeflow](https://github.com/phuclh/omarchy-themeflow)** : Automatic day/night themes and wallpaper rotation for Omarchy
@@ -4966,8 +4946,6 @@
   - ⭐ **2** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add wolfgangrittner/omarchy-wallpapers --enable`
 - **[omarchy-autohide-bar](https://github.com/CarmeloRositano/omarchy-autohide-bar)** : Omarchy plugin.
   - ⭐ **1** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add CarmeloRositano/omarchy-autohide-bar --enable`
-- **[omalava](https://github.com/28allday/omalava)** : A live liquid motion lamp for the Omarchy desktop — wax that rises, necks, breaks and sinks, simulated on the fly and never the same twice. Omarchy 4 shell plugin.
-  - ⭐ **1** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add 28allday/omalava --enable`
 - **[salted.bartoggle](https://github.com/salted-sorbet/salted.bartoggle)** : Omarchy plugin.
   - ⭐ **0** · 🍴 0 · Last updated: `2026-08-23` · `omarchy plugin add salted-sorbet/salted.bartoggle --enable`
 - **[omarchy-trofeo](https://github.com/thedarkcr0w/omarchy-trofeo)** : Drives a Thermalright Trofeo Vision LCD from Linux: GIF and video backgrounds, live telemetry, and whole-machine RGB via OpenRGB.
@@ -5026,7 +5004,7 @@
 - **[equalizer](https://github.com/ParvvOK/equalizer)** : Omarchy plugin.
   - ⭐ **5** · 🍴 1 · Last updated: `2026-09-09` · `omarchy plugin add ParvvOK/equalizer --enable`
 - **[keycade](https://github.com/luneth90/keycade)** : A shortcut recall arcade for Omarchy, herdr, tmux, Vim, Neovim and LazyVim — six cabinets, each with its own deck, progress and mastery.
-  - ⭐ **12** · 🍴 1 · Last updated: `2026-09-05` · `omarchy plugin add luneth90/keycade --enable`
+  - ⭐ **12** · 🍴 2 · Last updated: `2026-09-05` · `omarchy plugin add luneth90/keycade --enable`
 - **[omagotchi](https://github.com/SLcode777/omagotchi)** : A 1-bit desktop pet for Omarchy: it lives in your bar, grows up, roams your screen and climbs your windows
   - ⭐ **24** · 🍴 11 · Last updated: `2026-09-03` · `omarchy plugin add SLcode777/omagotchi --enable`
 - **[omarchy-yt-dlp-plugin](https://github.com/AlexZeitler/omarchy-yt-dlp-plugin)** : A download queue for yt-dlp in the Omarchy bar. Paste a link, pick video or audio, and watch the queue work through it.
